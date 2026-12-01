@@ -34,7 +34,10 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        /** Generate an access token */
+        /**
+         * Generate an access token
+         * @description When the login comes from an IP the user has not confirmed, no tokens are issued: the response is { "requiresIpConfirmation": true } and the user receives an email to confirm that IP.
+         */
         post: operations["AuthController_login"];
         delete?: never;
         /**
@@ -55,10 +58,7 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        /**
-         * Refresh an access token
-         * @description For OTC origin, refresh token may be sent in the refreshToken cookie (request with credentials); body may be omitted.
-         */
+        /** Refresh access token */
         post: operations["AuthController_refresh"];
         delete?: never;
         /**
@@ -112,6 +112,54 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v2/auth/login-ip/details": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Show the login attempt behind an IP confirmation link
+         * @description Returns the IP, time and device of the login attempt. Does not confirm anything.
+         */
+        post: operations["AuthController_getLoginIpConfirmationDetails"];
+        delete?: never;
+        /**
+         * Options
+         * @description Options method
+         */
+        options: operations["options5"];
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v2/auth/login-ip/confirm": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Confirm a login IP
+         * @description Adds the IP of the login attempt to the user allowed IPs. The user then logs in again. Once a user has a confirmed IP, API calls with that user from other IPs are rejected.
+         */
+        post: operations["AuthController_confirmLoginIp"];
+        delete?: never;
+        /**
+         * Options
+         * @description Options method
+         */
+        options: operations["options6"];
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v2/auth/confirm-email": {
         parameters: {
             query?: never;
@@ -128,7 +176,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options5"];
+        options: operations["options7"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -149,7 +197,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options6"];
+        options: operations["options8"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -170,7 +218,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options7"];
+        options: operations["options9"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -191,7 +239,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options8"];
+        options: operations["options10"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -212,7 +260,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options9"];
+        options: operations["options11"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -233,7 +281,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options10"];
+        options: operations["options12"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -254,7 +302,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options11"];
+        options: operations["options13"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -278,7 +326,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options12"];
+        options: operations["options14"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -300,7 +348,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options13"];
+        options: operations["options15"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -314,14 +362,17 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        /** Logout and invalidate current session */
+        /**
+         * Logout
+         * @description This action revoke the current session
+         */
         post: operations["AuthController_logout"];
         delete?: never;
         /**
          * Options
          * @description Options method
          */
-        options: operations["options14"];
+        options: operations["options16"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -342,7 +393,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options15"];
+        options: operations["options17"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -363,7 +414,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options16"];
+        options: operations["options18"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -378,13 +429,14 @@ export interface paths {
         /** Get customer balances */
         get: operations["CustomerController_getBalances"];
         put?: never;
-        post?: never;
+        /** Create a new balance (crypto wallet, COP liquidity, or request onboarding for fiat) */
+        post: operations["CustomerController_createBalance"];
         delete?: never;
         /**
          * Options
          * @description Options method
          */
-        options: operations["options17"];
+        options: operations["options19"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -405,7 +457,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options18"];
+        options: operations["options20"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -426,7 +478,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options19"];
+        options: operations["options21"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -447,7 +499,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options20"];
+        options: operations["options22"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -468,7 +520,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options21"];
+        options: operations["options23"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -489,7 +541,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options22"];
+        options: operations["options24"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -510,7 +562,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options23"];
+        options: operations["options25"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -531,7 +583,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options24"];
+        options: operations["options26"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -552,7 +604,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options25"];
+        options: operations["options27"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -573,7 +625,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options26"];
+        options: operations["options28"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -595,7 +647,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options27"];
+        options: operations["options29"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -616,7 +668,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options28"];
+        options: operations["options30"];
         head?: never;
         /** Set favorite user for customer */
         patch: operations["UserController_setFavoriteUser"];
@@ -639,7 +691,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options29"];
+        options: operations["options31"];
         head?: never;
         /** Update user */
         patch: operations["UserController_update"];
@@ -661,7 +713,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options30"];
+        options: operations["options32"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -682,7 +734,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options31"];
+        options: operations["options33"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -714,7 +766,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options32"];
+        options: operations["options34"];
         head?: never;
         /**
          * Update webhook config
@@ -740,7 +792,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options33"];
+        options: operations["options35"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -762,7 +814,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options34"];
+        options: operations["options36"];
         head?: never;
         /** Update Account */
         patch: operations["AccountController_update"];
@@ -784,7 +836,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options35"];
+        options: operations["options37"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -808,7 +860,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options36"];
+        options: operations["options38"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -832,7 +884,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options37"];
+        options: operations["options39"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -856,7 +908,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options38"];
+        options: operations["options40"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -880,7 +932,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options39"];
+        options: operations["options41"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -902,7 +954,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options40"];
+        options: operations["options42"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -925,7 +977,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options41"];
+        options: operations["options43"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -948,7 +1000,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options42"];
+        options: operations["options44"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -970,7 +1022,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options43"];
+        options: operations["options45"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -993,7 +1045,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options44"];
+        options: operations["options46"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1014,7 +1066,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options45"];
+        options: operations["options47"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1035,7 +1087,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options46"];
+        options: operations["options48"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1056,7 +1108,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options47"];
+        options: operations["options49"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1077,7 +1129,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options48"];
+        options: operations["options50"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1098,7 +1150,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options49"];
+        options: operations["options51"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1119,7 +1171,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options50"];
+        options: operations["options52"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1140,7 +1192,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options51"];
+        options: operations["options53"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1161,7 +1213,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options52"];
+        options: operations["options54"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1182,7 +1234,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options53"];
+        options: operations["options55"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1203,7 +1255,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options54"];
+        options: operations["options56"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1224,7 +1276,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options55"];
+        options: operations["options57"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1248,7 +1300,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options56"];
+        options: operations["options58"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1272,7 +1324,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options57"];
+        options: operations["options59"];
         head?: never;
         /**
          * Update Quotation
@@ -1300,7 +1352,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options58"];
+        options: operations["options60"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1314,13 +1366,13 @@ export interface paths {
         };
         /**
          * Query Ramps
-         * @description This endpoint is responsible for getting the Ramp list. For more details about this endpoint, see here [Ramps](https://killbapi.stoplight.io/docs/killb-v2/71722efcded7f)
+         * @description This endpoint is responsible for getting the Ramp list.
          */
         get: operations["RampsController_getQuery"];
         put?: never;
         /**
          * Create Ramps
-         * @description This endpoint is responsible for executing the Ramp (On or/and Off). For more details about this endpoint, see here [Ramps](https://killbapi.stoplight.io/docs/killb-v2/71722efcded7f)
+         * @description This endpoint is responsible for executing the Ramp (On or/and Off). For more details about this endpoint.
          */
         post: operations["RampsController_create"];
         delete?: never;
@@ -1328,7 +1380,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options59"];
+        options: operations["options61"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1342,7 +1394,7 @@ export interface paths {
         };
         /**
          * Get Ramp by id
-         * @description This endpoint is responsible for getting the Ramp by id. For more details about this endpoint, see here [Ramps](https://killbapi.stoplight.io/docs/killb-v2/71722efcded7f)
+         * @description This endpoint is responsible for getting the Ramp by id.
          */
         get: operations["RampsController_getById"];
         put?: never;
@@ -1352,11 +1404,11 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options60"];
+        options: operations["options62"];
         head?: never;
         /**
          * Update Ramp
-         * @description This endpoint is responsible for executing the Ramp (On or/and Off). For more details about this endpoint, see here [Ramps](https://killbapi.stoplight.io/docs/killb-v2/71722efcded7f)
+         * @description This endpoint is responsible for executing the Ramp (On or/and Off).
          */
         patch: operations["RampsController_update"];
         trace?: never;
@@ -1380,7 +1432,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options61"];
+        options: operations["options63"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1394,7 +1446,7 @@ export interface paths {
         };
         /**
          * Get ramp status history
-         * @description This endpoint is responsible for getting the Ramp status history. For more details about this endpoint, see here [Ramps](https://killbapi.stoplight.io/docs/killb-v2/71722efcded7f)
+         * @description This endpoint is responsible for getting the Ramp status history.
          */
         get: operations["RampsController_getStatusHistoryById"];
         put?: never;
@@ -1404,7 +1456,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options62"];
+        options: operations["options64"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1428,7 +1480,59 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options63"];
+        options: operations["options65"];
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v2/payins": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * List Payins
+         * @description Returns a paginated list of payins for the authenticated customer.
+         */
+        get: operations["PayinController_getQuery"];
+        put?: never;
+        /**
+         * Create Payins
+         * @description This endpoint is responsible for creating a payin.
+         */
+        post: operations["PayinController_create"];
+        delete?: never;
+        /**
+         * Options
+         * @description Options method
+         */
+        options: operations["options66"];
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v2/payins/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get Payin by ID
+         * @description Returns a single payin by ID for the authenticated customer.
+         */
+        get: operations["PayinController_getById"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        /**
+         * Options
+         * @description Options method
+         */
+        options: operations["options67"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1449,7 +1553,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options64"];
+        options: operations["options68"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1473,7 +1577,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options65"];
+        options: operations["options69"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1497,7 +1601,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options66"];
+        options: operations["options70"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1519,50 +1623,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options67"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/virtual-accounts/{id}/withdrawals": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Get withdrawals from virtual account */
-        get: operations["VirtualAccountsController_getWithdrawals"];
-        put?: never;
-        /** Create withdrawal from virtual account */
-        post: operations["VirtualAccountsController_createWithdrawal"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options68"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/virtual-accounts/withdrawals": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Get all withdrawals from all virtual accounts */
-        get: operations["VirtualAccountsController_getAllWithdrawals"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options69"];
+        options: operations["options71"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1583,7 +1644,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options70"];
+        options: operations["options72"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1611,7 +1672,31 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options71"];
+        options: operations["options73"];
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v2/payouts/batch": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Create Batch Payouts
+         * @description Disperses to multiple beneficiaries in one request (one OTP), returning per-item results.
+         */
+        post: operations["PayoutController_createBatch"];
+        delete?: never;
+        /**
+         * Options
+         * @description Options method
+         */
+        options: operations["options74"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1635,7 +1720,123 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options72"];
+        options: operations["options75"];
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v2/beneficiaries": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** List beneficiaries (grouped account holders) for the customer */
+        get: operations["BeneficiaryController_list"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        /**
+         * Options
+         * @description Options method
+         */
+        options: operations["options76"];
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v2/beneficiaries/lookup": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Find existing beneficiaries by document number or email (duplicate check) */
+        get: operations["BeneficiaryController_lookup"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        /**
+         * Options
+         * @description Options method
+         */
+        options: operations["options77"];
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v2/beneficiaries/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Get a beneficiary with its bank instructions (accounts) */
+        get: operations["BeneficiaryController_getById"];
+        put?: never;
+        post?: never;
+        /** Soft-delete a beneficiary and its bank instructions */
+        delete: operations["BeneficiaryController_delete"];
+        /**
+         * Options
+         * @description Options method
+         */
+        options: operations["options78"];
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v2/conversions": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * List Conversions
+         * @description Returns a paginated list of conversions for the authenticated customer.
+         */
+        get: operations["ConversionController_getQuery"];
+        put?: never;
+        /**
+         * Create Conversion
+         * @description This endpoint is responsible for creating a conversion between two custodial accounts using a locked quotation.
+         */
+        post: operations["ConversionController_create"];
+        delete?: never;
+        /**
+         * Options
+         * @description Options method
+         */
+        options: operations["options79"];
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v2/conversions/{id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get Conversion by ID
+         * @description Returns a single conversion by ID for the authenticated customer.
+         */
+        get: operations["ConversionController_getById"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        /**
+         * Options
+         * @description Options method
+         */
+        options: operations["options80"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1659,7 +1860,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options73"];
+        options: operations["options81"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1673,6 +1874,8 @@ export interface components {
             email: string;
             /** @example P@ssw0rd123! */
             password: string;
+            /** @description reCAPTCHA token from the platform signup form (action "signup") */
+            recaptchaToken?: string;
         };
         LoginResponseDto: {
             /** @example eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyQGV4YW1wbGUuY29tIn0 */
@@ -1688,8 +1891,11 @@ export interface components {
         BadRequestArgument: {
             /** @example email */
             key: string;
-            /** @example invalid@email.com */
-            value: string;
+            /**
+             * @description Present on business errors. Validation errors (INVALID.INPUT) list only the failing field, without its value.
+             * @example invalid@email.com
+             */
+            value?: string;
         };
         BadRequestResponse: {
             /** @example API_USER.0001 */
@@ -1722,11 +1928,8 @@ export interface components {
             password: string;
         };
         RefreshDto: {
-            /**
-             * @description Refresh token. For OTC origin, may be omitted when sent via the refreshToken cookie (request with credentials).
-             * @example eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJyZWZyZXNoIn0
-             */
-            refreshToken?: string;
+            /** @example eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJyZWZyZXNoIn0 */
+            refreshToken: string;
         };
         RefreshResponseDto: {
             /** @example eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJyZWZyZXNoIn0 */
@@ -1765,6 +1968,11 @@ export interface components {
             createdAt: string;
             /** @example 2026-04-23T00:38:08.439Z */
             updatedAt: string;
+            /**
+             * @description True while the session only holds the temporary 2FA token: the password was accepted but the OTP code was not sent yet. Every other endpoint rejects this token.
+             * @example false
+             */
+            loginOtpPending: boolean;
             /** @example true */
             active: boolean;
             /**
@@ -1810,6 +2018,30 @@ export interface components {
             expiresIn: number;
             /** @example eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJyZWZyZXNoIn0 */
             refreshToken: string;
+        };
+        LoginIpConfirmationTokenDto: {
+            /** @description Token from the IP confirmation email link */
+            token: string;
+        };
+        LoginIpConfirmationDetailsResponseDto: {
+            /** @example 203.0.113.7 */
+            ipAddress: string;
+            /**
+             * Format: date-time
+             * @example 2026-11-11T18:00:00.000Z
+             */
+            requestedAt: string;
+            /** @example Chrome on macOS */
+            device: string | null;
+            /**
+             * Format: date-time
+             * @example 2026-11-11T18:30:00.000Z
+             */
+            expiresAt: string;
+        };
+        LoginIpConfirmationConfirmResponseDto: {
+            /** @example true */
+            confirmed: boolean;
         };
         ConfirmEmailResponseDto: {
             /** @example Email confirmed successfully */
@@ -2003,7 +2235,7 @@ export interface components {
              * @example NIT
              * @enum {string}
              */
-            type: "NIT" | "EIN" | "CNPJ" | "RFC" | "CUIT" | "USCC" | "RUT";
+            type: "NIT" | "EIN" | "CNPJ" | "RFC" | "CUIT" | "USCC" | "RUT" | "CRN";
             /** @example 123456 */
             number: string;
             /** @example CO */
@@ -2053,47 +2285,69 @@ export interface components {
         GetCustomerProfileResponseDto: {
             /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
             id: string;
-            /** @example true */
-            active: boolean;
-            /** @example https://compliance.example.com/customer/e8d74b2f */
-            complianceUrl?: string;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            createdAt: string;
-            /** @example 900123456 */
-            documentNumber?: string;
-            /** @example NIT */
-            documentType?: string;
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
-            favoriteUserId?: string;
             /** @example Acme Corp S.A.S. */
             name: string;
+            /** @example NIT */
+            documentType?: string;
+            /** @example 900123456 */
+            documentNumber?: string;
+            /** @example https://compliance.example.com/customer/e8d74b2f */
+            complianceUrl?: string;
+            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
+            favoriteUserId?: string;
+            /** @example true */
+            active: boolean;
             /**
              * @example ACTIVE
              * @enum {string}
              */
             status: "ACTIVE" | "PENDING" | "REJECTED";
+            /** @example Customer in good standing */
+            note?: string;
+            /**
+             * Format: date-time
+             * @example 2026-04-23T00:38:08.439Z
+             */
+            createdAt: string;
             /**
              * Format: date-time
              * @example 2026-04-23T00:38:08.439Z
              */
             updatedAt: string;
-            /** @example Customer in good standing */
-            note?: string;
         };
         GetBalancesResponseDto: {
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
+            /**
+             * Format: uuid
+             * @example e8d74b2f-86df-43b0-a9d9-72055a6b0432
+             */
             id: string;
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
+            /**
+             * Format: uuid
+             * @example e8d74b2f-86df-43b0-a9d9-72055a6b0432
+             */
             customerId: string;
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
+            /**
+             * Format: uuid
+             * @example e8d74b2f-86df-43b0-a9d9-72055a6b0432
+             */
             accountId: string;
-            /** @example USDC */
-            currency: string;
+            /**
+             * @example POLYGON
+             * @enum {string}
+             */
+            network: "POLYGON" | "ERC20" | "SOLANA" | "TRON" | "ARBITRUM" | "BSC";
+            /**
+             * @example USDC
+             * @enum {string}
+             */
+            currency: "COP" | "USD" | "USDC" | "USDT";
             /** @example 8000 */
-            amount: string;
+            amount: number;
+            /**
+             * @description Available for Crypto balance
+             * @example 0x1580feeb1c0e942700cb722c32c3836aded5af25
+             */
+            address?: string;
             /** @example true */
             active: boolean;
             /**
@@ -2112,7 +2366,7 @@ export interface components {
              * @example USDC
              * @enum {string}
              */
-            currency: "USD" | "USDC" | "USDT";
+            currency: "COP" | "USD" | "USDC" | "USDT";
             /**
              * @example POLYGON
              * @enum {string}
@@ -2136,7 +2390,7 @@ export interface components {
              * @example USDC
              * @enum {string}
              */
-            currency: "USD" | "USDC" | "USDT";
+            currency: "COP" | "USD" | "USDC" | "USDT";
             /**
              * @example POLYGON
              * @enum {string}
@@ -2271,6 +2525,46 @@ export interface components {
             };
             /** @description Available strategies for currency pairs */
             strategies: components["schemas"]["StrategyDto"][];
+        };
+        CreateBalanceDto: {
+            /**
+             * @example USDC
+             * @enum {string}
+             */
+            currency: "USDC" | "USDT" | "COP" | "USD";
+            /** @enum {string} */
+            network?: "POLYGON" | "ERC20" | "SOLANA" | "TRON" | "ARBITRUM" | "BSC";
+        };
+        CreateBalanceResponseDto: {
+            /**
+             * @example CREATED
+             * @enum {string}
+             */
+            status: "CREATED" | "EXISTS" | "REQUESTED";
+            /**
+             * @example USDC
+             * @enum {string}
+             */
+            currency: "USDC" | "USDT" | "COP" | "USD";
+            /**
+             * @example POLYGON
+             * @enum {string}
+             */
+            network?: "POLYGON" | "ERC20" | "SOLANA" | "TRON" | "ARBITRUM" | "BSC";
+            balance?: Record<string, never>;
+            /**
+             * @description Paths seeded in strategiesByPair during this call
+             * @example {
+             *       "payout": [
+             *         "PAYOUT.USDC.WALLET"
+             *       ],
+             *       "payin": [
+             *         "PAYIN.USDC.POLYGON"
+             *       ],
+             *       "ramp": []
+             *     }
+             */
+            provisionedPairs?: Record<string, never>;
         };
         ConfigurePairDto: {
             /**
@@ -2513,7 +2807,7 @@ export interface components {
              * @example NIT
              * @enum {string}
              */
-            type: "NIT" | "EIN" | "CNPJ" | "RFC" | "CUIT" | "USCC" | "RUT";
+            type: "NIT" | "EIN" | "CNPJ" | "RFC" | "CUIT" | "USCC" | "RUT" | "CRN";
             /** @example 123456 */
             number: string;
             /** @example CO */
@@ -2875,7 +3169,7 @@ export interface components {
              * @example NIT
              * @enum {string}
              */
-            documentType: "PROVE_OF_ADDRESS_BANK_STATEMENT" | "PROVE_OF_ADDRESS_UTILITY_BILL" | "PROVE_OF_ADDRESS_LEASE_AGREEMENT" | "SOURCE_OF_FUNDS_BANK_STATEMENT" | "SOURCE_OF_FUNDS_PAYSLIP" | "PROOF_OF_COMPANY_FORMATION" | "ARTICLES_OF_INCORPORATION" | "INCORPORATION_DOCUMENTS" | "KYB_REPORT" | "NIT" | "RUT" | "OTHER" | "USCC";
+            documentType: "PROVE_OF_ADDRESS_BANK_STATEMENT" | "PROVE_OF_ADDRESS_UTILITY_BILL" | "PROVE_OF_ADDRESS_LEASE_AGREEMENT" | "SOURCE_OF_FUNDS_BANK_STATEMENT" | "SOURCE_OF_FUNDS_PAYSLIP" | "PROOF_OF_COMPANY_FORMATION" | "ARTICLES_OF_INCORPORATION" | "INCORPORATION_DOCUMENTS" | "KYB_REPORT" | "NIT" | "RUT" | "OTHER" | "USCC" | "CRN";
             /**
              * Format: binary
              * @description Front document file
@@ -2894,7 +3188,7 @@ export interface components {
             url: string;
             /** @example GJD6cyf6xbc@bvx6rvu */
             secret: string;
-            events: ("RAMP" | "USER" | "TRANSACTION" | "ACCOUNT" | "CUSTODIAL_ACCOUNT" | "PAYOUT")[];
+            events: ("RAMP" | "USER" | "TRANSACTION" | "ACCOUNT" | "CUSTODIAL_ACCOUNT" | "PAYOUT" | "PAYIN" | "CONVERSION")[];
         };
         CreateWebhookResponseDto: {
             /** @example 4d23aa52-1b40-4584-a8ea-58aba6099c5c */
@@ -2903,7 +3197,7 @@ export interface components {
             customerId: string;
             /** @example https://mywebhook.com */
             url: string;
-            events: ("RAMP" | "USER" | "TRANSACTION" | "ACCOUNT" | "CUSTODIAL_ACCOUNT" | "PAYOUT")[];
+            events: ("RAMP" | "USER" | "TRANSACTION" | "ACCOUNT" | "CUSTODIAL_ACCOUNT" | "PAYOUT" | "PAYIN" | "CONVERSION")[];
             /** @example true */
             active: boolean;
             /**
@@ -2924,7 +3218,7 @@ export interface components {
             active: boolean;
             /** @example GJD6cyf6xbc@bvx6rvu */
             secret: string;
-            events: ("RAMP" | "USER" | "TRANSACTION" | "ACCOUNT" | "CUSTODIAL_ACCOUNT" | "PAYOUT")[];
+            events: ("RAMP" | "USER" | "TRANSACTION" | "ACCOUNT" | "CUSTODIAL_ACCOUNT" | "PAYOUT" | "PAYIN" | "CONVERSION")[];
         };
         UpdateWebhookResponseDto: {
             /** @example 4d23aa52-1b40-4584-a8ea-58aba6099c5c */
@@ -2933,7 +3227,7 @@ export interface components {
             customerId: string;
             /** @example https://mywebhook.com */
             url: string;
-            events: ("RAMP" | "USER" | "TRANSACTION" | "ACCOUNT" | "CUSTODIAL_ACCOUNT" | "PAYOUT")[];
+            events: ("RAMP" | "USER" | "TRANSACTION" | "ACCOUNT" | "CUSTODIAL_ACCOUNT" | "PAYOUT" | "PAYIN" | "CONVERSION")[];
             /** @example true */
             active: boolean;
             /**
@@ -2954,7 +3248,7 @@ export interface components {
             customerId: string;
             /** @example https://mywebhook.com */
             url: string;
-            events: ("RAMP" | "USER" | "TRANSACTION" | "ACCOUNT" | "CUSTODIAL_ACCOUNT" | "PAYOUT")[];
+            events: ("RAMP" | "USER" | "TRANSACTION" | "ACCOUNT" | "CUSTODIAL_ACCOUNT" | "PAYOUT" | "PAYIN" | "CONVERSION")[];
             /** @example true */
             active: boolean;
             /**
@@ -2988,9 +3282,9 @@ export interface components {
              */
             companyName?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /** @example 10203049 */
             accountNumber: string;
@@ -3026,9 +3320,9 @@ export interface components {
              */
             companyName?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /** @example 646180157000000004 */
             clabe: string;
@@ -3065,9 +3359,9 @@ export interface components {
              */
             companyName?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /**
              * @description PIX key type: CPF, CNPJ, EMAIL, PHONE, or RANDOM
@@ -3105,9 +3399,9 @@ export interface components {
              */
             companyName?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /**
              * @description Peruvian Código de Cuenta Interbancario (20 digits)
@@ -3139,9 +3433,9 @@ export interface components {
              */
             companyName?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /**
              * @description Costa Rica SINPE account number (22 chars: CR + 20 digits)
@@ -3189,9 +3483,9 @@ export interface components {
              */
             companyName?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /**
              * @description Uruguay bank account number (2-14 digits)
@@ -3233,9 +3527,9 @@ export interface components {
              */
             companyName?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /**
              * @description Paraguay bank account number (2-14 digits)
@@ -3335,9 +3629,9 @@ export interface components {
              */
             companyName?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /**
              * @example USDC
@@ -3349,7 +3643,7 @@ export interface components {
              * @enum {string}
              */
             network: "POLYGON" | "SOLANA" | "BSC" | "TRON";
-            /** @example 0x742d35Cc6634C0532925a3b8D5a4C3F2e2B7e4d */
+            /** @example 0x742d35Cc6634C0532925a3b844Bc454e4438f44e */
             address: string;
             /** @example US */
             countryCode?: string;
@@ -3373,9 +3667,9 @@ export interface components {
              */
             companyName?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /** @example Bank of America */
             bankName: string;
@@ -3410,9 +3704,9 @@ export interface components {
              */
             companyName?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /** @example Banco Atlántida */
             bankName: string;
@@ -3453,9 +3747,9 @@ export interface components {
              */
             companyName?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /** @example Banco Agrícola */
             bankName: string;
@@ -3496,9 +3790,9 @@ export interface components {
              */
             companyName?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /** @example Banpro */
             bankName: string;
@@ -3539,9 +3833,9 @@ export interface components {
              */
             companyName?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /** @example Banco Industrial */
             bankName: string;
@@ -3582,9 +3876,9 @@ export interface components {
              */
             companyName?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /** @example 10234567 */
             accountNumber: string;
@@ -3623,9 +3917,9 @@ export interface components {
              */
             companyName?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /** @example 10234567 */
             accountNumber: string;
@@ -3664,9 +3958,9 @@ export interface components {
              */
             companyName?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /** @example 123456789 */
             accountNumber: string;
@@ -3697,9 +3991,9 @@ export interface components {
              */
             companyName?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /** @example +573001234567 */
             account: string;
@@ -3730,9 +4024,9 @@ export interface components {
              */
             companyName?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             /** @example +576015555555 */
-            phone: string;
+            phone?: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /** @example 123456789 */
             accountNumber: string;
@@ -3748,34 +4042,25 @@ export interface components {
             countryCode: string;
         };
         BrebAccountDto: {
-            /**
-             * @description Required if companyName is not present
-             * @example John
-             */
+            /** @example John */
             firstName?: string;
             /** @example Carlos */
             middleName?: string;
-            /**
-             * @description Required if companyName is not present
-             * @example Doe
-             */
+            /** @example Doe */
             lastName?: string;
-            /**
-             * @description Required if firstName is not present
-             * @example Acme Corp
-             */
+            /** @example Acme Corp */
             companyName?: string;
             /** @example john.doe@example.com */
-            email: string;
+            email?: string;
             /** @example +576015555555 */
-            phone: string;
-            document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
+            phone?: string;
+            document?: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
             /**
              * @description BREB alias type (national ID, phone, email, etc.)
              * @example NATIONAL_ID
              * @enum {string}
              */
-            aliasType: "NATIONAL_ID" | "PHONE" | "EMAIL" | "ALPHANUMERIC" | "BUSINESS_ID";
+            aliasType?: "NATIONAL_ID" | "PHONE" | "EMAIL" | "ALPHANUMERIC" | "BUSINESS_ID";
             /**
              * @description BREB alias value
              * @example 1234567890
@@ -3785,7 +4070,7 @@ export interface components {
              * @description Country code for BREB (Colombia only)
              * @example CO
              */
-            countryCode: string;
+            countryCode?: string;
         };
         AccountDocumentDto: {
             /** @example 12345678 */
@@ -3794,7 +4079,7 @@ export interface components {
              * @example NATIONAL_IDENTITY_CARD
              * @enum {string}
              */
-            type: "NATIONAL_IDENTITY_CARD" | "PASSPORT" | "DRIVER_LICENSE" | "NIT" | "RFC" | "CURP" | "INE" | "USCC" | "RUT" | "CEDULA";
+            type: "NATIONAL_IDENTITY_CARD" | "PASSPORT" | "DRIVER_LICENSE" | "NIT" | "RFC" | "CURP" | "INE" | "USCC" | "RUT" | "CEDULA" | "NUIP" | "CE";
             /** @example CO */
             issuedCountryCode: string;
         };
@@ -4066,10 +4351,25 @@ export interface components {
              */
             alias?: string;
         };
+        TransfiyaUpdateAccountDto: {
+            document?: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
+            /**
+             * @description Phone or wallet
+             * @example +573001234567
+             */
+            account?: string;
+            /**
+             * @example PHONE_NUMBER
+             * @enum {string}
+             */
+            type?: "PHONE_NUMBER" | "WALLET";
+            /** @example CO */
+            countryCode?: string;
+        };
         UpdateAccountDto: {
             /** @example PSE */
             type: string;
-            data: components["schemas"]["PSEUpdateAccountDto"] | components["schemas"]["SPEIUpdateAccountDto"] | components["schemas"]["WALLETUpdateAccountDto"] | components["schemas"]["SwiftUpdateAccountDto"] | components["schemas"]["PixUpdateAccountDto"] | components["schemas"]["ACHHnUpdateAccountDto"] | components["schemas"]["ACHSvUpdateAccountDto"] | components["schemas"]["ACHNiUpdateAccountDto"] | components["schemas"]["ACHGtUpdateAccountDto"] | components["schemas"]["ACHPaUpdateAccountDto"] | components["schemas"]["ACHBoUpdateAccountDto"] | components["schemas"]["CciUpdateAccountDto"] | components["schemas"]["SinpeUpdateAccountDto"] | components["schemas"]["COELSAUpdateAccountDto"] | components["schemas"]["BrebUpdateAccountDto"] | components["schemas"]["SpiUpdateAccountDto"] | components["schemas"]["SpiPyUpdateAccountDto"] | components["schemas"]["SpiDoUpdateAccountDto"];
+            data: components["schemas"]["PSEUpdateAccountDto"] | components["schemas"]["SPEIUpdateAccountDto"] | components["schemas"]["WALLETUpdateAccountDto"] | components["schemas"]["SwiftUpdateAccountDto"] | components["schemas"]["PixUpdateAccountDto"] | components["schemas"]["ACHHnUpdateAccountDto"] | components["schemas"]["ACHSvUpdateAccountDto"] | components["schemas"]["ACHNiUpdateAccountDto"] | components["schemas"]["ACHGtUpdateAccountDto"] | components["schemas"]["ACHPaUpdateAccountDto"] | components["schemas"]["ACHBoUpdateAccountDto"] | components["schemas"]["CciUpdateAccountDto"] | components["schemas"]["SinpeUpdateAccountDto"] | components["schemas"]["COELSAUpdateAccountDto"] | components["schemas"]["BrebUpdateAccountDto"] | components["schemas"]["SpiUpdateAccountDto"] | components["schemas"]["SpiPyUpdateAccountDto"] | components["schemas"]["SpiDoUpdateAccountDto"] | components["schemas"]["TransfiyaUpdateAccountDto"];
         };
         UpdateAccountResponseDto: {
             /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
@@ -4171,7 +4471,7 @@ export interface components {
              * @example NIT
              * @enum {string}
              */
-            companyDocumentType?: "NIT" | "EIN" | "CNPJ" | "RFC" | "CUIT" | "USCC" | "RUT";
+            companyDocumentType?: "NIT" | "EIN" | "CNPJ" | "RFC" | "CUIT" | "USCC" | "RUT" | "CRN";
             /** @example 123456789 */
             documentNumber: string;
             /** @example CO */
@@ -4627,7 +4927,7 @@ export interface components {
              * @example POLYGON
              * @enum {string}
              */
-            cashOutMethod: "SPEI" | "POLYGON" | "ERC20" | "PSE" | "TRANSFIYA" | "SOLANA" | "BSC" | "TRON" | "WIRE" | "ACH" | "ACH_BO" | "SPI_DO" | "ACH_PA" | "ACH_GT" | "ACH_HN" | "ACH_NI" | "ACH_SV" | "CCI" | "COELSA" | "PIX" | "SINPE" | "SPI" | "SPI_PY" | "SWIFT" | "BREB";
+            cashOutMethod: "SPEI" | "POLYGON" | "ERC20" | "PSE" | "TRANSFIYA" | "SOLANA" | "BSC" | "TRON" | "WIRE" | "ACH" | "ACH_BO" | "SPI_DO" | "ACH_PA" | "ACH_GT" | "ACH_HN" | "ACH_NI" | "ACH_SV" | "CCI" | "COELSA" | "PIX" | "SINPE" | "SPI" | "SPI_PY" | "SWIFT" | "BREB" | "PRE_FUND" | "PRE_FUND_POLYGON" | "PRE_FUND_ERC20" | "PRE_FUND_SOLANA" | "PRE_FUND_TRON" | "PRE_FUND_ARBITRUM";
             /**
              * @description Flag to indicate if this is a fast pay quotation
              * @default false
@@ -4667,7 +4967,7 @@ export interface components {
              * @example POLYGON
              * @enum {string}
              */
-            cashOutMethod: "SPEI" | "POLYGON" | "ERC20" | "PSE" | "TRANSFIYA" | "SOLANA" | "BSC" | "TRON" | "WIRE" | "ACH" | "ACH_BO" | "SPI_DO" | "ACH_PA" | "ACH_GT" | "ACH_HN" | "ACH_NI" | "ACH_SV" | "CCI" | "COELSA" | "PIX" | "SINPE" | "SPI" | "SPI_PY" | "SWIFT" | "BREB";
+            cashOutMethod: "SPEI" | "POLYGON" | "ERC20" | "PSE" | "TRANSFIYA" | "SOLANA" | "BSC" | "TRON" | "WIRE" | "ACH" | "ACH_BO" | "SPI_DO" | "ACH_PA" | "ACH_GT" | "ACH_HN" | "ACH_NI" | "ACH_SV" | "CCI" | "COELSA" | "PIX" | "SINPE" | "SPI" | "SPI_PY" | "SWIFT" | "BREB" | "PRE_FUND" | "PRE_FUND_POLYGON" | "PRE_FUND_ERC20" | "PRE_FUND_SOLANA" | "PRE_FUND_TRON" | "PRE_FUND_ARBITRUM";
             /**
              * @description Flag to indicate if this is a fast pay quotation
              * @example false
@@ -4717,7 +5017,7 @@ export interface components {
              * @example POLYGON
              * @enum {string}
              */
-            cashOutMethod: "SPEI" | "POLYGON" | "ERC20" | "PSE" | "TRANSFIYA" | "SOLANA" | "BSC" | "TRON" | "WIRE" | "ACH" | "ACH_BO" | "SPI_DO" | "ACH_PA" | "ACH_GT" | "ACH_HN" | "ACH_NI" | "ACH_SV" | "CCI" | "COELSA" | "PIX" | "SINPE" | "SPI" | "SPI_PY" | "SWIFT" | "BREB";
+            cashOutMethod: "SPEI" | "POLYGON" | "ERC20" | "PSE" | "TRANSFIYA" | "SOLANA" | "BSC" | "TRON" | "WIRE" | "ACH" | "ACH_BO" | "SPI_DO" | "ACH_PA" | "ACH_GT" | "ACH_HN" | "ACH_NI" | "ACH_SV" | "CCI" | "COELSA" | "PIX" | "SINPE" | "SPI" | "SPI_PY" | "SWIFT" | "BREB" | "PRE_FUND" | "PRE_FUND_POLYGON" | "PRE_FUND_ERC20" | "PRE_FUND_SOLANA" | "PRE_FUND_TRON" | "PRE_FUND_ARBITRUM";
         };
         GetQuotationResponseDto: {
             /**
@@ -4743,7 +5043,7 @@ export interface components {
              * @example POLYGON
              * @enum {string}
              */
-            cashOutMethod: "SPEI" | "POLYGON" | "ERC20" | "PSE" | "TRANSFIYA" | "SOLANA" | "BSC" | "TRON" | "WIRE" | "ACH" | "ACH_BO" | "SPI_DO" | "ACH_PA" | "ACH_GT" | "ACH_HN" | "ACH_NI" | "ACH_SV" | "CCI" | "COELSA" | "PIX" | "SINPE" | "SPI" | "SPI_PY" | "SWIFT" | "BREB";
+            cashOutMethod: "SPEI" | "POLYGON" | "ERC20" | "PSE" | "TRANSFIYA" | "SOLANA" | "BSC" | "TRON" | "WIRE" | "ACH" | "ACH_BO" | "SPI_DO" | "ACH_PA" | "ACH_GT" | "ACH_HN" | "ACH_NI" | "ACH_SV" | "CCI" | "COELSA" | "PIX" | "SINPE" | "SPI" | "SPI_PY" | "SWIFT" | "BREB" | "PRE_FUND" | "PRE_FUND_POLYGON" | "PRE_FUND_ERC20" | "PRE_FUND_SOLANA" | "PRE_FUND_TRON" | "PRE_FUND_ARBITRUM";
             /**
              * @description Flag to indicate if this is a fast pay quotation
              * @default false
@@ -4874,7 +5174,7 @@ export interface components {
              * @example POLYGON
              * @enum {string}
              */
-            cashOutMethod: "SPEI" | "POLYGON" | "ERC20" | "PSE" | "TRANSFIYA" | "SOLANA" | "BSC" | "TRON" | "WIRE" | "ACH" | "ACH_BO" | "SPI_DO" | "ACH_PA" | "ACH_GT" | "ACH_HN" | "ACH_NI" | "ACH_SV" | "CCI" | "COELSA" | "PIX" | "SINPE" | "SPI" | "SPI_PY" | "SWIFT" | "BREB";
+            cashOutMethod: "SPEI" | "POLYGON" | "ERC20" | "PSE" | "TRANSFIYA" | "SOLANA" | "BSC" | "TRON" | "WIRE" | "ACH" | "ACH_BO" | "SPI_DO" | "ACH_PA" | "ACH_GT" | "ACH_HN" | "ACH_NI" | "ACH_SV" | "CCI" | "COELSA" | "PIX" | "SINPE" | "SPI" | "SPI_PY" | "SWIFT" | "BREB" | "PRE_FUND" | "PRE_FUND_POLYGON" | "PRE_FUND_ERC20" | "PRE_FUND_SOLANA" | "PRE_FUND_TRON" | "PRE_FUND_ARBITRUM";
             /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
             accountId: string;
             accounts?: components["schemas"]["CreateRampAccount"][];
@@ -4921,7 +5221,7 @@ export interface components {
             updatedAt: string;
         };
         PatchRampInputDto: {
-            accounts?: components["schemas"]["CreateRampAccount"][];
+            accounts: components["schemas"]["CreateRampAccount"][];
         };
         GetRampQueryResponseDto: {
             ramps: components["schemas"]["CreateRampResponseDto"][];
@@ -4960,7 +5260,7 @@ export interface components {
              * @example POLYGON
              * @enum {string}
              */
-            cashOutMethod: "SPEI" | "POLYGON" | "ERC20" | "PSE" | "TRANSFIYA" | "SOLANA" | "BSC" | "TRON" | "WIRE" | "ACH" | "ACH_BO" | "SPI_DO" | "ACH_PA" | "ACH_GT" | "ACH_HN" | "ACH_NI" | "ACH_SV" | "CCI" | "COELSA" | "PIX" | "SINPE" | "SPI" | "SPI_PY" | "SWIFT" | "BREB";
+            cashOutMethod: "SPEI" | "POLYGON" | "ERC20" | "PSE" | "TRANSFIYA" | "SOLANA" | "BSC" | "TRON" | "WIRE" | "ACH" | "ACH_BO" | "SPI_DO" | "ACH_PA" | "ACH_GT" | "ACH_HN" | "ACH_NI" | "ACH_SV" | "CCI" | "COELSA" | "PIX" | "SINPE" | "SPI" | "SPI_PY" | "SWIFT" | "BREB" | "PRE_FUND" | "PRE_FUND_POLYGON" | "PRE_FUND_ERC20" | "PRE_FUND_SOLANA" | "PRE_FUND_TRON" | "PRE_FUND_ARBITRUM";
             /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
             accountId: string;
             accounts?: components["schemas"]["CreateRampAccount"][];
@@ -5008,6 +5308,86 @@ export interface components {
         };
         GetRampStatusResponseDto: Record<string, never>;
         BackOfficeBatchFileCreate: Record<string, never>;
+        CreatePayinInputDto: {
+            /**
+             * @description The destination custodial account the payin will be credited to.
+             * @example e8d74b2f-86df-43b0-a9d9-72055a6b0432
+             */
+            preFundAccountId: string;
+            /**
+             * @example PSE
+             * @enum {string}
+             */
+            method: "PSE" | "SPEI" | "TRANSFIYA" | "POLYGON" | "ERC20" | "SOLANA" | "BSC" | "TRON";
+            /** @example 8000 */
+            amount: number;
+            /**
+             * @description identifier used to identify your existing payins
+             * @example d00e4f43-2022-42f3-ba1c-dcf4c1dcd934
+             */
+            externalId?: string;
+            /**
+             * @description Arbitrary object for client use.
+             * @example {
+             *       "orderId": "abc123",
+             *       "channel": "mobile"
+             *     }
+             */
+            metadata?: Record<string, never>;
+        };
+        CreatePayinResponseDto: {
+            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
+            id: string;
+            /** @example 8000 */
+            amount: number;
+            /**
+             * @example COP
+             * @enum {string}
+             */
+            currency: "COP" | "MXN" | "USDC" | "USDT";
+            /**
+             * @example PSE
+             * @enum {string}
+             */
+            method: "PSE" | "SPEI" | "TRANSFIYA" | "POLYGON" | "ERC20" | "SOLANA" | "BSC" | "TRON";
+            /** @description Deposit instructions for the customer to fund the payin: a crypto deposit address/network for crypto methods, or a virtual account for bank rails. */
+            paymentInfo?: string[];
+            /**
+             * @example CASH_IN_CREATED
+             * @enum {string}
+             */
+            status: "CREATED" | "COMPLETED" | "FAILED" | "ERROR" | "KYT_IN_CREATE" | "KYT_IN_PENDING" | "KYT_IN_PROCESSING" | "KYT_IN_COMPLETED" | "KYT_IN_FAILED" | "CASH_IN_CREATED" | "CASH_IN_REQUEST" | "CASH_IN_REQUESTED" | "CASH_IN_PENDING" | "CASH_IN_PROCESSING" | "CASH_IN_COMPLETED" | "CASH_IN_CANCELED" | "CASH_IN_REJECTED" | "CASH_IN_FAILED" | "CASH_IN_ERROR";
+            /**
+             * @description Notes about issues or observations related to the payin
+             * @example Payment processed successfully
+             */
+            details?: string;
+            /** @example d00e4f43-2022-42f3-ba1c-dcf4c1dcd934 */
+            externalId?: string;
+            /**
+             * @description Arbitrary object provided by the client at payin creation.
+             * @example {
+             *       "orderId": "abc123",
+             *       "channel": "mobile"
+             *     }
+             */
+            metadata?: Record<string, never>;
+            /**
+             * Format: date-time
+             * @example 2026-04-23T00:38:08.439Z
+             */
+            createdAt: string;
+            /**
+             * Format: date-time
+             * @example 2026-04-23T00:38:08.439Z
+             */
+            updatedAt: string;
+        };
+        GetPayinQueryResponseDto: {
+            payins: components["schemas"]["CreatePayinResponseDto"][];
+            /** @example 5 */
+            totalPage: number;
+        };
         GetBanksResponseDto: {
             /** @example 0001 */
             code: string;
@@ -5077,7 +5457,7 @@ export interface components {
              * @example USDC
              * @enum {string}
              */
-            currency: "USD" | "USDC" | "USDT";
+            currency: "COP" | "USD" | "USDC" | "USDT";
             /**
              * @example POLYGON
              * @enum {string}
@@ -5134,7 +5514,7 @@ export interface components {
              * @example USDC
              * @enum {string}
              */
-            currency: "USD" | "USDC" | "USDT";
+            currency: "COP" | "USD" | "USDC" | "USDT";
         };
         CreatePreFundVirtualAccountResponseDto: {
             /**
@@ -5153,7 +5533,7 @@ export interface components {
              * @example USDC
              * @enum {string}
              */
-            currency: "USD" | "USDC" | "USDT";
+            currency: "COP" | "USD" | "USDC" | "USDT";
             /**
              * @example POLYGON
              * @enum {string}
@@ -5172,147 +5552,19 @@ export interface components {
              */
             updatedAt: string;
         };
-        CreateVirtualAccountWithdrawalDto: {
-            /**
-             * @description Amount to withdraw
-             * @example 100
-             */
-            amount: number;
-            /**
-             * Format: uuid
-             * @description Destination account ID
-             * @example 4d23aa52-1b40-4584-a8ea-58aba6099c5c
-             */
-            accountId: string;
-        };
-        VirtualAccountWithdrawalResponseDto: {
-            /**
-             * Format: uuid
-             * @example e8d74b2f-86df-43b0-a9d9-72055a6b0432
-             */
-            id: string;
-            /**
-             * Format: uuid
-             * @example e8d74b2f-86df-43b0-a9d9-72055a6b0432
-             */
-            virtualAccountId: string;
-            /**
-             * Format: uuid
-             * @example e8d74b2f-86df-43b0-a9d9-72055a6b0432
-             */
-            customerId: string;
-            /**
-             * Format: uuid
-             * @example e8d74b2f-86df-43b0-a9d9-72055a6b0432
-             */
-            userId: string;
-            /** @example 8000 */
-            amount: number;
-            /** @example USDC */
-            currency: string;
-            /** @example POLYGON */
-            network: string;
-            /** @example 0x1234567890abcdef1234567890abcdef12345678 */
-            address: string;
-            /**
-             * @example PENDING
-             * @enum {string}
-             */
-            status: "PENDING" | "PROCESSING" | "COMPLETED" | "FAILED" | "REJECTED";
-            /** @example txn_abc123xyz */
-            transferId?: string;
-            /** @example https://polygonscan.com/tx/0xabc123 */
-            transferProof?: string;
-            /** @example {} */
-            metadata: Record<string, never>;
-            /** @example true */
-            active: boolean;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            createdAt: string;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            updatedAt: string;
-        };
-        WithdrawalItemDto: {
-            /**
-             * Format: uuid
-             * @example e8d74b2f-86df-43b0-a9d9-72055a6b0432
-             */
-            id: string;
-            /**
-             * Format: uuid
-             * @example e8d74b2f-86df-43b0-a9d9-72055a6b0432
-             */
-            virtualAccountId: string;
-            /**
-             * Format: uuid
-             * @example e8d74b2f-86df-43b0-a9d9-72055a6b0432
-             */
-            customerId: string;
-            /**
-             * Format: uuid
-             * @example e8d74b2f-86df-43b0-a9d9-72055a6b0432
-             */
-            userId: string;
-            /** @example 8000 */
-            amount: number;
-            /** @example USDC */
-            currency: string;
-            /** @example POLYGON */
-            network: string;
-            /** @example 0x1234567890abcdef1234567890abcdef12345678 */
-            address: string;
-            /**
-             * @example PENDING
-             * @enum {string}
-             */
-            status: "PENDING" | "PROCESSING" | "COMPLETED" | "FAILED" | "REJECTED";
-            /** @example txn_abc123xyz */
-            transferId?: string;
-            /** @example https://polygonscan.com/tx/0xabc123 */
-            transferProof?: string;
-            /** @example {} */
-            metadata: Record<string, never>;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            createdAt: string;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            updatedAt: string;
-        };
-        GetWithdrawalsResponseDto: {
-            withdrawals: components["schemas"]["WithdrawalItemDto"][];
-            /** @example 100 */
-            total: number;
-            /** @example 1 */
-            page: number;
-            /** @example 10 */
-            limit: number;
-            /** @example 10 */
-            totalPages: number;
-        };
         GenerateAccessTokenRequestDto: {
             /**
-             * @description User ID or Account ID
+             * @description User, account or customer ID of the caller's own customer
              * @example 550e8400-e29b-41d4-a716-446655440000
              */
             id: string;
             /**
-             * @description Type of ID provided (userId or accountId)
+             * @description Type of ID provided (userId, accountId or customerId). It must belong to the caller.
              * @default userId
              * @example userId
              * @enum {string}
              */
-            idType: "userId" | "accountId";
+            idType: "userId" | "accountId" | "customerId";
             /**
              * @description Sumsub level name
              * @example basic-kyc-level
@@ -5336,8 +5588,8 @@ export interface components {
              * @example BANK
              * @enum {string}
              */
-            type: "BANK" | "BREB";
-            account: components["schemas"]["PSEAccountDto"] | components["schemas"]["BrebAccountDto"];
+            type: "BANK" | "BREB" | "WALLET" | "ACH" | "WIRE" | "SWIFT";
+            account: components["schemas"]["PSEAccountDto"] | components["schemas"]["BrebAccountDto"] | components["schemas"]["WalletAccountDto"] | components["schemas"]["ACHAccountDto"] | components["schemas"]["WIREAccountDto"] | components["schemas"]["SwiftAccountDto"];
         };
         CreatePayoutInputDto: {
             /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
@@ -5350,6 +5602,14 @@ export interface components {
              * @example d00e4f43-2022-42f3-ba1c-dcf4c1dcd934
              */
             externalId?: string;
+            /**
+             * @description Arbitrary object for client use.
+             * @example {
+             *       "orderId": "abc123",
+             *       "channel": "mobile"
+             *     }
+             */
+            metadata?: Record<string, never>;
         };
         CreatePayoutResponseDto: {
             /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
@@ -5360,7 +5620,7 @@ export interface components {
              * @example COP
              * @enum {string}
              */
-            currency: "COP";
+            currency: "COP" | "USDC" | "USDT" | "USD";
             beneficiary: components["schemas"]["BeneficiaryDto"];
             /**
              * @example CASH_IN_CREATED
@@ -5373,12 +5633,32 @@ export interface components {
              */
             details?: string;
             /**
+             * @description Normalized failure reason. Present only when the payout failed and the reason is known.
+             * @example ACCOUNT_MISMATCH
+             * @enum {string}
+             */
+            errorCode?: "ACCOUNT_MISMATCH" | "INVALID_OR_NOT_FOUND" | "ACCOUNT_INACTIVE_OR_BLOCKED" | "ACCOUNT_UNAVAILABLE" | "INVALID_BENEFICIARY_DATA" | "AMOUNT_BELOW_MINIMUM" | "AMOUNT_ABOVE_MAXIMUM" | "MONTHLY_LIMIT_REACHED" | "DUPLICATE_TRANSACTION" | "REJECTED_BY_ENTITY" | "TRANSACTION_DECLINED" | "SECURITY_REJECTION" | "TECHNICAL_ERROR" | "PROCESSING_ERROR";
+            /**
+             * @description What to do about the failure: FIX_AND_RETRY (fix the beneficiary data or amount and create a new payout), RETRY (create a new payout later), CONTACT_SUPPORT (contact KillB support). Present only together with errorCode.
+             * @example FIX_AND_RETRY
+             * @enum {string}
+             */
+            errorAction?: "FIX_AND_RETRY" | "RETRY" | "CONTACT_SUPPORT";
+            /**
              * @description Proof of payment for the payout transfer
              * @example https://example.com/proof.pdf
              */
             transferProof?: string;
             /** @example d00e4f43-2022-42f3-ba1c-dcf4c1dcd934 */
             externalId?: string;
+            /**
+             * @description Arbitrary object provided by the client at payout creation.
+             * @example {
+             *       "orderId": "abc123",
+             *       "channel": "mobile"
+             *     }
+             */
+            metadata?: Record<string, never>;
             /**
              * Format: date-time
              * @example 2026-04-23T00:38:08.439Z
@@ -5390,10 +5670,161 @@ export interface components {
              */
             updatedAt: string;
         };
+        BatchPayoutItemDto: {
+            /** @example 8000 */
+            amount: number;
+            beneficiary: components["schemas"]["BeneficiaryDto"];
+            /** @description Per-item idempotency reference. Auto-derived if omitted. */
+            externalId?: string;
+        };
+        CreateBatchPayoutInputDto: {
+            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
+            preFundAccountId: string;
+            items: components["schemas"]["BatchPayoutItemDto"][];
+            /**
+             * @example {
+             *       "orderId": "abc123"
+             *     }
+             */
+            metadata?: Record<string, never>;
+        };
         GetPayoutQueryResponseDto: {
             payouts: components["schemas"]["CreatePayoutResponseDto"][];
             /** @example 5 */
             totalPage: number;
+        };
+        GetBeneficiaryListResponseDto: {
+            beneficiaries: components["schemas"]["BeneficiaryDto"][];
+            total: number;
+            totalPage: number;
+            /** @description Count per status for tabs */
+            statusCounts: Record<string, never>;
+        };
+        BeneficiaryDocumentDto: {
+            type?: string;
+            number?: string;
+            issuedCountryCode?: string;
+        };
+        BeneficiaryAccountDto: {
+            id: string;
+            type: string;
+            status: string;
+            data: Record<string, never>;
+            complianceUrl?: string;
+            externalId?: string;
+            /** Format: date-time */
+            createdAt: string;
+        };
+        BeneficiaryDetailDto: {
+            id: string;
+            customerId: string;
+            firstName?: string;
+            lastName?: string;
+            companyName?: string;
+            document?: components["schemas"]["BeneficiaryDocumentDto"];
+            email?: string;
+            phone?: string;
+            /** @enum {string} */
+            status: "ACTIVE" | "PENDING" | "REJECTED" | "INACTIVE";
+            accountsCount: number;
+            /** Format: date-time */
+            createdAt: string;
+            /** Format: date-time */
+            updatedAt: string;
+            accounts: components["schemas"]["BeneficiaryAccountDto"][];
+        };
+        CreateConversionInputDto: {
+            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
+            sourceAccountId: string;
+            /** @example a3c91f5b-12de-47a0-b8d1-63084c7b0321 */
+            destinationAccountId: string;
+            /** @example f7e34b2c-95ab-43c0-a8d0-72145a6b1543 */
+            quotationId: string;
+            /**
+             * @description Identifier used to reference your existing conversions
+             * @example d00e4f43-2022-42f3-ba1c-dcf4c1dcd934
+             */
+            externalId?: string;
+            /**
+             * @description Arbitrary object for client use.
+             * @example {
+             *       "orderId": "abc123",
+             *       "channel": "mobile"
+             *     }
+             */
+            metadata?: Record<string, never>;
+        };
+        CreateConversionResponseDto: {
+            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
+            id: string;
+            /** @example COP */
+            fromCurrency: string;
+            /** @example USDC */
+            toCurrency: string;
+            /** @example 100000 */
+            fromAmount: number;
+            /** @example 25.5 */
+            toAmount: number;
+            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
+            sourceAccountId: string;
+            /** @example a3c91f5b-12de-47a0-b8d1-63084c7b0321 */
+            destinationAccountId: string;
+            /** @example f7e34b2c-95ab-43c0-a8d0-72145a6b1543 */
+            quotationId: string;
+            /**
+             * @example CREATED
+             * @enum {string}
+             */
+            status: "CREATED" | "CONVERSION_REQUEST" | "CONVERSION_REQUESTED" | "CONVERSION_PENDING" | "CONVERSION_PROCESSING" | "CONVERSION_COMPLETED" | "COMPLETED" | "FAILED" | "ERROR" | "CANCELED" | "REJECTED" | "EXPIRED" | "REFUND_CREATE" | "REFUND_CREATED" | "REFUND_REQUEST" | "REFUND_REQUESTED" | "REFUND_PENDING" | "REFUND_PROCESSING" | "REFUND_COMPLETED" | "REFUND_FAILED" | "REFUNDED";
+            /** @example 1 */
+            marketRate: number;
+            /** @example 1 */
+            effectiveRate: number;
+            /** @example 0.01 */
+            feePercentage: number;
+            /** @example 1 */
+            fxRate: number;
+            /** @example 0.01 */
+            feeAmount: number;
+            /**
+             * @description Notes about issues or observations related to the conversion
+             * @example Conversion processed successfully
+             */
+            details?: string;
+            /** @example d00e4f43-2022-42f3-ba1c-dcf4c1dcd934 */
+            externalId?: string;
+            /**
+             * @description Arbitrary object provided by the client at conversion creation.
+             * @example {
+             *       "orderId": "abc123",
+             *       "channel": "mobile"
+             *     }
+             */
+            metadata?: Record<string, never>;
+            /**
+             * Format: date-time
+             * @example 2026-04-23T00:38:08.439Z
+             */
+            createdAt: string;
+            /**
+             * Format: date-time
+             * @example 2026-04-23T00:38:08.439Z
+             */
+            updatedAt: string;
+        };
+        GetConversionQueryResponseDto: {
+            conversions: components["schemas"]["CreateConversionResponseDto"][];
+            /** @example 5 */
+            totalPage: number;
+            /**
+             * @example {
+             *       "all": 25,
+             *       "processing": 0,
+             *       "completed": 22,
+             *       "failed": 3
+             *     }
+             */
+            statusCounts: Record<string, never>;
         };
     };
     responses: never;
@@ -5685,6 +6116,120 @@ export interface operations {
             };
         };
     };
+    AuthController_getLoginIpConfirmationDetails: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["LoginIpConfirmationTokenDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LoginIpConfirmationDetailsResponseDto"];
+                };
+            };
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    options5: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    AuthController_confirmLoginIp: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["LoginIpConfirmationTokenDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LoginIpConfirmationConfirmResponseDto"];
+                };
+            };
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    options6: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
     AuthController_confirmEmail: {
         parameters: {
             query: {
@@ -5722,7 +6267,7 @@ export interface operations {
             };
         };
     };
-    options5: {
+    options7: {
         parameters: {
             query: {
                 token: string;
@@ -5777,7 +6322,7 @@ export interface operations {
             };
         };
     };
-    options6: {
+    options8: {
         parameters: {
             query?: never;
             header?: never;
@@ -5834,7 +6379,7 @@ export interface operations {
             };
         };
     };
-    options7: {
+    options9: {
         parameters: {
             query?: never;
             header?: never;
@@ -5887,7 +6432,7 @@ export interface operations {
             };
         };
     };
-    options8: {
+    options10: {
         parameters: {
             query?: never;
             header?: never;
@@ -5944,7 +6489,7 @@ export interface operations {
             };
         };
     };
-    options9: {
+    options11: {
         parameters: {
             query?: never;
             header?: never;
@@ -6001,7 +6546,7 @@ export interface operations {
             };
         };
     };
-    options10: {
+    options12: {
         parameters: {
             query?: never;
             header?: never;
@@ -6058,7 +6603,7 @@ export interface operations {
             };
         };
     };
-    options11: {
+    options13: {
         parameters: {
             query?: never;
             header?: never;
@@ -6115,7 +6660,7 @@ export interface operations {
             };
         };
     };
-    options12: {
+    options14: {
         parameters: {
             query?: never;
             header?: never;
@@ -6207,7 +6752,7 @@ export interface operations {
             };
         };
     };
-    options13: {
+    options15: {
         parameters: {
             query?: never;
             header?: never;
@@ -6260,7 +6805,7 @@ export interface operations {
             };
         };
     };
-    options14: {
+    options16: {
         parameters: {
             query?: never;
             header?: never;
@@ -6317,7 +6862,7 @@ export interface operations {
             };
         };
     };
-    options15: {
+    options17: {
         parameters: {
             query?: never;
             header?: never;
@@ -6370,7 +6915,7 @@ export interface operations {
             };
         };
     };
-    options16: {
+    options18: {
         parameters: {
             query?: never;
             header?: never;
@@ -6423,7 +6968,46 @@ export interface operations {
             };
         };
     };
-    options17: {
+    CustomerController_createBalance: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateBalanceDto"];
+            };
+        };
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CreateBalanceResponseDto"];
+                };
+            };
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    options19: {
         parameters: {
             query?: never;
             header?: never;
@@ -6480,7 +7064,7 @@ export interface operations {
             };
         };
     };
-    options18: {
+    options20: {
         parameters: {
             query?: never;
             header?: never;
@@ -6533,7 +7117,7 @@ export interface operations {
             };
         };
     };
-    options19: {
+    options21: {
         parameters: {
             query?: never;
             header?: never;
@@ -6586,7 +7170,7 @@ export interface operations {
             };
         };
     };
-    options20: {
+    options22: {
         parameters: {
             query?: never;
             header?: never;
@@ -6643,7 +7227,7 @@ export interface operations {
             };
         };
     };
-    options21: {
+    options23: {
         parameters: {
             query?: never;
             header?: never;
@@ -6696,7 +7280,7 @@ export interface operations {
             };
         };
     };
-    options22: {
+    options24: {
         parameters: {
             query?: never;
             header?: never;
@@ -6751,7 +7335,7 @@ export interface operations {
             };
         };
     };
-    options23: {
+    options25: {
         parameters: {
             query?: never;
             header?: never;
@@ -6806,7 +7390,7 @@ export interface operations {
             };
         };
     };
-    options24: {
+    options26: {
         parameters: {
             query?: never;
             header?: never;
@@ -6868,7 +7452,7 @@ export interface operations {
             };
         };
     };
-    options25: {
+    options27: {
         parameters: {
             query?: never;
             header?: never;
@@ -6926,7 +7510,7 @@ export interface operations {
             };
         };
     };
-    options26: {
+    options28: {
         parameters: {
             query?: never;
             header?: never;
@@ -7043,7 +7627,7 @@ export interface operations {
             };
         };
     };
-    options27: {
+    options29: {
         parameters: {
             query?: never;
             header?: never;
@@ -7096,7 +7680,7 @@ export interface operations {
             };
         };
     };
-    options28: {
+    options30: {
         parameters: {
             query?: never;
             header?: never;
@@ -7225,7 +7809,7 @@ export interface operations {
             };
         };
     };
-    options29: {
+    options31: {
         parameters: {
             query?: never;
             header?: never;
@@ -7323,7 +7907,7 @@ export interface operations {
             };
         };
     };
-    options30: {
+    options32: {
         parameters: {
             query?: never;
             header?: never;
@@ -7378,7 +7962,7 @@ export interface operations {
             };
         };
     };
-    options31: {
+    options33: {
         parameters: {
             query?: never;
             header?: never;
@@ -7503,7 +8087,7 @@ export interface operations {
             };
         };
     };
-    options32: {
+    options34: {
         parameters: {
             query?: never;
             header?: never;
@@ -7657,7 +8241,7 @@ export interface operations {
             };
         };
     };
-    options33: {
+    options35: {
         parameters: {
             query?: never;
             header?: never;
@@ -7747,7 +8331,7 @@ export interface operations {
             };
         };
     };
-    options34: {
+    options36: {
         parameters: {
             query?: never;
             header?: never;
@@ -7845,7 +8429,7 @@ export interface operations {
             };
         };
     };
-    options35: {
+    options37: {
         parameters: {
             query?: never;
             header?: never;
@@ -7904,7 +8488,7 @@ export interface operations {
             };
         };
     };
-    options36: {
+    options38: {
         parameters: {
             query?: {
                 /** @description Comma-separated list of account types to export (PSE, SPEI, PIX, CCI, SINPE, WALLET, ACH, ACH_HN, ACH_SV, ACH_NI, ACH_GT, ACH_PA, ACH_BO, WIRE, SWIFT, COELSA, BREB, TRANSFIYA, SPI, SPI_PY, SPI_DO) */
@@ -7961,7 +8545,7 @@ export interface operations {
             };
         };
     };
-    options37: {
+    options39: {
         parameters: {
             query?: never;
             header?: never;
@@ -8021,7 +8605,7 @@ export interface operations {
             };
         };
     };
-    options38: {
+    options40: {
         parameters: {
             query?: never;
             header?: never;
@@ -8076,7 +8660,7 @@ export interface operations {
             };
         };
     };
-    options39: {
+    options41: {
         parameters: {
             query?: never;
             header?: never;
@@ -8162,7 +8746,7 @@ export interface operations {
             };
         };
     };
-    options40: {
+    options42: {
         parameters: {
             query?: never;
             header?: never;
@@ -8306,7 +8890,7 @@ export interface operations {
             };
         };
     };
-    options41: {
+    options43: {
         parameters: {
             query?: never;
             header?: never;
@@ -8450,7 +9034,7 @@ export interface operations {
             };
         };
     };
-    options42: {
+    options44: {
         parameters: {
             query?: never;
             header?: never;
@@ -8539,7 +9123,7 @@ export interface operations {
             };
         };
     };
-    options43: {
+    options45: {
         parameters: {
             query?: never;
             header?: never;
@@ -8675,7 +9259,7 @@ export interface operations {
             };
         };
     };
-    options44: {
+    options46: {
         parameters: {
             query?: never;
             header?: never;
@@ -8724,7 +9308,7 @@ export interface operations {
             };
         };
     };
-    options45: {
+    options47: {
         parameters: {
             query?: never;
             header?: never;
@@ -8783,7 +9367,7 @@ export interface operations {
             };
         };
     };
-    options46: {
+    options48: {
         parameters: {
             query: {
                 limit: number;
@@ -8841,7 +9425,7 @@ export interface operations {
             };
         };
     };
-    options47: {
+    options49: {
         parameters: {
             query?: never;
             header?: never;
@@ -8900,7 +9484,7 @@ export interface operations {
             };
         };
     };
-    options48: {
+    options50: {
         parameters: {
             query?: never;
             header?: never;
@@ -8957,7 +9541,7 @@ export interface operations {
             };
         };
     };
-    options49: {
+    options51: {
         parameters: {
             query?: never;
             header?: never;
@@ -9018,7 +9602,7 @@ export interface operations {
             };
         };
     };
-    options50: {
+    options52: {
         parameters: {
             query?: {
                 limit?: number;
@@ -9081,7 +9665,7 @@ export interface operations {
             };
         };
     };
-    options51: {
+    options53: {
         parameters: {
             query?: never;
             header?: never;
@@ -9140,7 +9724,7 @@ export interface operations {
             };
         };
     };
-    options52: {
+    options54: {
         parameters: {
             query?: never;
             header?: never;
@@ -9195,7 +9779,7 @@ export interface operations {
             };
         };
     };
-    options53: {
+    options55: {
         parameters: {
             query?: never;
             header?: never;
@@ -9253,7 +9837,7 @@ export interface operations {
             };
         };
     };
-    options54: {
+    options56: {
         parameters: {
             query?: never;
             header?: never;
@@ -9311,7 +9895,7 @@ export interface operations {
             };
         };
     };
-    options55: {
+    options57: {
         parameters: {
             query?: never;
             header?: never;
@@ -9370,7 +9954,7 @@ export interface operations {
             };
         };
     };
-    options56: {
+    options58: {
         parameters: {
             query?: never;
             header?: never;
@@ -9425,7 +10009,7 @@ export interface operations {
             };
         };
     };
-    options57: {
+    options59: {
         parameters: {
             query?: never;
             header?: never;
@@ -9525,7 +10109,7 @@ export interface operations {
             };
         };
     };
-    options58: {
+    options60: {
         parameters: {
             query?: never;
             header?: never;
@@ -9624,7 +10208,7 @@ export interface operations {
             };
         };
     };
-    options59: {
+    options61: {
         parameters: {
             query?: never;
             header?: never;
@@ -9679,7 +10263,7 @@ export interface operations {
             };
         };
     };
-    options60: {
+    options62: {
         parameters: {
             query?: never;
             header?: never;
@@ -9785,7 +10369,7 @@ export interface operations {
             };
         };
     };
-    options61: {
+    options63: {
         parameters: {
             query?: never;
             header?: never;
@@ -9842,7 +10426,7 @@ export interface operations {
             };
         };
     };
-    options62: {
+    options64: {
         parameters: {
             query?: never;
             header?: never;
@@ -9881,7 +10465,168 @@ export interface operations {
             };
         };
     };
-    options63: {
+    options65: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    PayinController_getQuery: {
+        parameters: {
+            query?: {
+                limit?: number;
+                page?: number;
+                id?: string;
+                externalId?: string;
+                status?: "CREATED" | "COMPLETED" | "FAILED" | "ERROR" | "KYT_IN_CREATE" | "KYT_IN_PENDING" | "KYT_IN_PROCESSING" | "KYT_IN_COMPLETED" | "KYT_IN_FAILED" | "CASH_IN_CREATED" | "CASH_IN_REQUEST" | "CASH_IN_REQUESTED" | "CASH_IN_PENDING" | "CASH_IN_PROCESSING" | "CASH_IN_COMPLETED" | "CASH_IN_CANCELED" | "CASH_IN_REJECTED" | "CASH_IN_FAILED" | "CASH_IN_ERROR";
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GetPayinQueryResponseDto"];
+                };
+            };
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    PayinController_create: {
+        parameters: {
+            query?: never;
+            header?: {
+                /** @description Unique key to ensure idempotent request handling. If a request with the same key was already processed, the cached response is returned. */
+                "Idempotency-Key"?: string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreatePayinInputDto"];
+            };
+        };
+        responses: {
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CreatePayinResponseDto"];
+                };
+            };
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    options66: {
+        parameters: {
+            query?: never;
+            header?: {
+                /** @description Unique key to ensure idempotent request handling. If a request with the same key was already processed, the cached response is returned. */
+                "Idempotency-Key"?: string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    PayinController_getById: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CreatePayinResponseDto"];
+                };
+            };
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    options67: {
         parameters: {
             query?: never;
             header?: never;
@@ -9938,7 +10683,7 @@ export interface operations {
             };
         };
     };
-    options64: {
+    options68: {
         parameters: {
             query: {
                 countryCode: string;
@@ -9995,7 +10740,7 @@ export interface operations {
             };
         };
     };
-    options65: {
+    options69: {
         parameters: {
             query?: never;
             header?: never;
@@ -10050,7 +10795,7 @@ export interface operations {
             };
         };
     };
-    options66: {
+    options70: {
         parameters: {
             query?: never;
             header?: never;
@@ -10080,7 +10825,7 @@ export interface operations {
                 /** @description Filter by network */
                 network?: "POLYGON" | "ERC20" | "SOLANA" | "TRON" | "ARBITRUM" | "BSC";
                 /** @description Filter by currency */
-                currency?: "USD" | "USDC" | "USDT";
+                currency?: "COP" | "USD" | "USDC" | "USDT";
                 /** @description Filter by user ID */
                 userId?: string;
                 /** @description Filter by start date */
@@ -10159,7 +10904,7 @@ export interface operations {
             };
         };
     };
-    options67: {
+    options71: {
         parameters: {
             query?: {
                 /** @description Page number */
@@ -10171,211 +10916,13 @@ export interface operations {
                 /** @description Filter by network */
                 network?: "POLYGON" | "ERC20" | "SOLANA" | "TRON" | "ARBITRUM" | "BSC";
                 /** @description Filter by currency */
-                currency?: "USD" | "USDC" | "USDT";
+                currency?: "COP" | "USD" | "USDC" | "USDT";
                 /** @description Filter by user ID */
                 userId?: string;
                 /** @description Filter by start date */
                 startDate?: string;
                 /** @description Filter by end date */
                 endDate?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    VirtualAccountsController_getWithdrawals: {
-        parameters: {
-            query?: {
-                /** @description Withdrawal status filter */
-                status?: "PENDING" | "PROCESSING" | "COMPLETED" | "FAILED" | "REJECTED";
-                /** @description Filter by start date */
-                startDate?: string;
-                /** @description Filter by end date */
-                endDate?: string;
-                /** @description Page number */
-                page?: number;
-                /** @description Items per page */
-                limit?: number;
-            };
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["GetWithdrawalsResponseDto"];
-                };
-            };
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Virtual account not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    VirtualAccountsController_createWithdrawal: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateVirtualAccountWithdrawalDto"];
-            };
-        };
-        responses: {
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["VirtualAccountWithdrawalResponseDto"];
-                };
-            };
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Virtual account not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options68: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    VirtualAccountsController_getAllWithdrawals: {
-        parameters: {
-            query?: {
-                /** @description Withdrawal status filter */
-                status?: "PENDING" | "PROCESSING" | "COMPLETED" | "FAILED" | "REJECTED";
-                /** @description Filter by start date */
-                startDate?: string;
-                /** @description Filter by end date */
-                endDate?: string;
-                /** @description Page number */
-                page?: number;
-                /** @description Items per page */
-                limit?: number;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["GetWithdrawalsResponseDto"];
-                };
-            };
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options69: {
-        parameters: {
-            query?: {
-                /** @description Withdrawal status filter */
-                status?: "PENDING" | "PROCESSING" | "COMPLETED" | "FAILED" | "REJECTED";
-                /** @description Filter by start date */
-                startDate?: string;
-                /** @description Filter by end date */
-                endDate?: string;
-                /** @description Page number */
-                page?: number;
-                /** @description Items per page */
-                limit?: number;
             };
             header?: never;
             path?: never;
@@ -10431,7 +10978,7 @@ export interface operations {
             };
         };
     };
-    options70: {
+    options72: {
         parameters: {
             query?: never;
             header?: never;
@@ -10456,7 +11003,7 @@ export interface operations {
                 page?: number;
                 id?: string;
                 externalId?: string;
-                status?: string;
+                status?: "CREATED" | "COMPLETED" | "FAILED" | "ERROR" | "REFUNDED" | "CASH_IN_CREATED" | "CASH_IN_REQUEST" | "CASH_IN_REQUESTED" | "CASH_IN_PENDING" | "CASH_IN_PROCESSING" | "CASH_IN_COMPLETED" | "CASH_IN_CANCELED" | "CASH_IN_REJECTED" | "CASH_IN_FAILED" | "CASH_IN_ERROR" | "KYT_OUT_CREATE" | "KYT_OUT_PENDING" | "KYT_OUT_PROCESSING" | "KYT_OUT_COMPLETED" | "KYT_OUT_FAILED" | "CASH_OUT_CREATE" | "CASH_OUT_CREATED" | "CASH_OUT_REQUEST" | "CASH_OUT_REQUESTED" | "CASH_OUT_PENDING" | "CASH_OUT_PENDING_FILE" | "CASH_OUT_PROCESSING" | "CASH_OUT_COMPLETED" | "CASH_OUT_CANCELED" | "CASH_OUT_FAILED" | "CASH_OUT_ERROR" | "REFUND_CREATE" | "REFUND_CREATED" | "REFUND_REQUEST" | "REFUND_REQUESTED" | "REFUND_PENDING" | "REFUND_PROCESSING" | "REFUND_COMPLETED" | "REFUND_FAILED";
             };
             header?: never;
             path?: never;
@@ -10532,7 +11079,62 @@ export interface operations {
             };
         };
     };
-    options71: {
+    options73: {
+        parameters: {
+            query?: never;
+            header?: {
+                /** @description Unique key to ensure idempotent request handling. If a request with the same key was already processed, the cached response is returned. */
+                "Idempotency-Key"?: string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    PayoutController_createBatch: {
+        parameters: {
+            query?: never;
+            header?: {
+                /** @description Unique key to ensure idempotent request handling. If a request with the same key was already processed, the cached response is returned. */
+                "Idempotency-Key"?: string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateBatchPayoutInputDto"];
+            };
+        };
+        responses: {
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    options74: {
         parameters: {
             query?: never;
             header?: {
@@ -10590,7 +11192,325 @@ export interface operations {
             };
         };
     };
-    options72: {
+    options75: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    BeneficiaryController_list: {
+        parameters: {
+            query?: {
+                status?: "ACTIVE" | "PENDING" | "REJECTED" | "INACTIVE";
+                /** @description Search by name, document or email */
+                search?: string;
+                limit?: number;
+                page?: number;
+                /** @description Filter to beneficiaries having an instruction of these account types (comma-separated) */
+                accountType?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GetBeneficiaryListResponseDto"];
+                };
+            };
+        };
+    };
+    options76: {
+        parameters: {
+            query?: {
+                status?: "ACTIVE" | "PENDING" | "REJECTED" | "INACTIVE";
+                /** @description Search by name, document or email */
+                search?: string;
+                limit?: number;
+                page?: number;
+                /** @description Filter to beneficiaries having an instruction of these account types (comma-separated) */
+                accountType?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    BeneficiaryController_lookup: {
+        parameters: {
+            query: {
+                documentNumber: string;
+                email: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    options77: {
+        parameters: {
+            query: {
+                documentNumber: string;
+                email: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    BeneficiaryController_getById: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BeneficiaryDetailDto"];
+                };
+            };
+        };
+    };
+    BeneficiaryController_delete: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    options78: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    ConversionController_getQuery: {
+        parameters: {
+            query?: {
+                limit?: number;
+                page?: number;
+                id?: string;
+                externalId?: string;
+                status?: "CREATED" | "CONVERSION_REQUEST" | "CONVERSION_REQUESTED" | "CONVERSION_PENDING" | "CONVERSION_PROCESSING" | "CONVERSION_COMPLETED" | "COMPLETED" | "FAILED" | "ERROR" | "CANCELED" | "REJECTED" | "EXPIRED" | "REFUND_CREATE" | "REFUND_CREATED" | "REFUND_REQUEST" | "REFUND_REQUESTED" | "REFUND_PENDING" | "REFUND_PROCESSING" | "REFUND_COMPLETED" | "REFUND_FAILED" | "REFUNDED";
+                statusGroup?: "processing" | "completed" | "failed";
+                fromDate?: string;
+                toDate?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GetConversionQueryResponseDto"];
+                };
+            };
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    ConversionController_create: {
+        parameters: {
+            query?: never;
+            header?: {
+                /** @description Unique key to ensure idempotent request handling. If a request with the same key was already processed, the cached response is returned. */
+                "Idempotency-Key"?: string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateConversionInputDto"];
+            };
+        };
+        responses: {
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CreateConversionResponseDto"];
+                };
+            };
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    options79: {
+        parameters: {
+            query?: never;
+            header?: {
+                /** @description Unique key to ensure idempotent request handling. If a request with the same key was already processed, the cached response is returned. */
+                "Idempotency-Key"?: string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    ConversionController_getById: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CreateConversionResponseDto"];
+                };
+            };
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    options80: {
         parameters: {
             query?: never;
             header?: never;
@@ -10630,7 +11550,7 @@ export interface operations {
             };
         };
     };
-    options73: {
+    options81: {
         parameters: {
             query?: never;
             header?: never;
