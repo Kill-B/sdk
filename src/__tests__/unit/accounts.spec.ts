@@ -1,5 +1,5 @@
 import { Accounts } from '../../accounts';
-import { AccountKycProfile, CreateAccountInput } from '../../types';
+import { AccountKycProfile, CreateAccountInput, UpdateAccountInput } from '../../types';
 
 const config = {
   testEnv: true,
@@ -35,6 +35,21 @@ describe('Accounts.create', () => {
 
     expect(postSpy).toHaveBeenCalledWith('api/v2/accounts', body);
     expect((postSpy.mock.calls[0]?.[1] as CreateAccountInput).data).toMatchObject({ nationality: 'CO', kycProfile });
+    expect(result).toEqual({ id: 'account-1' });
+  });
+});
+
+describe('Accounts.update', () => {
+  it('should PATCH api/v2/accounts/{id} with the UpdateAccountDto body and return the response data', async () => {
+    const accounts = new Accounts(config);
+    jest.spyOn(accounts as any, 'authenticateCheck').mockResolvedValue(undefined);
+    const patchSpy = jest.spyOn((accounts as any).api, 'patch').mockResolvedValue({ data: { id: 'account-1' } });
+
+    const body: UpdateAccountInput = { type: 'PSE', data: { accountNumber: '1234567890', bankCode: '0001' } };
+
+    const result = await accounts.update('account-1', body);
+
+    expect(patchSpy).toHaveBeenCalledWith('api/v2/accounts/account-1', body);
     expect(result).toEqual({ id: 'account-1' });
   });
 });

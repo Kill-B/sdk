@@ -1,5 +1,11 @@
 import { ApiRequest } from './apiRequest';
-import { components, CreateAccountInput, CreateAccountResponse } from './types';
+import {
+  components,
+  CreateAccountInput,
+  CreateAccountResponse,
+  UpdateAccountInput,
+  UpdateAccountResponse,
+} from './types';
 
 /**
  * The Accounts class provides methods for managing accounts.
@@ -30,16 +36,13 @@ export class Accounts extends ApiRequest {
    * Updates an existing account.
    *
    * This method sends a PATCH request to the '/accounts/{id}' endpoint with the provided body.
-   * The body should conform to the 'UpdateAccountResponseDto' schema.
+   * The body should conform to the 'UpdateAccountDto' schema.
    *
    * @param id - The ID of the account to be updated.
-   * @param body - The data for the account update. Should conform to the 'UpdateAccountResponseDto' schema.
-   * @returns A promise that resolves to the updated account data, conforming to the 'CreateAccountResponseDto' schema.
+   * @param body - The data for the account update. Should conform to the 'UpdateAccountDto' schema.
+   * @returns A promise that resolves to the updated account data, conforming to the 'UpdateAccountResponseDto' schema.
    */
-  public async update(
-    id: string,
-    body: components['schemas']['UpdateAccountResponseDto'],
-  ): Promise<components['schemas']['CreateAccountResponseDto']> {
+  public async update(id: string, body: UpdateAccountInput): Promise<UpdateAccountResponse> {
     await this.authenticateCheck();
     const response = await this.api.patch(`api/v2/accounts/${id}`, body);
     return response.data;
