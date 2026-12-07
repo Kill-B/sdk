@@ -91,6 +91,28 @@ export interface paths {
         patch?: never;
         trace?: never;
     };
+    "/api/v2/auth/terms-acceptance": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Terms and Conditions acceptance status of the authenticated user */
+        get: operations["AuthController_getTermsAcceptance"];
+        put?: never;
+        /** Record that the authenticated user accepts the current Terms and Conditions */
+        post: operations["AuthController_acceptTerms"];
+        delete?: never;
+        /**
+         * Options
+         * @description Options method
+         */
+        options: operations["options4"];
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
     "/api/v2/auth/login/otp": {
         parameters: {
             query?: never;
@@ -107,7 +129,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options4"];
+        options: operations["options5"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -131,7 +153,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options5"];
+        options: operations["options6"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -155,7 +177,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options6"];
+        options: operations["options7"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -176,7 +198,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options7"];
+        options: operations["options8"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -197,7 +219,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options8"];
+        options: operations["options9"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -218,7 +240,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options9"];
+        options: operations["options10"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -239,7 +261,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options10"];
+        options: operations["options11"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -260,7 +282,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options11"];
+        options: operations["options12"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -281,7 +303,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options12"];
+        options: operations["options13"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -302,7 +324,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options13"];
+        options: operations["options14"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -326,7 +348,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options14"];
+        options: operations["options15"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -348,7 +370,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options15"];
+        options: operations["options16"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -372,7 +394,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options16"];
+        options: operations["options17"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -393,7 +415,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options17"];
+        options: operations["options18"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -414,7 +436,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options18"];
+        options: operations["options19"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -436,7 +458,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options19"];
+        options: operations["options20"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -457,7 +479,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options20"];
+        options: operations["options21"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -478,7 +500,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options21"];
+        options: operations["options22"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -499,7 +521,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options22"];
+        options: operations["options23"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -520,7 +542,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options23"];
+        options: operations["options24"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -541,7 +563,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options24"];
+        options: operations["options25"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -562,7 +584,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options25"];
+        options: operations["options26"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -583,7 +605,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options26"];
+        options: operations["options27"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -604,7 +626,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options27"];
+        options: operations["options28"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -625,7 +647,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options28"];
+        options: operations["options29"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -647,7 +669,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options29"];
+        options: operations["options30"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -668,7 +690,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options30"];
+        options: operations["options31"];
         head?: never;
         /** Set favorite user for customer */
         patch: operations["UserController_setFavoriteUser"];
@@ -691,7 +713,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options31"];
+        options: operations["options32"];
         head?: never;
         /** Update user */
         patch: operations["UserController_update"];
@@ -713,7 +735,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options32"];
+        options: operations["options33"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -734,7 +756,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options33"];
+        options: operations["options34"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -766,7 +788,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options34"];
+        options: operations["options35"];
         head?: never;
         /**
          * Update webhook config
@@ -792,7 +814,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options35"];
+        options: operations["options36"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -814,7 +836,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options36"];
+        options: operations["options37"];
         head?: never;
         /** Update Account */
         patch: operations["AccountController_update"];
@@ -836,7 +858,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options37"];
+        options: operations["options38"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -860,7 +882,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options38"];
+        options: operations["options39"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -884,7 +906,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options39"];
+        options: operations["options40"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -908,7 +930,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options40"];
+        options: operations["options41"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -932,7 +954,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options41"];
+        options: operations["options42"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -954,7 +976,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options42"];
+        options: operations["options43"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -977,7 +999,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options43"];
+        options: operations["options44"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1000,7 +1022,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options44"];
+        options: operations["options45"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1022,7 +1044,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options45"];
+        options: operations["options46"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1045,7 +1067,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options46"];
+        options: operations["options47"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1066,7 +1088,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options47"];
+        options: operations["options48"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1087,7 +1109,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options48"];
+        options: operations["options49"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1108,7 +1130,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options49"];
+        options: operations["options50"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1129,7 +1151,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options50"];
+        options: operations["options51"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1150,7 +1172,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options51"];
+        options: operations["options52"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1171,7 +1193,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options52"];
+        options: operations["options53"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1192,7 +1214,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options53"];
+        options: operations["options54"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1213,7 +1235,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options54"];
+        options: operations["options55"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1234,7 +1256,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options55"];
+        options: operations["options56"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1255,7 +1277,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options56"];
+        options: operations["options57"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1276,7 +1298,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options57"];
+        options: operations["options58"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1300,7 +1322,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options58"];
+        options: operations["options59"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1324,7 +1346,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options59"];
+        options: operations["options60"];
         head?: never;
         /**
          * Update Quotation
@@ -1352,7 +1374,31 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options60"];
+        options: operations["options61"];
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v2/channeling-operation-types": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Get channeling operation type catalog
+         * @description Returns the active catalog of channeling operation types and their required/optional supporting document types. Reachable by any authenticated caller (Portal or API) — the gate this catalog drives applies regardless of origin channel.
+         */
+        get: operations["ChannelingOperationTypesController_getActiveCatalog"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        /**
+         * Options
+         * @description Options method
+         */
+        options: operations["options62"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1380,7 +1426,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options61"];
+        options: operations["options63"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1404,7 +1450,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options62"];
+        options: operations["options64"];
         head?: never;
         /**
          * Update Ramp
@@ -1424,7 +1470,7 @@ export interface paths {
         put?: never;
         /**
          * Upload ramp document
-         * @description Attach a PDF document to an existing ramp transfer.
+         * @description Attach a supporting document (PDF, JPG, or PNG, up to 10MB) to an existing ramp transfer. When the ramp declared a channelingOperationType, documentType is validated against that operation type's catalog requirements.
          */
         post: operations["RampsController_uploadDocument"];
         delete?: never;
@@ -1432,7 +1478,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options63"];
+        options: operations["options65"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1456,7 +1502,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options64"];
+        options: operations["options66"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1480,7 +1526,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options65"];
+        options: operations["options67"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1508,7 +1554,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options66"];
+        options: operations["options68"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1532,7 +1578,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options67"];
+        options: operations["options69"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1553,7 +1599,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options68"];
+        options: operations["options70"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1577,7 +1623,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options69"];
+        options: operations["options71"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1601,7 +1647,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options70"];
+        options: operations["options72"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1623,7 +1669,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options71"];
+        options: operations["options73"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1644,7 +1690,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options72"];
+        options: operations["options74"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1672,7 +1718,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options73"];
+        options: operations["options75"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1696,7 +1742,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options74"];
+        options: operations["options76"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1720,7 +1766,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options75"];
+        options: operations["options77"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1741,7 +1787,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options76"];
+        options: operations["options78"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1762,7 +1808,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options77"];
+        options: operations["options79"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1784,7 +1830,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options78"];
+        options: operations["options80"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1812,7 +1858,31 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options79"];
+        options: operations["options81"];
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v2/conversions/{id}/documents": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Upload conversion document
+         * @description Attach a supporting document (PDF, JPG, or PNG, up to 10MB) to an existing conversion. When the conversion declared a channelingOperationType, documentType is validated against that operation type's catalog requirements.
+         */
+        post: operations["ConversionController_uploadDocument"];
+        delete?: never;
+        /**
+         * Options
+         * @description Options method
+         */
+        options: operations["options82"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1836,7 +1906,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options80"];
+        options: operations["options83"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1860,7 +1930,7 @@ export interface paths {
          * Options
          * @description Options method
          */
-        options: operations["options81"];
+        options: operations["options84"];
         head?: never;
         patch?: never;
         trace?: never;
@@ -1898,23 +1968,50 @@ export interface components {
             value?: string;
         };
         BadRequestResponse: {
-            /** @example API_USER.0001 */
+            /**
+             * @description A domain code, INVALID.INPUT on validation errors, or GENERAL.0001 on framework errors.
+             * @example API_USER.0001
+             */
             errorCode: string;
+            /**
+             * @example [
+             *       {
+             *         "key": "email",
+             *         "value": "invalid@email.com"
+             *       }
+             *     ]
+             */
             arguments: components["schemas"]["BadRequestArgument"][];
             /**
+             * @description Translated message. A list on domain errors; a single string on guard and framework errors (errorCode GENERAL.0001).
              * @example [
              *       "User not found",
              *       "Account not found"
              *     ]
              */
             message: string[];
-            /** @example 400 */
+            /**
+             * @description HTTP status. A string on domain errors; a number on guard and framework errors (errorCode GENERAL.0001).
+             * @example 400
+             */
             statusCode: string;
         };
+        TooManyRequestsResponse: {
+            /** @example GENERAL.0001 */
+            errorCode: string;
+            /** @example Too many requests. Please try again later. */
+            message: string;
+            /** @example 429 */
+            statusCode: number;
+        };
         InternalServerErrorResponse: {
-            /** @example 500 */
+            /**
+             * @description HTTP status. A string on domain errors with an errorCode (for example QUOTATION.0004) and on provider or unexpected errors, which carry no errorCode; a number on GENERAL.0001 errors.
+             * @example 500
+             */
             statusCode: string;
             /**
+             * @description A list on domain errors with an errorCode and on provider or unexpected errors (no errorCode); a single string on GENERAL.0001 errors, which also carry errorCode.
              * @example [
              *       "Internal server error"
              *     ]
@@ -1926,6 +2023,32 @@ export interface components {
             email: string;
             /** @example P@ssw0rd123! */
             password: string;
+        };
+        ForbiddenResponse: {
+            /**
+             * @description GENERAL.0001 for missing roles, permissions or OTP; a domain code such as API_USER.0010 (IP not allowed), API_USER.0014 (email not verified), CUSTOMER.0005 or CUSTOMER.0006 (compliance gate) otherwise.
+             * @example GENERAL.0001
+             */
+            errorCode: string;
+            /**
+             * @example [
+             *       {
+             *         "key": "id",
+             *         "value": "7b5e0c2e-9f1a-4c3d-8e2b-1a2b3c4d5e6f"
+             *       }
+             *     ]
+             */
+            arguments?: components["schemas"]["BadRequestArgument"][];
+            /**
+             * @description Translated message. A list on domain errors; a single string on guard and framework errors (errorCode GENERAL.0001).
+             * @example Forbidden resource
+             */
+            message: string;
+            /**
+             * @description HTTP status. A string on domain errors; a number on guard and framework errors (errorCode GENERAL.0001).
+             * @example 403
+             */
+            statusCode: number;
         };
         RefreshDto: {
             /** @example eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJyZWZyZXNoIn0 */
@@ -2000,6 +2123,36 @@ export interface components {
              * @example COMPLETED
              */
             onboardingStatus?: string;
+        };
+        UnauthorizedResponse: {
+            /** @example GENERAL.0001 */
+            errorCode: string;
+            /**
+             * @description Translated message. A list on domain errors; a single string on guard and framework errors (errorCode GENERAL.0001).
+             * @example Unauthorized
+             */
+            message: string;
+            /**
+             * @description HTTP status. A string on domain errors; a number on guard and framework errors (errorCode GENERAL.0001).
+             * @example 401
+             */
+            statusCode: number;
+        };
+        TermsAcceptanceStatusDto: {
+            /**
+             * @description True once the user has accepted any version of the terms
+             * @example true
+             */
+            accepted: boolean;
+            /** @example v2-2026-05-01 */
+            acceptedVersion: string | null;
+            /**
+             * Format: date-time
+             * @example 2026-10-07T20:24:00.000Z
+             */
+            acceptedAt: string | null;
+            /** @example v2-2026-05-01 */
+            currentVersion: string;
         };
         LoginWithOtpDto: {
             /**
@@ -2118,6 +2271,31 @@ export interface components {
             /** @example Password reset successfully */
             message: string;
         };
+        NotFoundResponse: {
+            /** @example PAYOUT.0004 */
+            errorCode: string;
+            /**
+             * @example [
+             *       {
+             *         "key": "id",
+             *         "value": "7b5e0c2e-9f1a-4c3d-8e2b-1a2b3c4d5e6f"
+             *       }
+             *     ]
+             */
+            arguments?: components["schemas"]["BadRequestArgument"][];
+            /**
+             * @description Translated message. A list on domain errors; a single string on guard and framework errors (errorCode GENERAL.0001).
+             * @example [
+             *       "Payout not found. (Payout ID: 7b5e0c2e-9f1a-4c3d-8e2b-1a2b3c4d5e6f)"
+             *     ]
+             */
+            message: string[];
+            /**
+             * @description HTTP status. A string on domain errors; a number on guard and framework errors (errorCode GENERAL.0001).
+             * @example 404
+             */
+            statusCode: string;
+        };
         ChangePasswordDto: {
             /**
              * @description Current password
@@ -2215,6 +2393,27 @@ export interface components {
             success: boolean;
             /** @example Logged out successfully */
             message: string;
+        };
+        ServiceUnavailableResponse: {
+            /** @example API_USER.0011 */
+            errorCode: string;
+            /**
+             * @example [
+             *       {
+             *         "key": "id",
+             *         "value": "7b5e0c2e-9f1a-4c3d-8e2b-1a2b3c4d5e6f"
+             *       }
+             *     ]
+             */
+            arguments?: components["schemas"]["BadRequestArgument"][];
+            /**
+             * @example [
+             *       "Unable to complete logout, please try again"
+             *     ]
+             */
+            message: string[];
+            /** @example 503 */
+            statusCode: string;
         };
         AddressDto: {
             /** @example 68528 Dwight Court */
@@ -2565,6 +2764,31 @@ export interface components {
              *     }
              */
             provisionedPairs?: Record<string, never>;
+        };
+        UnprocessableEntityResponse: {
+            /** @example QUOTATION.0009 */
+            errorCode: string;
+            /**
+             * @example [
+             *       {
+             *         "key": "id",
+             *         "value": "7b5e0c2e-9f1a-4c3d-8e2b-1a2b3c4d5e6f"
+             *       }
+             *     ]
+             */
+            arguments?: components["schemas"]["BadRequestArgument"][];
+            /**
+             * @description Translated message. A list on domain errors; a single string on guard and framework errors (errorCode GENERAL.0001).
+             * @example [
+             *       "The COP market is closed. Please try again when the market opens"
+             *     ]
+             */
+            message: string[];
+            /**
+             * @description HTTP status. A string on domain errors; a number on guard and framework errors (errorCode GENERAL.0001).
+             * @example 422
+             */
+            statusCode: string;
         };
         ConfigurePairDto: {
             /**
@@ -3263,6 +3487,18 @@ export interface components {
             updatedAt: string;
         };
         WebhookEvent: Record<string, never>;
+        AccountKycProfileDto: {
+            /**
+             * @description Whether the account owner is a politically exposed person (PEP)
+             * @example false
+             */
+            isPep: boolean;
+            /**
+             * @example EMPLOYMENT
+             * @enum {string}
+             */
+            sourceOfFunds: "EMPLOYMENT" | "SAVINGS" | "WINNINGS" | "MARITAL" | "REAL_ESTATE" | "TRUST" | "INVESTMENT" | "OTHER" | "COMPANY" | "COMPANY_CAPITAL" | "LOAN" | "PRIVATE_CAPITAL" | "GRANT";
+        };
         PSEAccountDto: {
             /**
              * @description Required if companyName is not present
@@ -3281,6 +3517,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example john.doe@example.com */
             email?: string;
             /** @example +576015555555 */
@@ -3319,6 +3562,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example +576015555555 */
             phone?: string;
             /** @example john.doe@example.com */
@@ -3358,6 +3608,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example +576015555555 */
             phone?: string;
             /** @example john.doe@example.com */
@@ -3398,6 +3655,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example +576015555555 */
             phone?: string;
             /** @example john.doe@example.com */
@@ -3432,6 +3696,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example +576015555555 */
             phone?: string;
             /** @example john.doe@example.com */
@@ -3482,6 +3753,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example +576015555555 */
             phone?: string;
             /** @example john.doe@example.com */
@@ -3526,6 +3804,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example +576015555555 */
             phone?: string;
             /** @example john.doe@example.com */
@@ -3570,6 +3855,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example john.doe@example.com */
             email: string;
             document: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
@@ -3628,6 +3920,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example +576015555555 */
             phone?: string;
             /** @example john.doe@example.com */
@@ -3666,6 +3965,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example john.doe@example.com */
             email?: string;
             /** @example +576015555555 */
@@ -3703,6 +4009,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example john.doe@example.com */
             email?: string;
             /** @example +576015555555 */
@@ -3746,6 +4059,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example john.doe@example.com */
             email?: string;
             /** @example +576015555555 */
@@ -3789,6 +4109,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example john.doe@example.com */
             email?: string;
             /** @example +576015555555 */
@@ -3832,6 +4159,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example john.doe@example.com */
             email?: string;
             /** @example +576015555555 */
@@ -3875,6 +4209,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example john.doe@example.com */
             email?: string;
             /** @example +576015555555 */
@@ -3916,6 +4257,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example john.doe@example.com */
             email?: string;
             /** @example +576015555555 */
@@ -3957,6 +4305,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example john.doe@example.com */
             email?: string;
             /** @example +576015555555 */
@@ -3990,6 +4345,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example john.doe@example.com */
             email?: string;
             /** @example +576015555555 */
@@ -4023,6 +4385,13 @@ export interface components {
              * @example Acme Corp
              */
             companyName?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
             /** @example john.doe@example.com */
             email?: string;
             /** @example +576015555555 */
@@ -4071,6 +4440,13 @@ export interface components {
              * @example CO
              */
             countryCode?: string;
+            /**
+             * @description Person owners only. ISO 3166-1 alpha-2. Dropped when the alias resolves to a company
+             * @example CO
+             */
+            nationality?: string;
+            /** @description Person owners only. Dropped when the alias resolves to a company */
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
         };
         AccountDocumentDto: {
             /** @example 12345678 */
@@ -4097,6 +4473,12 @@ export interface components {
             /** @example AR */
             countryCode: string;
             document: components["schemas"]["AccountDocumentDto"];
+            /**
+             * @description ISO 3166-1 alpha-2
+             * @example AR
+             */
+            nationality?: string;
+            kycProfile?: components["schemas"]["AccountKycProfileDto"];
         };
         CreateAccountDto: {
             /**
@@ -4433,6 +4815,32 @@ export interface components {
             status: "PENDING" | "PROCESSING" | "COMPLETED" | "FAILED";
             /** @example Bulk beneficiary job created successfully */
             message: string;
+        };
+        PayloadTooLargeResponse: {
+            /**
+             * @description GENERAL.0001 when an upload exceeds its size limit; BACKOFFICE.0007 when a documents download has too many or too large files.
+             * @example GENERAL.0001
+             */
+            errorCode: string;
+            /**
+             * @example [
+             *       {
+             *         "key": "reason",
+             *         "value": "count"
+             *       }
+             *     ]
+             */
+            arguments?: components["schemas"]["BadRequestArgument"][];
+            /**
+             * @description Translated message. A list on domain errors; a single string on guard and framework errors (errorCode GENERAL.0001).
+             * @example File too large
+             */
+            message: string;
+            /**
+             * @description HTTP status. A string on domain errors; a number on guard and framework errors (errorCode GENERAL.0001).
+             * @example 413
+             */
+            statusCode: number;
         };
         BulkBeneficiaryRowDto: {
             /**
@@ -4934,6 +5342,11 @@ export interface components {
              * @example false
              */
             isFastPay: boolean;
+            /**
+             * @description Colombia "debida canalización" operation type (e.g. GOODS_IMPORT). Optional; when set, the Ramp/Conversion created from this quotation is gated on supporting documents. See GET /channeling-operation-types for the active catalog.
+             * @example GOODS_IMPORT
+             */
+            channelingOperationType?: string;
         };
         CreateQuotationResponseDto: {
             /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
@@ -4984,6 +5397,11 @@ export interface components {
              *     }
              */
             postFundTier?: Record<string, never>;
+            /**
+             * @description Colombia "debida canalización" operation type declared on this quotation, if any.
+             * @example GOODS_IMPORT
+             */
+            channelingOperationType?: string;
         };
         UpdateQuotationDto: {
             /** @example 8000 */
@@ -5050,6 +5468,29 @@ export interface components {
              * @example false
              */
             isFastPay: boolean;
+            /**
+             * @description Colombia "debida canalización" operation type (e.g. GOODS_IMPORT). Optional; when set, the Ramp/Conversion created from this quotation is gated on supporting documents. See GET /channeling-operation-types for the active catalog.
+             * @example GOODS_IMPORT
+             */
+            channelingOperationType?: string;
+        };
+        ChannelingDocumentRequirementDto: {
+            /** @example INVOICE */
+            documentType: string;
+            /** @example true */
+            required: boolean;
+        };
+        ChannelingOperationTypeDto: {
+            /** @example GOODS_IMPORT */
+            code: string;
+            /** @example Importación de bienes */
+            labelEs: string;
+            /** @example 0 */
+            sortOrder: number;
+            documentRequirements: components["schemas"]["ChannelingDocumentRequirementDto"][];
+        };
+        GetChannelingOperationTypesResponseDto: {
+            operationTypes: components["schemas"]["ChannelingOperationTypeDto"][];
         };
         SPEIRefundInstruction: {
             /** @example 032180000118359719 */
@@ -5210,6 +5651,18 @@ export interface components {
             type: "ON" | "OFF";
             documents?: components["schemas"]["RampDocumentResponseDto"][];
             /**
+             * @description Colombia "debida canalización" operation type declared on the originating quotation, if any.
+             * @example GOODS_IMPORT
+             */
+            channelingOperationType?: string;
+            /**
+             * @description NOT_APPLICABLE = no channelingOperationType declared. PENDING = required documents not all covered yet. COMPLETE = gate cleared.
+             * @enum {string}
+             */
+            documentationStatus?: "PENDING" | "COMPLETE" | "NOT_APPLICABLE";
+            /** @description Snapshot of required/optional document types captured at creation time. */
+            documentationRequirements?: string[];
+            /**
              * Format: date-time
              * @example 2026-04-23T00:38:08.439Z
              */
@@ -5295,6 +5748,18 @@ export interface components {
              */
             type: "ON" | "OFF";
             documents?: components["schemas"]["RampDocumentResponseDto"][];
+            /**
+             * @description Colombia "debida canalización" operation type declared on the originating quotation, if any.
+             * @example GOODS_IMPORT
+             */
+            channelingOperationType?: string;
+            /**
+             * @description NOT_APPLICABLE = no channelingOperationType declared. PENDING = required documents not all covered yet. COMPLETE = gate cleared.
+             * @enum {string}
+             */
+            documentationStatus?: "PENDING" | "COMPLETE" | "NOT_APPLICABLE";
+            /** @description Snapshot of required/optional document types captured at creation time. */
+            documentationRequirements?: string[];
             /**
              * Format: date-time
              * @example 2026-04-23T00:38:08.439Z
@@ -5382,6 +5847,32 @@ export interface components {
              * @example 2026-04-23T00:38:08.439Z
              */
             updatedAt: string;
+        };
+        ConflictResponse: {
+            /**
+             * @description GENERAL.0001 when a request with the same Idempotency-Key is still being processed; a domain code such as RAMP.0024 otherwise.
+             * @example GENERAL.0001
+             */
+            errorCode: string;
+            /**
+             * @example [
+             *       {
+             *         "key": "id",
+             *         "value": "7b5e0c2e-9f1a-4c3d-8e2b-1a2b3c4d5e6f"
+             *       }
+             *     ]
+             */
+            arguments?: components["schemas"]["BadRequestArgument"][];
+            /**
+             * @description Translated message. A list on domain errors; a single string on guard and framework errors (errorCode GENERAL.0001).
+             * @example Request with this Idempotency-Key is already being processed
+             */
+            message: string;
+            /**
+             * @description HTTP status. A string on domain errors; a number on guard and framework errors (errorCode GENERAL.0001).
+             * @example 409
+             */
+            statusCode: number;
         };
         GetPayinQueryResponseDto: {
             payins: components["schemas"]["CreatePayinResponseDto"][];
@@ -5754,6 +6245,52 @@ export interface components {
              */
             metadata?: Record<string, never>;
         };
+        ConversionPricingDto: {
+            /**
+             * @description Direction of every rate in this object: units of toCurrency per 1 unit of fromCurrency.
+             * @enum {string}
+             */
+            rateBasis: "TO_PER_FROM";
+            /**
+             * @description Market rate before the fee, in units of toCurrency per 1 unit of fromCurrency.
+             * @example 0.0003097893
+             */
+            marketRate: number | null;
+            /**
+             * @description Rate actually applied (toAmount / fromAmount), fee included, in units of toCurrency per 1 unit of fromCurrency.
+             * @example 0.0003095
+             */
+            effectiveRate: number | null;
+            /**
+             * @description Fee as a fraction of the market value (0.001 = 0.1%): 1 - effectiveRate / marketRate. Never negative.
+             * @example 0.00093413
+             */
+            feePercentage: number | null;
+            /**
+             * @description Fee amount in feeCurrency: fromAmount * marketRate - toAmount. Never negative.
+             * @example 0.29
+             */
+            feeAmount: number | null;
+            /**
+             * @description Currency of feeAmount (the conversion toCurrency).
+             * @example USDC
+             */
+            feeCurrency: string;
+        };
+        ConversionDocumentResponseDto: {
+            /** @example INVOICE */
+            documentType: string;
+            /**
+             * @description Path of the file stored in Google Cloud Storage
+             * @example conversions/e8d74b2f-86df-43b0-a9d9-72055a6b0432/INVOICE_1735000000000.pdf
+             */
+            filePath: string;
+            /**
+             * Format: date-time
+             * @example 2026-04-23T00:38:08.439Z
+             */
+            uploadedAt: string;
+        };
         CreateConversionResponseDto: {
             /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
             id: string;
@@ -5776,16 +6313,47 @@ export interface components {
              * @enum {string}
              */
             status: "CREATED" | "CONVERSION_REQUEST" | "CONVERSION_REQUESTED" | "CONVERSION_PENDING" | "CONVERSION_PROCESSING" | "CONVERSION_COMPLETED" | "COMPLETED" | "FAILED" | "ERROR" | "CANCELED" | "REJECTED" | "EXPIRED" | "REFUND_CREATE" | "REFUND_CREATED" | "REFUND_REQUEST" | "REFUND_REQUESTED" | "REFUND_PENDING" | "REFUND_PROCESSING" | "REFUND_COMPLETED" | "REFUND_FAILED" | "REFUNDED";
-            /** @example 1 */
+            /**
+             * @description Legacy. The quotation spot price as quoted: quoteCurrency per 1 baseCurrency of the quotation, so its direction depends on the quotation side (COP per USDC for both COP to USDC and USDC to COP). Prefer pricing.marketRate.
+             * @example 1
+             */
             marketRate: number;
-            /** @example 1 */
+            /**
+             * @description Legacy. The quotation price actually applied, in units of toCurrency per 1 unit of fromCurrency. Prefer pricing.effectiveRate.
+             * @example 1
+             */
             effectiveRate: number;
-            /** @example 0.01 */
+            /**
+             * @description Legacy. An explicit conversion fee on the quotation when one exists; 0 when the fee is built into the rate, which is the usual case. Prefer pricing.feePercentage.
+             * @example 0.01
+             */
             feePercentage: number;
-            /** @example 1 */
+            /**
+             * @description Legacy. Same value as marketRate. Prefer pricing.marketRate.
+             * @example 1
+             */
             fxRate: number;
-            /** @example 0.01 */
+            /**
+             * @description Legacy. The quotation commission (baseAmount x fee percentage) in the quotation base currency, excluding dispersion cost. Prefer pricing.feeAmount and pricing.feeCurrency.
+             * @example 0.01
+             */
             feeAmount: number;
+            /** @description Recommended source for rates and fee. Every rate in units of toCurrency per 1 unit of fromCurrency; fee is the spread against the market rate. */
+            pricing?: components["schemas"]["ConversionPricingDto"];
+            /**
+             * @description Network of the source balance (e.g. POLYGON, TRON; PRE_FUND for fiat balances).
+             * @example PRE_FUND
+             */
+            fromNetwork?: string;
+            /**
+             * @description Network of the destination balance (e.g. POLYGON, TRON; PRE_FUND for fiat balances).
+             * @example POLYGON
+             */
+            toNetwork?: string;
+            /** @example PRE_FUND */
+            cashInMethod?: string;
+            /** @example PRE_FUND_POLYGON */
+            cashOutMethod?: string;
             /**
              * @description Notes about issues or observations related to the conversion
              * @example Conversion processed successfully
@@ -5801,6 +6369,19 @@ export interface components {
              *     }
              */
             metadata?: Record<string, never>;
+            /**
+             * @description Colombia "debida canalización" operation type declared on the originating quotation, if any.
+             * @example GOODS_IMPORT
+             */
+            channelingOperationType?: string;
+            /**
+             * @description NOT_APPLICABLE = no channelingOperationType declared. PENDING = required documents not all covered yet. COMPLETE = gate cleared.
+             * @enum {string}
+             */
+            documentationStatus?: "PENDING" | "COMPLETE" | "NOT_APPLICABLE";
+            /** @description Snapshot of required/optional document types captured at creation time. */
+            documentationRequirements?: string[];
+            documents?: components["schemas"]["ConversionDocumentResponseDto"][];
             /**
              * Format: date-time
              * @example 2026-04-23T00:38:08.439Z
@@ -5848,6 +6429,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -5856,6 +6438,7 @@ export interface operations {
                     "application/json": components["schemas"]["LoginResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -5864,6 +6447,22 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -5905,6 +6504,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -5913,6 +6513,7 @@ export interface operations {
                     "application/json": components["schemas"]["LoginResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -5921,6 +6522,31 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Account locked, or login from an IP that is not allowed */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -5962,6 +6588,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -5970,6 +6597,7 @@ export interface operations {
                     "application/json": components["schemas"]["RefreshResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -5978,6 +6606,22 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -6015,6 +6659,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -6023,6 +6668,7 @@ export interface operations {
                     "application/json": components["schemas"]["MeResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -6031,6 +6677,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -6042,6 +6722,166 @@ export interface operations {
         };
     };
     options3: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    AuthController_getTermsAcceptance: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TermsAcceptanceStatusDto"];
+                };
+            };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    AuthController_acceptTerms: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TermsAcceptanceStatusDto"];
+                };
+            };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    options4: {
         parameters: {
             query?: never;
             header?: never;
@@ -6072,6 +6912,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -6080,6 +6921,7 @@ export interface operations {
                     "application/json": components["schemas"]["LoginWithOtpCookieResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -6088,6 +6930,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Temporary access token cookie missing */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Login from an IP that is not allowed */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -6098,7 +6974,7 @@ export interface operations {
             };
         };
     };
-    options4: {
+    options5: {
         parameters: {
             query?: never;
             header?: never;
@@ -6129,6 +7005,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -6137,6 +7014,7 @@ export interface operations {
                     "application/json": components["schemas"]["LoginIpConfirmationDetailsResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -6145,6 +7023,22 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -6155,7 +7049,7 @@ export interface operations {
             };
         };
     };
-    options5: {
+    options6: {
         parameters: {
             query?: never;
             header?: never;
@@ -6186,6 +7080,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -6194,6 +7089,7 @@ export interface operations {
                     "application/json": components["schemas"]["LoginIpConfirmationConfirmResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -6202,6 +7098,22 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -6212,7 +7124,7 @@ export interface operations {
             };
         };
     };
-    options6: {
+    options7: {
         parameters: {
             query?: never;
             header?: never;
@@ -6241,7 +7153,8 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
-            201: {
+            /** @description OK */
+            200: {
                 headers: {
                     [name: string]: unknown;
                 };
@@ -6249,6 +7162,7 @@ export interface operations {
                     "application/json": components["schemas"]["ConfirmEmailResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -6257,6 +7171,22 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -6267,7 +7197,7 @@ export interface operations {
             };
         };
     };
-    options7: {
+    options8: {
         parameters: {
             query: {
                 token: string;
@@ -6296,6 +7226,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -6304,6 +7235,7 @@ export interface operations {
                     "application/json": components["schemas"]["EnableTwoFactorResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -6312,6 +7244,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -6322,7 +7288,7 @@ export interface operations {
             };
         };
     };
-    options8: {
+    options9: {
         parameters: {
             query?: never;
             header?: never;
@@ -6353,6 +7319,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -6361,6 +7328,7 @@ export interface operations {
                     "application/json": components["schemas"]["VerifyTwoFactorResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -6369,6 +7337,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -6379,7 +7381,7 @@ export interface operations {
             };
         };
     };
-    options9: {
+    options10: {
         parameters: {
             query?: never;
             header?: never;
@@ -6406,6 +7408,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -6414,6 +7417,7 @@ export interface operations {
                     "application/json": components["schemas"]["RequestDisableTwoFactorEmailResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -6422,6 +7426,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -6432,7 +7470,7 @@ export interface operations {
             };
         };
     };
-    options10: {
+    options11: {
         parameters: {
             query?: never;
             header?: never;
@@ -6463,6 +7501,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -6471,6 +7510,7 @@ export interface operations {
                     "application/json": components["schemas"]["DisableTwoFactorResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -6479,6 +7519,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -6489,7 +7563,7 @@ export interface operations {
             };
         };
     };
-    options11: {
+    options12: {
         parameters: {
             query?: never;
             header?: never;
@@ -6520,6 +7594,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -6528,6 +7603,7 @@ export interface operations {
                     "application/json": components["schemas"]["RequestPasswordResetResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -6536,6 +7612,22 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -6546,7 +7638,7 @@ export interface operations {
             };
         };
     };
-    options12: {
+    options13: {
         parameters: {
             query?: never;
             header?: never;
@@ -6577,6 +7669,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -6585,6 +7678,7 @@ export interface operations {
                     "application/json": components["schemas"]["ResetPasswordResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -6593,6 +7687,31 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description User not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -6603,7 +7722,7 @@ export interface operations {
             };
         };
     };
-    options13: {
+    options14: {
         parameters: {
             query?: never;
             header?: never;
@@ -6634,6 +7753,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -6642,6 +7762,7 @@ export interface operations {
                     "application/json": components["schemas"]["ChangePasswordResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -6650,98 +7771,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
-            500: {
+            /** @description Missing or invalid credentials */
+            401: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
                 };
             };
-        };
-    };
-    options14: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    AuthController_listInvitedUsers: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            201: {
+            /** @description Not allowed to perform this operation */
+            403: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["ListInvitedUsersResponseDto"];
+                    "application/json": components["schemas"]["ForbiddenResponse"];
                 };
             };
-            400: {
+            /** @description User not found */
+            404: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
+                    "application/json": components["schemas"]["NotFoundResponse"];
                 };
             };
-            500: {
+            /** @description Rate limit exceeded */
+            429: {
                 headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
                 };
             };
-        };
-    };
-    AuthController_inviteUser: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["InviteUserDto"];
-            };
-        };
-        responses: {
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InviteUserResponseDto"];
-                };
-            };
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -6770,7 +7842,7 @@ export interface operations {
             };
         };
     };
-    AuthController_logout: {
+    AuthController_listInvitedUsers: {
         parameters: {
             query?: never;
             header?: never;
@@ -6779,14 +7851,16 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
-            201: {
+            /** @description OK */
+            200: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["LogoutResponseDto"];
+                    "application/json": components["schemas"]["ListInvitedUsersResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -6795,6 +7869,115 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    AuthController_inviteUser: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["InviteUserDto"];
+            };
+        };
+        responses: {
+            /** @description Created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InviteUserResponseDto"];
+                };
+            };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -6806,6 +7989,104 @@ export interface operations {
         };
     };
     options16: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    AuthController_logout: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["LogoutResponseDto"];
+                };
+            };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+            /** @description Session revocation failed, retry */
+            503: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ServiceUnavailableResponse"];
+                };
+            };
+        };
+    };
+    options17: {
         parameters: {
             query?: never;
             header?: never;
@@ -6836,6 +8117,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -6844,6 +8126,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreateCustomerResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -6852,59 +8135,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
-            500: {
+            /** @description Missing or invalid credentials */
+            401: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
                 };
             };
-        };
-    };
-    options17: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    CustomerController_getProfile: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
+            /** @description Not allowed to perform this operation */
+            403: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["GetCustomerProfileResponseDto"];
+                    "application/json": components["schemas"]["ForbiddenResponse"];
                 };
             };
-            400: {
+            /** @description Rate limit exceeded */
+            429: {
                 headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
                 };
             };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -6933,6 +8197,95 @@ export interface operations {
             };
         };
     };
+    CustomerController_getProfile: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GetCustomerProfileResponseDto"];
+                };
+            };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    options19: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
     CustomerController_getBalances: {
         parameters: {
             query?: never;
@@ -6942,6 +8295,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -6950,6 +8304,7 @@ export interface operations {
                     "application/json": components["schemas"]["GetBalancesResponseDto"][];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -6958,6 +8313,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -6981,7 +8370,8 @@ export interface operations {
             };
         };
         responses: {
-            200: {
+            /** @description Created */
+            201: {
                 headers: {
                     [name: string]: unknown;
                 };
@@ -6989,6 +8379,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreateBalanceResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -6997,6 +8388,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Balance needs onboarding first (fiat other than COP) */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnprocessableEntityResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -7007,7 +8441,7 @@ export interface operations {
             };
         };
     };
-    options19: {
+    options20: {
         parameters: {
             query?: never;
             header?: never;
@@ -7038,6 +8472,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -7046,6 +8481,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreatePreFundAccountResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -7054,59 +8490,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
-            500: {
+            /** @description Missing or invalid credentials */
+            401: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
                 };
             };
-        };
-    };
-    options20: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    CustomerController_getLiquidity: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
+            /** @description Not allowed to perform this operation */
+            403: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["GetCustomerLiquidityResponseDto"][];
+                    "application/json": components["schemas"]["ForbiddenResponse"];
                 };
             };
-            400: {
+            /** @description Rate limit exceeded */
+            429: {
                 headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
                 };
             };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -7135,7 +8552,7 @@ export interface operations {
             };
         };
     };
-    CustomerController_getPairs: {
+    CustomerController_getLiquidity: {
         parameters: {
             query?: never;
             header?: never;
@@ -7144,14 +8561,16 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["GetPairsResponseDto"];
+                    "application/json": components["schemas"]["GetCustomerLiquidityResponseDto"][];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -7160,6 +8579,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -7171,6 +8624,95 @@ export interface operations {
         };
     };
     options22: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    CustomerController_getPairs: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GetPairsResponseDto"];
+                };
+            };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    options23: {
         parameters: {
             query?: never;
             header?: never;
@@ -7201,6 +8743,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -7209,6 +8752,7 @@ export interface operations {
                     "application/json": components["schemas"]["ConfigurePairResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -7217,59 +8761,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
-            500: {
+            /** @description Missing or invalid credentials */
+            401: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
                 };
             };
-        };
-    };
-    options23: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    ClickAndSignController_findAll: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            201: {
+            /** @description Not allowed to perform this operation */
+            403: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["FindingAllDocumentsResponseDto"];
+                    "application/json": components["schemas"]["ForbiddenResponse"];
                 };
             };
-            400: {
+            /** @description Rate limit exceeded */
+            429: {
                 headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
                 };
             };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -7298,25 +8823,25 @@ export interface operations {
             };
         };
     };
-    ClickAndSignController_findOne: {
+    ClickAndSignController_findAll: {
         parameters: {
             query?: never;
             header?: never;
-            path: {
-                id: string;
-            };
+            path?: never;
             cookie?: never;
         };
         requestBody?: never;
         responses: {
-            201: {
+            /** @description OK */
+            200: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["FindOneDocumentResponseDto"];
+                    "application/json": components["schemas"]["FindingAllDocumentsResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -7325,6 +8850,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -7336,6 +8895,97 @@ export interface operations {
         };
     };
     options25: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    ClickAndSignController_findOne: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["FindOneDocumentResponseDto"];
+                };
+            };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    options26: {
         parameters: {
             query?: never;
             header?: never;
@@ -7364,6 +9014,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -7372,6 +9023,7 @@ export interface operations {
                     "application/json": components["schemas"]["SignMultipleDocumentsResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -7380,6 +9032,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -7390,7 +9076,7 @@ export interface operations {
             };
         };
     };
-    options26: {
+    options27: {
         parameters: {
             query?: never;
             header?: never;
@@ -7420,12 +9106,6 @@ export interface operations {
         requestBody?: never;
         responses: {
             /** @description Document signed successfully */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -7434,6 +9114,7 @@ export interface operations {
                     "application/json": components["schemas"]["SignDocumentResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -7442,6 +9123,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -7452,7 +9167,7 @@ export interface operations {
             };
         };
     };
-    options27: {
+    options28: {
         parameters: {
             query?: never;
             header?: never;
@@ -7492,6 +9207,7 @@ export interface operations {
                     "application/json": components["schemas"]["GenerateDocumentResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -7500,6 +9216,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Customer not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -7510,7 +9269,7 @@ export interface operations {
             };
         };
     };
-    options28: {
+    options29: {
         parameters: {
             query?: never;
             header?: never;
@@ -7562,6 +9321,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -7570,6 +9330,7 @@ export interface operations {
                     "application/json": components["schemas"]["GetUserQueryResponse"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -7578,6 +9339,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -7601,6 +9396,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -7609,6 +9405,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreateUserResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -7617,6 +9414,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -7627,7 +9458,7 @@ export interface operations {
             };
         };
     };
-    options29: {
+    options30: {
         parameters: {
             query?: never;
             header?: never;
@@ -7654,6 +9485,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -7662,6 +9494,7 @@ export interface operations {
                     "application/json": components["schemas"]["GetFavoriteUserResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -7670,6 +9503,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -7680,7 +9547,7 @@ export interface operations {
             };
         };
     };
-    options30: {
+    options31: {
         parameters: {
             query?: never;
             header?: never;
@@ -7711,6 +9578,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -7719,6 +9587,7 @@ export interface operations {
                     "application/json": components["schemas"]["SetFavoriteUserResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -7727,6 +9596,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -7748,6 +9651,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -7756,6 +9660,7 @@ export interface operations {
                     "application/json": components["schemas"]["GetUserByIdResponse"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -7764,6 +9669,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -7785,12 +9724,14 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content?: never;
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -7799,6 +9740,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -7809,7 +9784,7 @@ export interface operations {
             };
         };
     };
-    options31: {
+    options32: {
         parameters: {
             query?: never;
             header?: never;
@@ -7844,6 +9819,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -7852,6 +9828,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreateUserResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -7860,6 +9837,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -7883,12 +9894,14 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content?: never;
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -7897,6 +9910,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -7907,7 +9954,7 @@ export interface operations {
             };
         };
     };
-    options32: {
+    options33: {
         parameters: {
             query?: never;
             header?: never;
@@ -7938,12 +9985,14 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content?: never;
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -7952,6 +10001,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -7962,7 +10045,7 @@ export interface operations {
             };
         };
     };
-    options33: {
+    options34: {
         parameters: {
             query?: never;
             header?: never;
@@ -7989,6 +10072,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -7997,6 +10081,7 @@ export interface operations {
                     "application/json": components["schemas"]["GetWebhookResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8005,6 +10090,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8028,6 +10147,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -8036,6 +10156,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreateWebhookResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8044,6 +10165,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8063,12 +10218,14 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content?: never;
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8077,6 +10234,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8087,7 +10278,7 @@ export interface operations {
             };
         };
     };
-    options34: {
+    options35: {
         parameters: {
             query?: never;
             header?: never;
@@ -8118,6 +10309,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -8126,6 +10318,7 @@ export interface operations {
                     "application/json": components["schemas"]["UpdateWebhookResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8134,6 +10327,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8176,7 +10403,8 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
-            201: {
+            /** @description OK */
+            200: {
                 headers: {
                     [name: string]: unknown;
                 };
@@ -8184,6 +10412,7 @@ export interface operations {
                     "application/json": components["schemas"]["QueryAccountResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8192,6 +10421,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8215,6 +10478,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -8223,6 +10487,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreateAccountResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8231,6 +10496,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8241,7 +10540,7 @@ export interface operations {
             };
         };
     };
-    options35: {
+    options36: {
         parameters: {
             query?: never;
             header?: never;
@@ -8270,7 +10569,8 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
-            201: {
+            /** @description OK */
+            200: {
                 headers: {
                     [name: string]: unknown;
                 };
@@ -8278,6 +10578,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreateAccountResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8286,6 +10587,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8307,12 +10642,14 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content?: never;
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8321,6 +10658,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8331,7 +10702,7 @@ export interface operations {
             };
         };
     };
-    options36: {
+    options37: {
         parameters: {
             query?: never;
             header?: never;
@@ -8366,7 +10737,8 @@ export interface operations {
             };
         };
         responses: {
-            201: {
+            /** @description OK */
+            200: {
                 headers: {
                     [name: string]: unknown;
                 };
@@ -8374,6 +10746,7 @@ export interface operations {
                     "application/json": components["schemas"]["UpdateAccountResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8382,6 +10755,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8403,7 +10810,8 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
-            201: {
+            /** @description OK */
+            200: {
                 headers: {
                     [name: string]: unknown;
                 };
@@ -8411,6 +10819,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreateAccountResponseDto"][];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8419,6 +10828,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8429,7 +10872,7 @@ export interface operations {
             };
         };
     };
-    options37: {
+    options38: {
         parameters: {
             query?: never;
             header?: never;
@@ -8470,6 +10913,7 @@ export interface operations {
                     "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": string;
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8478,6 +10922,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8488,7 +10966,7 @@ export interface operations {
             };
         };
     };
-    options38: {
+    options39: {
         parameters: {
             query?: {
                 /** @description Comma-separated list of account types to export (PSE, SPEI, PIX, CCI, SINPE, WALLET, ACH, ACH_HN, ACH_SV, ACH_NI, ACH_GT, ACH_PA, ACH_BO, WIRE, SWIFT, COELSA, BREB, TRANSFIYA, SPI, SPI_PY, SPI_DO) */
@@ -8527,6 +11005,7 @@ export interface operations {
                     "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": string;
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8535,6 +11014,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8545,7 +11058,7 @@ export interface operations {
             };
         };
     };
-    options39: {
+    options40: {
         parameters: {
             query?: never;
             header?: never;
@@ -8579,6 +11092,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -8587,6 +11101,7 @@ export interface operations {
                     "application/json": components["schemas"]["BulkBeneficiaryJobResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8595,6 +11110,58 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description File over 10 MB */
+            413: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["PayloadTooLargeResponse"];
+                };
+            };
+            /** @description File missing, not an Excel file, or exactly at the 10 MB limit */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnprocessableEntityResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8605,7 +11172,7 @@ export interface operations {
             };
         };
     };
-    options40: {
+    options41: {
         parameters: {
             query?: never;
             header?: never;
@@ -8634,6 +11201,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -8642,6 +11210,7 @@ export interface operations {
                     "application/json": components["schemas"]["BulkBeneficiaryStatusDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8650,6 +11219,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8660,7 +11263,7 @@ export interface operations {
             };
         };
     };
-    options41: {
+    options42: {
         parameters: {
             query?: never;
             header?: never;
@@ -8689,6 +11292,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -8697,6 +11301,49 @@ export interface operations {
                     "application/json": components["schemas"]["RoleResponseDto"][];
                 };
             };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8720,6 +11367,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -8728,6 +11376,7 @@ export interface operations {
                     "application/json": components["schemas"]["RoleResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8736,6 +11385,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8746,7 +11429,7 @@ export interface operations {
             };
         };
     };
-    options42: {
+    options43: {
         parameters: {
             query?: never;
             header?: never;
@@ -8775,6 +11458,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -8783,13 +11467,58 @@ export interface operations {
                     "application/json": components["schemas"]["RoleResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
             /** @description Role not found */
             404: {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
             };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8815,6 +11544,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -8823,6 +11553,7 @@ export interface operations {
                     "application/json": components["schemas"]["RoleResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8831,13 +11562,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
             /** @description Role not found */
             404: {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
             };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8859,12 +11626,14 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content?: never;
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8873,13 +11642,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
             /** @description Role not found */
             404: {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
             };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8890,7 +11695,7 @@ export interface operations {
             };
         };
     };
-    options43: {
+    options44: {
         parameters: {
             query?: never;
             header?: never;
@@ -8921,6 +11726,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -8929,13 +11735,58 @@ export interface operations {
                     "application/json": components["schemas"]["PermissionResponseDto"][];
                 };
             };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
             /** @description Role not found */
             404: {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
             };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -8957,7 +11808,8 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
-            200: {
+            /** @description Created */
+            201: {
                 headers: {
                     [name: string]: unknown;
                 };
@@ -8965,6 +11817,7 @@ export interface operations {
                     "application/json": components["schemas"]["RoleResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -8973,13 +11826,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
             /** @description Role not found */
             404: {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
             };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9001,6 +11890,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -9009,6 +11899,7 @@ export interface operations {
                     "application/json": components["schemas"]["RoleResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -9017,13 +11908,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
             /** @description Role not found */
             404: {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
             };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9034,7 +11961,7 @@ export interface operations {
             };
         };
     };
-    options44: {
+    options45: {
         parameters: {
             query?: never;
             header?: never;
@@ -9066,6 +11993,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -9074,6 +12002,49 @@ export interface operations {
                     "application/json": components["schemas"]["PermissionResponseDto"][];
                 };
             };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9097,6 +12068,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -9105,6 +12077,7 @@ export interface operations {
                     "application/json": components["schemas"]["PermissionResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -9113,6 +12086,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9123,7 +12130,7 @@ export interface operations {
             };
         };
     };
-    options45: {
+    options46: {
         parameters: {
             query?: never;
             header?: never;
@@ -9152,6 +12159,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -9160,13 +12168,58 @@ export interface operations {
                     "application/json": components["schemas"]["PermissionResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
             /** @description Permission not found */
             404: {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
             };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9192,6 +12245,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -9200,6 +12254,7 @@ export interface operations {
                     "application/json": components["schemas"]["PermissionResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -9208,13 +12263,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
             /** @description Permission not found */
             404: {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
             };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9236,19 +12327,65 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content?: never;
             };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
             /** @description Permission not found */
             404: {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
             };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9259,7 +12396,7 @@ export interface operations {
             };
         };
     };
-    options46: {
+    options47: {
         parameters: {
             query?: never;
             header?: never;
@@ -9290,6 +12427,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -9298,6 +12436,49 @@ export interface operations {
                     "application/json": components["schemas"]["PermissionResponseDto"][];
                 };
             };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9308,7 +12489,7 @@ export interface operations {
             };
         };
     };
-    options47: {
+    options48: {
         parameters: {
             query?: never;
             header?: never;
@@ -9341,6 +12522,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -9349,6 +12531,7 @@ export interface operations {
                     "application/json": components["schemas"]["SnapshotResponseDto"][];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -9357,6 +12540,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9367,7 +12584,7 @@ export interface operations {
             };
         };
     };
-    options48: {
+    options49: {
         parameters: {
             query: {
                 limit: number;
@@ -9400,6 +12617,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -9408,13 +12626,49 @@ export interface operations {
                     "application/json": components["schemas"]["SnapshotResponseDto"];
                 };
             };
-            /** @description Role snapshot not found */
-            404: {
+            /** @description Invalid input or business rule violated */
+            400: {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9425,7 +12679,7 @@ export interface operations {
             };
         };
     };
-    options49: {
+    options50: {
         parameters: {
             query?: never;
             header?: never;
@@ -9458,6 +12712,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -9466,6 +12721,7 @@ export interface operations {
                     "application/json": components["schemas"]["SnapshotResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -9474,6 +12730,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9484,7 +12774,7 @@ export interface operations {
             };
         };
     };
-    options50: {
+    options51: {
         parameters: {
             query?: never;
             header?: never;
@@ -9515,6 +12805,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -9523,6 +12814,7 @@ export interface operations {
                     "application/json": components["schemas"]["SavingsAccountResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -9531,6 +12823,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9541,7 +12867,7 @@ export interface operations {
             };
         };
     };
-    options51: {
+    options52: {
         parameters: {
             query?: never;
             header?: never;
@@ -9576,6 +12902,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -9584,6 +12911,7 @@ export interface operations {
                     "application/json": components["schemas"]["IGetTransactionsReturn"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -9592,6 +12920,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9602,7 +12964,7 @@ export interface operations {
             };
         };
     };
-    options52: {
+    options53: {
         parameters: {
             query?: {
                 limit?: number;
@@ -9639,7 +13001,8 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
-            201: {
+            /** @description OK */
+            200: {
                 headers: {
                     [name: string]: unknown;
                 };
@@ -9647,6 +13010,7 @@ export interface operations {
                     "application/json": components["schemas"]["SavingsAccountResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -9655,6 +13019,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9665,7 +13063,7 @@ export interface operations {
             };
         };
     };
-    options53: {
+    options54: {
         parameters: {
             query?: never;
             header?: never;
@@ -9698,6 +13096,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -9706,6 +13105,7 @@ export interface operations {
                     "application/json": components["schemas"]["WithdrawalSavingsReturn"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -9714,6 +13114,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9724,7 +13158,7 @@ export interface operations {
             };
         };
     };
-    options54: {
+    options55: {
         parameters: {
             query?: never;
             header?: never;
@@ -9753,6 +13187,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -9761,6 +13196,7 @@ export interface operations {
                     "application/json": components["schemas"]["GetBalanceReturn"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -9769,6 +13205,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9779,7 +13249,7 @@ export interface operations {
             };
         };
     };
-    options55: {
+    options56: {
         parameters: {
             query?: never;
             header?: never;
@@ -9811,6 +13281,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -9819,6 +13290,7 @@ export interface operations {
                     "application/json": components["schemas"]["GetDepositInstructionsReturn"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -9827,6 +13299,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9837,7 +13343,7 @@ export interface operations {
             };
         };
     };
-    options56: {
+    options57: {
         parameters: {
             query?: never;
             header?: never;
@@ -9869,7 +13375,8 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
-            201: {
+            /** @description OK */
+            200: {
                 headers: {
                     [name: string]: unknown;
                 };
@@ -9877,6 +13384,7 @@ export interface operations {
                     "application/json": components["schemas"]["GetCryptoDepositInstructionsReturn"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -9885,6 +13393,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9895,7 +13437,7 @@ export interface operations {
             };
         };
     };
-    options57: {
+    options58: {
         parameters: {
             query?: never;
             header?: never;
@@ -9928,6 +13470,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -9936,6 +13479,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreateQuotationResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -9944,6 +13488,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Market closed, or no liquidity or provider balance for the amount */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnprocessableEntityResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -9954,7 +13541,7 @@ export interface operations {
             };
         };
     };
-    options58: {
+    options59: {
         parameters: {
             query?: never;
             header?: never;
@@ -9983,7 +13570,8 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
-            201: {
+            /** @description OK */
+            200: {
                 headers: {
                     [name: string]: unknown;
                 };
@@ -9991,6 +13579,7 @@ export interface operations {
                     "application/json": components["schemas"]["GetQuotationResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -9999,6 +13588,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -10009,7 +13632,7 @@ export interface operations {
             };
         };
     };
-    options59: {
+    options60: {
         parameters: {
             query?: never;
             header?: never;
@@ -10044,7 +13667,8 @@ export interface operations {
             };
         };
         responses: {
-            201: {
+            /** @description OK */
+            200: {
                 headers: {
                     [name: string]: unknown;
                 };
@@ -10052,6 +13676,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreateQuotationResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -10060,6 +13685,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -10083,6 +13742,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -10091,6 +13751,7 @@ export interface operations {
                     "application/json": components["schemas"]["SimulateQuotationResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -10099,105 +13760,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
-            500: {
+            /** @description Missing or invalid credentials */
+            401: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
                 };
             };
-        };
-    };
-    options60: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    RampsController_getQuery: {
-        parameters: {
-            query?: {
-                limit?: number;
-                page?: number;
-                id?: string;
-                /** @description A unique identifier used to identify your existing user. */
-                externalId?: string;
-                status?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            200: {
+            /** @description Not allowed to perform this operation */
+            403: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["GetRampQueryResponseDto"];
+                    "application/json": components["schemas"]["ForbiddenResponse"];
                 };
             };
-            400: {
+            /** @description Market closed, or no liquidity or provider balance for the amount */
+            422: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
+                    "application/json": components["schemas"]["UnprocessableEntityResponse"];
                 };
             };
-            500: {
+            /** @description Rate limit exceeded */
+            429: {
                 headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
                 };
             };
-        };
-    };
-    RampsController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateRampInputDto"];
-            };
-        };
-        responses: {
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CreateRampResponseDto"];
-                };
-            };
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -10226,25 +13831,25 @@ export interface operations {
             };
         };
     };
-    RampsController_getById: {
+    ChannelingOperationTypesController_getActiveCatalog: {
         parameters: {
             query?: never;
             header?: never;
-            path: {
-                id: string;
-            };
+            path?: never;
             cookie?: never;
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
-                    "application/json": components["schemas"]["GetRampByIdResponseDto"];
+                    "application/json": components["schemas"]["GetChannelingOperationTypesResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -10253,6 +13858,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -10264,6 +13903,270 @@ export interface operations {
         };
     };
     options62: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    RampsController_getQuery: {
+        parameters: {
+            query?: {
+                limit?: number;
+                page?: number;
+                id?: string;
+                /** @description A unique identifier used to identify your existing user. */
+                externalId?: string;
+                status?: string;
+                /** @description Filter by channeling operation type */
+                channelingOperationType?: string;
+            };
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GetRampQueryResponseDto"];
+                };
+            };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    RampsController_create: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateRampInputDto"];
+            };
+        };
+        responses: {
+            /** @description Created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CreateRampResponseDto"];
+                };
+            };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    options63: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    RampsController_getById: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description OK */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["GetRampByIdResponseDto"];
+                };
+            };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    options64: {
         parameters: {
             query?: never;
             header?: never;
@@ -10298,7 +14201,8 @@ export interface operations {
             };
         };
         responses: {
-            201: {
+            /** @description OK */
+            200: {
                 headers: {
                     [name: string]: unknown;
                 };
@@ -10306,6 +14210,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreateRampResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -10314,6 +14219,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -10343,6 +14282,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -10351,6 +14291,7 @@ export interface operations {
                     "application/json": components["schemas"]["RampDocumentResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -10359,6 +14300,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description File missing, over 10 MB, or not a PDF, JPG or PNG */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnprocessableEntityResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -10369,7 +14353,7 @@ export interface operations {
             };
         };
     };
-    options63: {
+    options65: {
         parameters: {
             query?: never;
             header?: never;
@@ -10400,6 +14384,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -10408,6 +14393,7 @@ export interface operations {
                     "application/json": components["schemas"]["GetRampStatusResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -10416,6 +14402,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -10426,7 +14446,7 @@ export interface operations {
             };
         };
     };
-    options64: {
+    options66: {
         parameters: {
             query?: never;
             header?: never;
@@ -10457,15 +14477,67 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description Receipt data in JSON */
             200: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content?: never;
             };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
         };
     };
-    options65: {
+    options67: {
         parameters: {
             query?: never;
             header?: never;
@@ -10500,6 +14572,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -10508,6 +14581,7 @@ export interface operations {
                     "application/json": components["schemas"]["GetPayinQueryResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -10516,6 +14590,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -10542,6 +14650,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -10550,6 +14659,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreatePayinResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -10558,6 +14668,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Conflicts with the current state */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ConflictResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -10568,7 +14721,7 @@ export interface operations {
             };
         };
     };
-    options66: {
+    options68: {
         parameters: {
             query?: never;
             header?: {
@@ -10600,6 +14753,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -10608,6 +14762,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreatePayinResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -10616,6 +14771,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Resource not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -10626,7 +14824,7 @@ export interface operations {
             };
         };
     };
-    options67: {
+    options69: {
         parameters: {
             query?: never;
             header?: never;
@@ -10657,6 +14855,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -10665,6 +14864,7 @@ export interface operations {
                     "application/json": components["schemas"]["GetBanksResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -10673,6 +14873,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -10683,7 +14917,7 @@ export interface operations {
             };
         };
     };
-    options68: {
+    options70: {
         parameters: {
             query: {
                 countryCode: string;
@@ -10716,12 +14950,14 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content?: never;
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -10730,6 +14966,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -10740,7 +15010,7 @@ export interface operations {
             };
         };
     };
-    options69: {
+    options71: {
         parameters: {
             query?: never;
             header?: never;
@@ -10771,12 +15041,14 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content?: never;
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -10785,6 +15057,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -10795,7 +15101,7 @@ export interface operations {
             };
         };
     };
-    options70: {
+    options72: {
         parameters: {
             query?: never;
             header?: never;
@@ -10839,6 +15145,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -10847,6 +15154,7 @@ export interface operations {
                     "application/json": components["schemas"]["GetVirtualAccountsResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -10855,6 +15163,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -10878,6 +15220,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -10886,6 +15229,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreatePreFundVirtualAccountResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -10894,6 +15238,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -10904,7 +15282,7 @@ export interface operations {
             };
         };
     };
-    options71: {
+    options73: {
         parameters: {
             query?: {
                 /** @description Page number */
@@ -10952,6 +15330,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -10960,6 +15339,7 @@ export interface operations {
                     "application/json": components["schemas"]["GenerateAccessTokenResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -10968,6 +15348,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Verification not ready for this account */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ConflictResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -10978,7 +15401,7 @@ export interface operations {
             };
         };
     };
-    options72: {
+    options74: {
         parameters: {
             query?: never;
             header?: never;
@@ -11011,6 +15434,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -11019,6 +15443,7 @@ export interface operations {
                     "application/json": components["schemas"]["GetPayoutQueryResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -11027,6 +15452,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -11053,6 +15512,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -11061,6 +15521,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreatePayoutResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -11069,6 +15530,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Conflicts with the current state */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ConflictResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -11079,7 +15583,7 @@ export interface operations {
             };
         };
     };
-    options73: {
+    options75: {
         parameters: {
             query?: never;
             header?: {
@@ -11116,6 +15620,14 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Per-item results */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -11124,6 +15636,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Conflicts with the current state */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ConflictResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -11134,7 +15689,7 @@ export interface operations {
             };
         };
     };
-    options74: {
+    options76: {
         parameters: {
             query?: never;
             header?: {
@@ -11166,6 +15721,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -11174,6 +15730,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreatePayoutResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -11182,6 +15739,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Resource not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -11192,7 +15792,7 @@ export interface operations {
             };
         };
     };
-    options75: {
+    options77: {
         parameters: {
             query?: never;
             header?: never;
@@ -11229,6 +15829,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -11237,9 +15838,60 @@ export interface operations {
                     "application/json": components["schemas"]["GetBeneficiaryListResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
         };
     };
-    options76: {
+    options78: {
         parameters: {
             query?: {
                 status?: "ACTIVE" | "PENDING" | "REJECTED" | "INACTIVE";
@@ -11277,15 +15929,67 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description Beneficiaries that match the document number or email */
             200: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content?: never;
             };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
         };
     };
-    options77: {
+    options79: {
         parameters: {
             query: {
                 documentNumber: string;
@@ -11317,12 +16021,64 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content: {
                     "application/json": components["schemas"]["BeneficiaryDetailDto"];
+                };
+            };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
             };
         };
@@ -11338,15 +16094,67 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description Beneficiary deleted */
             200: {
                 headers: {
                     [name: string]: unknown;
                 };
                 content?: never;
             };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
         };
     };
-    options78: {
+    options80: {
         parameters: {
             query?: never;
             header?: never;
@@ -11377,6 +16185,8 @@ export interface operations {
                 statusGroup?: "processing" | "completed" | "failed";
                 fromDate?: string;
                 toDate?: string;
+                /** @description Filter by channeling operation type */
+                channelingOperationType?: string;
             };
             header?: never;
             path?: never;
@@ -11384,6 +16194,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -11392,6 +16203,7 @@ export interface operations {
                     "application/json": components["schemas"]["GetConversionQueryResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -11400,6 +16212,40 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -11426,6 +16272,7 @@ export interface operations {
             };
         };
         responses: {
+            /** @description Created */
             201: {
                 headers: {
                     [name: string]: unknown;
@@ -11434,6 +16281,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreateConversionResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -11442,6 +16290,67 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Source or destination account not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
+            };
+            /** @description Idempotency-Key in flight, or quotation already used */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ConflictResponse"];
+                };
+            };
+            /** @description Quotation expired */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnprocessableEntityResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -11452,7 +16361,7 @@ export interface operations {
             };
         };
     };
-    options79: {
+    options81: {
         parameters: {
             query?: never;
             header?: {
@@ -11460,6 +16369,125 @@ export interface operations {
                 "Idempotency-Key"?: string;
             };
             path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    ConversionController_uploadDocument: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "multipart/form-data": {
+                    documentType: string;
+                    /** Format: binary */
+                    file: string;
+                };
+            };
+        };
+        responses: {
+            /** @description Created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ConversionDocumentResponseDto"];
+                };
+            };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Resource not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
+            };
+            /** @description File missing, over 10 MB, or not a PDF, JPG or PNG */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnprocessableEntityResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    options82: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                id: string;
+            };
             cookie?: never;
         };
         requestBody?: never;
@@ -11484,6 +16512,7 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
@@ -11492,6 +16521,7 @@ export interface operations {
                     "application/json": components["schemas"]["CreateConversionResponseDto"];
                 };
             };
+            /** @description Invalid input or business rule violated */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -11500,6 +16530,49 @@ export interface operations {
                     "application/json": components["schemas"]["BadRequestResponse"];
                 };
             };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Resource not found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
             500: {
                 headers: {
                     [name: string]: unknown;
@@ -11510,7 +16583,7 @@ export interface operations {
             };
         };
     };
-    options80: {
+    options83: {
         parameters: {
             query?: never;
             header?: never;
@@ -11550,7 +16623,7 @@ export interface operations {
             };
         };
     };
-    options81: {
+    options84: {
         parameters: {
             query?: never;
             header?: never;
