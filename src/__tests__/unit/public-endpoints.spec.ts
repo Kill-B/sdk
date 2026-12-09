@@ -91,6 +91,8 @@ describe('new routes: method, path and body', () => {
       expect(lastCall().method).toBe(method);
       expect(lastCall().url).toBe(url);
       if (body !== null) expect(lastCall().data).toEqual(body);
+      expect(lastCall().headers['Authorization']).toMatch(/^Bearer token-\d+$/);
+      expect(lastCall().headers).not.toHaveProperty('Idempotency-Key');
     },
   );
 
