@@ -1,4 +1,5 @@
 import { ApiRequest } from './apiRequest';
+import { encodeId } from './helpers';
 import { components } from './types';
 
 /**
@@ -64,6 +65,25 @@ export class Quotation extends ApiRequest {
   public async getById(id: string): Promise<components['schemas']['CreateQuotationResponseDto']> {
     await this.authenticateCheck();
     const response = await this.api.get<components['schemas']['CreateQuotationResponseDto']>(`api/v2/quotations/${id}`);
+    return response.data;
+  }
+
+  /**
+   * Edits a quotation's amounts.
+   *
+   * @param id - The quotation ID.
+   * @param body - `fromAmount` or `toAmount`. Should conform to the 'UpdateQuotationDto' schema.
+   * @returns The updated quotation.
+   */
+  public async update(
+    id: string,
+    body: components['schemas']['UpdateQuotationDto'],
+  ): Promise<components['schemas']['CreateQuotationResponseDto']> {
+    await this.authenticateCheck();
+    const response = await this.api.patch<components['schemas']['CreateQuotationResponseDto']>(
+      `api/v2/quotations/${encodeId(id)}`,
+      body,
+    );
     return response.data;
   }
 }

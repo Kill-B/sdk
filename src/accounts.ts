@@ -1,8 +1,10 @@
 import { ApiRequest } from './apiRequest';
+import { encodeId, withQuery } from './helpers';
 import {
   components,
   CreateAccountInput,
   CreateAccountResponse,
+  paths,
   UpdateAccountInput,
   UpdateAccountResponse,
 } from './types';
@@ -109,5 +111,31 @@ export class Accounts extends ApiRequest {
       `api/v2/banks?countryCode=${countryCode}`,
     );
     return response.data.find(bank => bank.code === code);
+  }
+
+  /**
+   * Lists accounts.
+   *
+   * @param query - Optional filters (user, type, account fields) and pagination.
+   * @returns A page of accounts.
+   */
+  public async list(
+    query?: paths['/api/v2/accounts']['get']['parameters']['query'],
+  ): Promise<components['schemas']['QueryAccountResponseDto']> {
+    await this.authenticateCheck();
+    const response = await this.api.get<components['schemas']['QueryAccountResponseDto']>(
+      withQuery('api/v2/accounts', query),
+    );
+    return response.data;
+  }
+
+  /**
+   * Deletes an account.
+   *
+   * @param id - The account ID.
+   */
+  public async delete(id: string): Promise<void> {
+    await this.authenticateCheck();
+    await this.api.delete(`api/v2/accounts/${encodeId(id)}`);
   }
 }
