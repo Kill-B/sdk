@@ -144,7 +144,7 @@ await client.faker.cashOut({ rampId: ramp.id });
 await client.logout();
 ```
 
-- The access token is shared by every `Client` in the process, so `logout()` logs all of them out. The next call on any of them logs in again with its credentials.
+- The access token is shared by every `Client` in the process, whatever its credentials or `testEnv`: use one set of credentials and one environment per process. `logout()` logs every `Client` out, and the next call logs in again.
 - The API revokes the user's session on logout: other processes or clients using the same credentials get 401 until they log in again.
 - The token is dropped even when the API answers with an error or doesn't answer; the error still reaches you. Without a valid token, `logout()` sends no request.
 
