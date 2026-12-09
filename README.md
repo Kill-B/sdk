@@ -99,7 +99,7 @@ const quotation = await client.quotation.update('3b9e2f7a-d4e5-4a6b-c7d8-e9fa0b1
   toAmount: 400000,
 });
 const ramp = await client.ramps.update('5c4a8b2d-e5f6-4b7c-d8e9-fa0b1c2d3e4f', {
-  accounts: ['7a2d9c1e-c3d4-4f5a-b6c7-d8e9fa0b1c2d'],
+  accounts: [{ id: '7a2d9c1e-c3d4-4f5a-b6c7-d8e9fa0b1c2d', amount: 100 }],
 });
 await client.ramps.uploadDocument(ramp.id, {
   documentType: 'INVOICE',

@@ -60,10 +60,10 @@ describe('new routes: method, path and body', () => {
     ],
     [
       'ramps.update',
-      () => client.ramps.update('ramp-1', { accounts: ['acc-1'] } as never),
+      () => client.ramps.update('ramp-1', { accounts: [{ id: 'acc-1', amount: 1 }] }),
       'PATCH',
       'api/v2/ramps/ramp-1',
-      { accounts: ['acc-1'] },
+      { accounts: [{ id: 'acc-1', amount: 1 }] },
     ],
     [
       'faker.cashIn',
