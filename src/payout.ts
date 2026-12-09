@@ -1,7 +1,12 @@
 import { ApiRequest } from './apiRequest';
 import { CreateOptions, idempotencyHeaders } from './helpers';
-import { paths } from './types';
-import { CreateBatchPayoutInput, CreatePayoutInput, CreatePayoutResponse, GetPayoutQueryResponse } from './types';
+import {
+  CreateBatchPayoutInput,
+  CreatePayoutInput,
+  CreatePayoutResponse,
+  GetPayoutQueryResponse,
+  paths,
+} from './types';
 
 export class Payout extends ApiRequest {
   public async list(query?: paths['/api/v2/payouts']['get']['parameters']['query']): Promise<GetPayoutQueryResponse> {

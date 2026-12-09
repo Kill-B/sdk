@@ -1,5 +1,5 @@
-import { ReadStream } from 'fs';
-import { basename } from 'path';
+import { ReadStream } from 'node:fs';
+import { basename } from 'node:path';
 
 export type UploadFile = Buffer | Blob | ReadStream;
 

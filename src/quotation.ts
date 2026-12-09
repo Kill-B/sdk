@@ -72,18 +72,16 @@ export class Quotation extends ApiRequest {
    * Edits a quotation's amounts.
    *
    * @param id - The quotation ID.
-   * @param body - `fromAmount` or `toAmount`. Should conform to the 'UpdateQuotationDto' schema.
+   * @param body - `fromAmount` and `toAmount`. Should conform to the 'UpdateQuotationDto' schema.
    * @returns The updated quotation.
    */
   public async update(
     id: string,
     body: components['schemas']['UpdateQuotationDto'],
   ): Promise<components['schemas']['CreateQuotationResponseDto']> {
-    await this.authenticateCheck();
-    const response = await this.api.patch<components['schemas']['CreateQuotationResponseDto']>(
+    return this.patchResource<components['schemas']['CreateQuotationResponseDto']>(
       `api/v2/quotations/${encodeId(id)}`,
       body,
     );
-    return response.data;
   }
 }

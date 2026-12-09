@@ -73,12 +73,7 @@ export class Ramps extends ApiRequest {
     id: string,
     body: components['schemas']['PatchRampInputDto'],
   ): Promise<components['schemas']['CreateRampResponseDto']> {
-    await this.authenticateCheck();
-    const response = await this.api.patch<components['schemas']['CreateRampResponseDto']>(
-      `api/v2/ramps/${encodeId(id)}`,
-      body,
-    );
-    return response.data;
+    return this.patchResource<components['schemas']['CreateRampResponseDto']>(`api/v2/ramps/${encodeId(id)}`, body);
   }
 
   /**

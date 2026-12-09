@@ -74,7 +74,7 @@ export class ApiRequest {
     });
 
     accessToken = response.data.accessToken;
-    expiresAt = response.data.expiresIn + new Date().getTime();
+    expiresAt = response.data.expiresIn + Date.now();
 
     this.api = axios.create({
       baseURL: this.setHost(this.config.testEnv),
@@ -94,14 +94,6 @@ export class ApiRequest {
   }
 
   /**
-   * Checks if the current access token is valid and re-authenticates if necessary.
-   *
-   * This method checks if the access token and expiry time are set and if the expiry time is in the future.
-   * If any of these checks fail, it calls the `authenticate` method to re-authenticate.
-   *
-   * @throws Will throw an error if the server responds with an error during re-authentication.
-   */
-  /**
    * Ends the session shared by every client in the process.
    *
    * The cached token is dropped before the request, so it is gone whatever the API answers, including
@@ -112,13 +104,26 @@ export class ApiRequest {
    */
   protected async endSession(): Promise<components['schemas']['LogoutResponseDto'] | undefined> {
     const token = accessToken;
-    const isValid = !!token && expiresAt > new Date().getTime();
+    const isValid = !!token && expiresAt > Date.now();
     accessToken = undefined;
     expiresAt = 0;
     if (!isValid) return undefined;
     const response = await this.api.post<components['schemas']['LogoutResponseDto']>('api/v2/auth/logout', undefined, {
       headers: { Authorization: `Bearer ${token}` },
     });
+    return response.data;
+  }
+
+  /**
+   * Sends an authenticated PATCH and returns the response body.
+   *
+   * @param path - The API path, with ids already encoded.
+   * @param body - The request body.
+   * @returns The response body.
+   */
+  protected async patchResource<T>(path: string, body: unknown): Promise<T> {
+    await this.authenticateCheck();
+    const response = await this.api.patch<T>(path, body);
     return response.data;
   }
 
@@ -135,8 +140,16 @@ export class ApiRequest {
     throw error;
   }
 
+  /**
+   * Checks if the current access token is valid and re-authenticates if necessary.
+   *
+   * This method checks if the access token and expiry time are set and if the expiry time is in the future.
+   * If any of these checks fail, it calls the `authenticate` method to re-authenticate.
+   *
+   * @throws Will throw an error if the server responds with an error during re-authentication.
+   */
   protected async authenticateCheck() {
-    if (!accessToken || !expiresAt || expiresAt < new Date().getTime()) {
+    if (!accessToken || !expiresAt || expiresAt < Date.now()) {
       await this.authenticate();
       return;
     }
