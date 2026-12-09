@@ -1,8 +1,8 @@
 import axios, { AxiosError, AxiosInstance } from 'axios';
 
 import { KillBError } from './helpers';
-import { Config } from './types';
-let accessToken: string;
+import { components, Config } from './types';
+let accessToken: string | undefined;
 let expiresAt = 0;
 
 /**
@@ -74,7 +74,7 @@ export class ApiRequest {
     });
 
     accessToken = response.data.accessToken;
-    expiresAt = response.data.expiresIn + new Date().getTime();
+    expiresAt = response.data.expiresIn + Date.now();
 
     this.api = axios.create({
       baseURL: this.setHost(this.config.testEnv),
@@ -94,6 +94,53 @@ export class ApiRequest {
   }
 
   /**
+   * Ends the session shared by every client in the process.
+   *
+   * The cached token is dropped before the request, so it is gone whatever the API answers, including
+   * errors and timeouts; the error still reaches the caller. With no cached token, or an expired one,
+   * no request is sent.
+   *
+   * @returns The logout response, or `undefined` when no request was sent.
+   */
+  protected async endSession(): Promise<components['schemas']['LogoutResponseDto'] | undefined> {
+    const token = accessToken;
+    const isValid = !!token && expiresAt > Date.now();
+    accessToken = undefined;
+    expiresAt = 0;
+    if (!isValid) return undefined;
+    const response = await this.api.post<components['schemas']['LogoutResponseDto']>('api/v2/auth/logout', undefined, {
+      headers: { Authorization: `Bearer ${token}` },
+    });
+    return response.data;
+  }
+
+  /**
+   * Sends an authenticated PATCH and returns the response body.
+   *
+   * @param path - The API path, with ids already encoded.
+   * @param body - The request body.
+   * @returns The response body.
+   */
+  protected async patchResource<T>(path: string, body: unknown): Promise<T> {
+    await this.authenticateCheck();
+    const response = await this.api.patch<T>(path, body);
+    return response.data;
+  }
+
+  /**
+   * Fails before any request when the client is not configured for the sandbox.
+   *
+   * @param path - The API path the caller was about to call.
+   * @throws {KillBError} With errorCode `SANDBOX_ONLY` on a production client.
+   */
+  protected assertSandbox(path: string) {
+    if (this.config.testEnv) return;
+    const error = new KillBError({ path, data: new Error('This method is available in the sandbox only') });
+    error.errorCode = 'SANDBOX_ONLY';
+    throw error;
+  }
+
+  /**
    * Checks if the current access token is valid and re-authenticates if necessary.
    *
    * This method checks if the access token and expiry time are set and if the expiry time is in the future.
@@ -102,7 +149,7 @@ export class ApiRequest {
    * @throws Will throw an error if the server responds with an error during re-authentication.
    */
   protected async authenticateCheck() {
-    if (!accessToken || !expiresAt || expiresAt < new Date().getTime()) {
+    if (!accessToken || !expiresAt || expiresAt < Date.now()) {
       await this.authenticate();
       return;
     }

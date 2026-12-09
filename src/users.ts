@@ -1,5 +1,13 @@
 import { ApiRequest } from './apiRequest';
-import { components, paths } from './types';
+import { isUploadFile, prepareFile } from './helpers';
+import {
+  components,
+  DocumentFields,
+  paths,
+  UploadCompanyDocumentInput,
+  UploadFile,
+  UploadPersonDocumentInput,
+} from './types';
 
 /**
  * The Users class provides methods for managing users.
@@ -101,13 +109,9 @@ export class Users extends ApiRequest {
    * @param input - An object containing the document upload details. Must conform to the 'UploadPersonDocumentDto' schema.
    * @returns A promise that resolves when the document upload is successful.
    */
-  public async uploadPersonDocument(input: components['schemas']['UploadPersonDocumentDto']): Promise<void> {
+  public async uploadPersonDocument(input: UploadPersonDocumentInput): Promise<void> {
+    const form = await this.documentForm(input);
     await this.authenticateCheck();
-    const form = new FormData();
-    form.append('userId', input.userId);
-    form.append('documentType', input.documentType);
-    form.append('frontDocument', input.frontDocument);
-    if (input.backDocument) form.append('backDocument', input.backDocument);
     const response = await this.api.post('api/v2/users/person/document', form);
     return response.data;
   }
@@ -122,14 +126,29 @@ export class Users extends ApiRequest {
    * @param input - An object containing the document upload details. Must conform to the 'UploadPersonDocumentDto' schema.
    * @returns A promise that resolves when the document upload is successful.
    */
-  public async uploadCompanyDocument(input: components['schemas']['UploadBusinessDocumentDto']): Promise<void> {
+  public async uploadCompanyDocument(input: UploadCompanyDocumentInput): Promise<void> {
+    const form = await this.documentForm(input);
     await this.authenticateCheck();
+    const response = await this.api.post('api/v2/users/company/document', form);
+    return response.data;
+  }
+
+  private async documentForm(input: { userId: string; documentType: string } & DocumentFields): Promise<FormData> {
     const form = new FormData();
     form.append('userId', input.userId);
     form.append('documentType', input.documentType);
-    form.append('frontDocument', input.frontDocument);
-    if (input.backDocument) form.append('backDocument', input.backDocument);
-    const response = await this.api.post('api/v2/users/company/document', form);
-    return response.data;
+    await this.appendDocument(form, 'frontDocument', input.frontDocument, input.frontFilename);
+    if (input.backDocument) await this.appendDocument(form, 'backDocument', input.backDocument, input.backFilename);
+    return form;
+  }
+
+  private async appendDocument(form: FormData, field: string, value: string | UploadFile, filename?: string) {
+    if (typeof value === 'string') {
+      form.append(field, value);
+      return;
+    }
+    if (!isUploadFile(value)) throw new TypeError('Unsupported file input: use a Buffer, a Blob or a ReadStream');
+    const file = await prepareFile(value, filename);
+    form.append(field, file.blob, file.filename);
   }
 }

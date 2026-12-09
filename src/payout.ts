@@ -1,6 +1,12 @@
 import { ApiRequest } from './apiRequest';
-import { paths } from './types';
-import { CreatePayoutInput, CreatePayoutResponse, GetPayoutQueryResponse } from './types';
+import { CreateOptions, idempotencyHeaders } from './helpers';
+import {
+  CreateBatchPayoutInput,
+  CreatePayoutInput,
+  CreatePayoutResponse,
+  GetPayoutQueryResponse,
+  paths,
+} from './types';
 
 export class Payout extends ApiRequest {
   public async list(query?: paths['/api/v2/payouts']['get']['parameters']['query']): Promise<GetPayoutQueryResponse> {
@@ -10,15 +16,32 @@ export class Payout extends ApiRequest {
     return response.data;
   }
 
-  public async create(body: CreatePayoutInput): Promise<CreatePayoutResponse> {
+  public async create(body: CreatePayoutInput, options?: CreateOptions): Promise<CreatePayoutResponse> {
     await this.authenticateCheck();
-    const response = await this.api.post<CreatePayoutResponse>('api/v2/payouts', body);
+    const response = await this.api.post<CreatePayoutResponse>('api/v2/payouts', body, idempotencyHeaders(options));
     return response.data;
   }
 
   public async getById(id: string): Promise<CreatePayoutResponse> {
     await this.authenticateCheck();
     const response = await this.api.get<CreatePayoutResponse>(`api/v2/payouts/${id}`);
+    return response.data;
+  }
+
+  /**
+   * Creates a batch of payouts.
+   *
+   * @param body - Should conform to the 'CreateBatchPayoutInputDto' schema.
+   * @param options - Optional `idempotencyKey`, sent as the `Idempotency-Key` header.
+   * @returns The API body as received.
+   */
+  public async createBatch(body: CreateBatchPayoutInput, options?: CreateOptions): Promise<Record<string, unknown>> {
+    await this.authenticateCheck();
+    const response = await this.api.post<Record<string, unknown>>(
+      'api/v2/payouts/batch',
+      body,
+      idempotencyHeaders(options),
+    );
     return response.data;
   }
 }

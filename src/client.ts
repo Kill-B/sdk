@@ -1,10 +1,15 @@
 import { Accounts } from './accounts';
+import { Auth } from './auth';
+import { ChannelingOperationTypes } from './channelingOperationTypes';
+import { Conversions } from './conversions';
 import { Customer } from './customer';
+import { Faker } from './faker';
+import { Payins } from './payins';
 import { Payout } from './payout';
 import { Quotation } from './quotation';
 import { Ramps } from './ramps';
 import { Savings } from './savings';
-import { Config } from './types';
+import { components, Config } from './types';
 import { Users } from './users';
 import { Webhook } from './webhook';
 
@@ -27,6 +32,11 @@ import { Webhook } from './webhook';
  * @property {Webhook} webhook - Provides access to webhook-related operations.
  * @property {Savings} savings - Provides access to savings-related operations.
  * @property {Customer} customer - Provides access to customer-related operations.
+ * @property {Payout} payout - Provides access to payout-related operations.
+ * @property {Payins} payins - Provides access to payin-related operations.
+ * @property {Conversions} conversions - Provides access to conversion-related operations.
+ * @property {ChannelingOperationTypes} channelingOperationTypes - Lists the channeling operation types.
+ * @property {Faker} faker - Simulates cash-in and cash-out in the sandbox.
  */
 export class Client {
   private config: Config;
@@ -38,6 +48,11 @@ export class Client {
   public savings: Savings;
   public customer: Customer;
   public payout: Payout;
+  public payins: Payins;
+  public conversions: Conversions;
+  public channelingOperationTypes: ChannelingOperationTypes;
+  public faker: Faker;
+  private auth: Auth;
 
   /**
    * Creates a new Client instance.
@@ -54,5 +69,24 @@ export class Client {
     this.savings = new Savings(this.config);
     this.customer = new Customer(this.config);
     this.payout = new Payout(this.config);
+    this.payins = new Payins(this.config);
+    this.conversions = new Conversions(this.config);
+    this.channelingOperationTypes = new ChannelingOperationTypes(this.config);
+    this.faker = new Faker(this.config);
+    this.auth = new Auth(this.config);
+  }
+
+  /**
+   * Logs out and drops the cached access token.
+   *
+   * The token is shared by every client in the process, so this logs all of them out; the next call
+   * logs in again with the stored credentials. The API revokes the user's session, so other processes
+   * using the same credentials get 401 until they log in again. The token is dropped whatever the API
+   * answers, including errors and timeouts, which still reach the caller.
+   *
+   * @returns The logout response, or `undefined` when there was no valid token and no request was sent.
+   */
+  public async logout(): Promise<components['schemas']['LogoutResponseDto'] | undefined> {
+    return this.auth.logout();
   }
 }

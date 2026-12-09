@@ -1,5 +1,6 @@
 import { ApiRequest } from './apiRequest';
-import { components, paths } from './types';
+import { encodeId, prepareFile } from './helpers';
+import { components, paths, UploadDocumentInput } from './types';
 
 /**
  * The Ramps class provides methods for managing ramps.
@@ -58,6 +59,44 @@ export class Ramps extends ApiRequest {
   public async getById(id: string): Promise<components['schemas']['CreateRampResponseDto']> {
     await this.authenticateCheck();
     const response = await this.api.get<components['schemas']['CreateRampResponseDto']>(`api/v2/ramps/${id}`);
+    return response.data;
+  }
+
+  /**
+   * Edits a ramp.
+   *
+   * @param id - The ramp ID.
+   * @param body - The changes. Should conform to the 'PatchRampInputDto' schema.
+   * @returns The updated ramp.
+   */
+  public async update(
+    id: string,
+    body: components['schemas']['PatchRampInputDto'],
+  ): Promise<components['schemas']['CreateRampResponseDto']> {
+    return this.patchResource<components['schemas']['CreateRampResponseDto']>(`api/v2/ramps/${encodeId(id)}`, body);
+  }
+
+  /**
+   * Uploads a document for a ramp as `multipart/form-data`.
+   *
+   * @param id - The ramp ID.
+   * @param input - `documentType`, the `file` (Buffer, Blob or ReadStream) and an optional `filename`.
+   * @returns The uploaded document.
+   * @throws {TypeError} When the file input is unsupported or can't be read; no request is sent.
+   */
+  public async uploadDocument(
+    id: string,
+    input: UploadDocumentInput,
+  ): Promise<components['schemas']['RampDocumentResponseDto']> {
+    const file = await prepareFile(input.file, input.filename);
+    await this.authenticateCheck();
+    const form = new FormData();
+    form.append('documentType', input.documentType);
+    form.append('file', file.blob, file.filename);
+    const response = await this.api.post<components['schemas']['RampDocumentResponseDto']>(
+      `api/v2/ramps/${encodeId(id)}/documents`,
+      form,
+    );
     return response.data;
   }
 }
