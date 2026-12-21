@@ -1,6 +1,6 @@
 # KillB SDK
 
-Welcome to the KillB SDK! This is an open-source project designed to facilitate and decrease the integration time with the KillB API. KillB is a fintech that provides ramp infrastructure and savings account services.
+Welcome to the KillB SDK! This is an open-source project designed to facilitate and decrease the integration time with the KillB API. KillB is a fintech that provides ramp, payout, payin and conversion infrastructure.
 
 ## Installation
 
@@ -40,7 +40,6 @@ This project provides the following services:
 **Quotation**: Provides access to quotation-related operations.
 **Ramps**: Provides access to ramp-related operations.
 **Webhook**: Provides access to webhook-related operations.
-**Savings**: Provides access to savings-related operations.
 **Customer**: Balances, liquidities and pre-fund accounts.
 **Payout**: Payouts and payout batches.
 **Payins**: Provides access to payin-related operations.

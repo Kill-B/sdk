@@ -1,6 +1,6 @@
+import { Client } from '../../client';
 import { Customer } from '../../customer';
 import { Ramps } from '../../ramps';
-import { Savings } from '../../savings';
 
 const config = {
   testEnv: true,
@@ -36,16 +36,9 @@ describe('endpoint paths', () => {
     });
   });
 
-  describe('Savings.getBalance', () => {
-    it('should GET api/v2/savings/{id}/balance and return the response data', async () => {
-      const savings = new Savings(config);
-      jest.spyOn(savings as any, 'authenticateCheck').mockResolvedValue(undefined);
-      const getSpy = jest.spyOn((savings as any).api, 'get').mockResolvedValue({ data: { balance: '10' } });
+  it('does not expose a savings client', () => {
+    const client = new Client(config);
 
-      const result = await savings.getBalance('savings-1');
-
-      expect(getSpy).toHaveBeenCalledWith('api/v2/savings/savings-1/balance');
-      expect(result).toEqual({ balance: '10' });
-    });
+    expect(client).not.toHaveProperty('savings');
   });
 });
