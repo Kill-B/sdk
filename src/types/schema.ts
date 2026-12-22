@@ -4,27 +4,6 @@
  */
 
 export interface paths {
-    "/api/v2/auth/signup": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /** Public signup */
-        post: operations["AuthController_publicSignup"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options0"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
     "/api/v2/auth/login": {
         parameters: {
             query?: never;
@@ -40,11 +19,7 @@ export interface paths {
          */
         post: operations["AuthController_login"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options1"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -61,75 +36,7 @@ export interface paths {
         /** Refresh access token */
         post: operations["AuthController_refresh"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options2"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/auth/me": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Return decoded JWT data for the authenticated user */
-        get: operations["AuthController_me"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options3"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/auth/terms-acceptance": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Terms and Conditions acceptance status of the authenticated user */
-        get: operations["AuthController_getTermsAcceptance"];
-        put?: never;
-        /** Record that the authenticated user accepts the current Terms and Conditions */
-        post: operations["AuthController_acceptTerms"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options4"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/auth/login/otp": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /** Complete login with OTP code (for OTC origin with 2FA enabled) */
-        post: operations["AuthController_loginWithOtp"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options5"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -149,11 +56,7 @@ export interface paths {
          */
         post: operations["AuthController_getLoginIpConfirmationDetails"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options6"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -173,204 +76,7 @@ export interface paths {
          */
         post: operations["AuthController_confirmLoginIp"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options7"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/auth/confirm-email": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Confirm email */
-        get: operations["AuthController_confirmEmail"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options8"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/auth/2fa/enable": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /** Enable 2FA/OTP */
-        post: operations["AuthController_enableTwoFactor"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options9"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/auth/2fa/verify": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /** Verify 2FA/OTP and enable */
-        post: operations["AuthController_verifyTwoFactor"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options10"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/auth/2fa/disable/request-email": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /** Request email confirmation token to disable 2FA */
-        post: operations["AuthController_requestDisableTwoFactorEmail"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options11"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/auth/2fa/disable": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /** Disable 2FA/OTP using OTP code or email confirmation token */
-        post: operations["AuthController_disableTwoFactor"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options12"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/auth/password/reset/request": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /** Request password reset via email */
-        post: operations["AuthController_requestPasswordReset"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options13"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/auth/password/reset": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /** Reset password using OTP code or email confirmation token */
-        post: operations["AuthController_resetPassword"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options14"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/auth/password/change": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /**
-         * Change password
-         * @description Change password for authenticated user. If 2FA is enabled, OTP code is required.
-         */
-        post: operations["AuthController_changePassword"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options15"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/auth/invite": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** List all invited users and their status */
-        get: operations["AuthController_listInvitedUsers"];
-        put?: never;
-        /** Invite a new user to join the same customer context */
-        post: operations["AuthController_inviteUser"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options16"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -390,16 +96,33 @@ export interface paths {
          */
         post: operations["AuthController_logout"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options17"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
     };
-    "/api/v2/customers": {
+    "/api/v2/api-keys": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** List the API keys of your customer. */
+        get: operations["ApiKeyController_list"];
+        put?: never;
+        /**
+         * Create an API key.
+         * @description Requires a session token, 2FA enabled and a valid otp-code. The secret is returned once, in this response only.
+         */
+        post: operations["ApiKeyController_create"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/api/v2/api-keys/{id}": {
         parameters: {
             query?: never;
             header?: never;
@@ -408,14 +131,10 @@ export interface paths {
         };
         get?: never;
         put?: never;
-        /** Create a customer */
-        post: operations["CustomerController_create"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options18"];
+        post?: never;
+        /** Revoke an API key. Revoking an already revoked key returns the same result. */
+        delete: operations["ApiKeyController_revoke"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -432,11 +151,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options19"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -454,11 +169,7 @@ export interface paths {
         /** Create a new balance (crypto wallet, COP liquidity, or request onboarding for fiat) */
         post: operations["CustomerController_createBalance"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options20"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -475,11 +186,7 @@ export interface paths {
         /** Create a pre-fund wallet */
         post: operations["CustomerController_createPreFundAccount"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options21"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -496,11 +203,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options22"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -517,11 +220,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options23"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -538,116 +237,7 @@ export interface paths {
         /** Configure a currency pair and payment method */
         post: operations["CustomerController_configurePair"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options24"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/documents": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Get all documents for a customer */
-        get: operations["ClickAndSignController_findAll"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options25"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/documents/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Get a document by id */
-        get: operations["ClickAndSignController_findOne"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options26"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/documents/sign/bulk": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /** Sign multiple documents */
-        post: operations["ClickAndSignController_signMultiple"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options27"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/documents/sign/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /** Sign a document */
-        post: operations["ClickAndSignController_sign"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options28"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/documents/generate/{customerId}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /** Generate transfer report document for customer signature */
-        post: operations["ClickAndSignController_generateTransactionDocument"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options29"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -665,35 +255,9 @@ export interface paths {
         /** Create a user */
         post: operations["UserController_create"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options30"];
+        options?: never;
         head?: never;
         patch?: never;
-        trace?: never;
-    };
-    "/api/v2/users/favorite": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Get favorite user for customer */
-        get: operations["UserController_getFavoriteUser"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options31"];
-        head?: never;
-        /** Set favorite user for customer */
-        patch: operations["UserController_setFavoriteUser"];
         trace?: never;
     };
     "/api/v2/users/{id}": {
@@ -709,11 +273,7 @@ export interface paths {
         post?: never;
         /** Delete user */
         delete: operations["UserController_delete"];
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options32"];
+        options?: never;
         head?: never;
         /** Update user */
         patch: operations["UserController_update"];
@@ -731,11 +291,7 @@ export interface paths {
         /** Add person user document */
         post: operations["UserController_uploadDocumentPerson"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options33"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -752,11 +308,7 @@ export interface paths {
         /** Add company user document */
         post: operations["UserController_uploadDocumentBusiness"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options34"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -784,11 +336,7 @@ export interface paths {
          * @description Endpoint responsible for REMOVE the webhook config. For more information, examples and how works see here: [Webhook Documentation](/docs/Webhooks.md)
          */
         delete: operations["WebhookController_delete"];
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options35"];
+        options?: never;
         head?: never;
         /**
          * Update webhook config
@@ -810,11 +358,7 @@ export interface paths {
         /** Create Account */
         post: operations["AccountController_create"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options36"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -832,11 +376,7 @@ export interface paths {
         post?: never;
         /** Delete Account */
         delete: operations["AccountController_delete"];
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options37"];
+        options?: never;
         head?: never;
         /** Update Account */
         patch: operations["AccountController_update"];
@@ -854,11 +394,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options38"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -878,11 +414,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options39"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -902,11 +434,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options40"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -926,11 +454,7 @@ export interface paths {
          */
         post: operations["AccountController_uploadBulkBeneficiaries"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options41"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -950,208 +474,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options42"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/backoffice/roles": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** List all roles */
-        get: operations["RoleController_findAll"];
-        put?: never;
-        /** Create a new role */
-        post: operations["RoleController_create"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options43"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/backoffice/roles/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Get a role by ID */
-        get: operations["RoleController_findOne"];
-        /** Update a role */
-        put: operations["RoleController_update"];
-        post?: never;
-        /** Delete a role (soft delete) */
-        delete: operations["RoleController_delete"];
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options44"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/backoffice/roles/{id}/permissions": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Get all permissions for a role */
-        get: operations["RoleController_getRolePermissions"];
-        put?: never;
-        /** Assign permissions to a role */
-        post: operations["RoleController_assignPermissions"];
-        /** Remove permissions from a role */
-        delete: operations["RoleController_removePermissions"];
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options45"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/backoffice/permissions": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** List all permissions */
-        get: operations["PermissionController_findAll"];
-        put?: never;
-        /** Create a new permission */
-        post: operations["PermissionController_create"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options46"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/backoffice/permissions/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Get a permission by ID */
-        get: operations["PermissionController_findOne"];
-        /** Update a permission */
-        put: operations["PermissionController_update"];
-        post?: never;
-        /** Delete a permission (soft delete) */
-        delete: operations["PermissionController_delete"];
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options47"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/backoffice/permissions/resource/{resource}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Get all permissions for a resource */
-        get: operations["PermissionController_findByResource"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options48"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/backoffice/role-snapshots/role/{roleId}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Get snapshots for a role */
-        get: operations["RoleSnapshotController_getSnapshotsByRole"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options49"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/backoffice/role-snapshots/{id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /** Get a specific snapshot */
-        get: operations["RoleSnapshotController_getSnapshot"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options50"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/backoffice/role-snapshots": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /** Manually create a snapshot for a role */
-        post: operations["RoleSnapshotController_createSnapshot"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options51"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1171,11 +494,7 @@ export interface paths {
          */
         post: operations["QuotationController_create"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options59"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1195,11 +514,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options60"];
+        options?: never;
         head?: never;
         /**
          * Update Quotation
@@ -1223,11 +538,7 @@ export interface paths {
          */
         post: operations["QuotationController_simulation"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options61"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1247,11 +558,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options62"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1275,11 +582,7 @@ export interface paths {
          */
         post: operations["RampsController_create"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options63"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1299,11 +602,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options64"];
+        options?: never;
         head?: never;
         /**
          * Update Ramp
@@ -1327,11 +626,7 @@ export interface paths {
          */
         post: operations["RampsController_uploadDocument"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options65"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1351,11 +646,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options66"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1375,11 +666,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options67"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1403,11 +690,7 @@ export interface paths {
          */
         post: operations["PayinController_create"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options68"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1427,11 +710,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options69"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1448,11 +727,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options70"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1472,11 +747,7 @@ export interface paths {
          */
         post: operations["FakerController_fakeMxnCashIn"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options71"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1496,11 +767,7 @@ export interface paths {
          */
         post: operations["FakerController_fakeCashOut"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options72"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1518,32 +785,7 @@ export interface paths {
         /** Create virtual account */
         post: operations["VirtualAccountsController_createVirtualAccount"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options73"];
-        head?: never;
-        patch?: never;
-        trace?: never;
-    };
-    "/api/v2/compliance/access-token": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /** Generate Sumsub access token */
-        post: operations["ComplianceController_generateAccessToken"];
-        delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options74"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1567,11 +809,7 @@ export interface paths {
          */
         post: operations["PayoutController_create"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options75"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1591,11 +829,7 @@ export interface paths {
          */
         post: operations["PayoutController_createBatch"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options76"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1615,11 +849,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options77"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1636,11 +866,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options78"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1657,11 +883,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options79"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1679,11 +901,7 @@ export interface paths {
         post?: never;
         /** Soft-delete a beneficiary and its bank instructions */
         delete: operations["BeneficiaryController_delete"];
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options80"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1707,11 +925,7 @@ export interface paths {
          */
         post: operations["ConversionController_create"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options81"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1731,11 +945,7 @@ export interface paths {
          */
         post: operations["ConversionController_uploadDocument"];
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options82"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1755,11 +965,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options83"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1779,11 +985,7 @@ export interface paths {
         put?: never;
         post?: never;
         delete?: never;
-        /**
-         * Options
-         * @description Options method
-         */
-        options: operations["options84"];
+        options?: never;
         head?: never;
         patch?: never;
         trace?: never;
@@ -1792,14 +994,6 @@ export interface paths {
 export type webhooks = Record<string, never>;
 export interface components {
     schemas: {
-        PublicSignupDto: {
-            /** @example user@example.com */
-            email: string;
-            /** @example P@ssw0rd123! */
-            password: string;
-            /** @description reCAPTCHA token from the platform signup form (action "signup") */
-            recaptchaToken?: string;
-        };
         LoginResponseDto: {
             /** @example eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyQGV4YW1wbGUuY29tIn0 */
             accessToken: string;
@@ -1918,65 +1112,6 @@ export interface components {
              */
             expiresIn: number;
         };
-        MeResponseDto: {
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
-            id: string;
-            /** @example user@example.com */
-            email: string;
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
-            customerId: string;
-            /**
-             * @description Role IDs (UUIDs)
-             * @example [
-             *       "e8d74b2f-86df-43b0-a9d9-72055a6b0432"
-             *     ]
-             */
-            roles: string[];
-            /**
-             * @description Permission names
-             * @example [
-             *       "user:create",
-             *       "ramp:read"
-             *     ]
-             */
-            permissions: string[];
-            /** @example 2026-04-23T00:38:08.439Z */
-            createdAt: string;
-            /** @example 2026-04-23T00:38:08.439Z */
-            updatedAt: string;
-            /**
-             * @description True while the session only holds the temporary 2FA token: the password was accepted but the OTP code was not sent yet. Every other endpoint rejects this token.
-             * @example false
-             */
-            loginOtpPending: boolean;
-            /** @example true */
-            active: boolean;
-            /**
-             * @description Token issued-at (seconds)
-             * @example 1745366288
-             */
-            iat?: number;
-            /**
-             * @description Token expiration (seconds)
-             * @example 1745369888
-             */
-            exp?: number;
-            /**
-             * @description Origin: OTC or API
-             * @example API
-             */
-            origin?: string;
-            /**
-             * @description Customer name from token
-             * @example Acme Corp
-             */
-            customerName?: string;
-            /**
-             * @description Customer onboarding status from token
-             * @example COMPLETED
-             */
-            onboardingStatus?: string;
-        };
         UnauthorizedResponse: {
             /** @example GENERAL.0001 */
             errorCode: string;
@@ -1990,40 +1125,6 @@ export interface components {
              * @example 401
              */
             statusCode: number;
-        };
-        TermsAcceptanceStatusDto: {
-            /**
-             * @description True once the user has accepted any version of the terms
-             * @example true
-             */
-            accepted: boolean;
-            /** @example v2-2026-05-01 */
-            acceptedVersion: string | null;
-            /**
-             * Format: date-time
-             * @example 2026-10-07T20:24:00.000Z
-             */
-            acceptedAt: string | null;
-            /** @example v2-2026-05-01 */
-            currentVersion: string;
-        };
-        LoginWithOtpDto: {
-            /**
-             * @description OTP code from authenticator app
-             * @example 123456
-             */
-            otpCode: string;
-        };
-        LoginWithOtpCookieResponseDto: {
-            /** @example true */
-            success: boolean;
-            /**
-             * @description Number in milliseconds
-             * @example 3600000
-             */
-            expiresIn: number;
-            /** @example eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJyZWZyZXNoIn0 */
-            refreshToken: string;
         };
         LoginIpConfirmationTokenDto: {
             /** @description Token from the IP confirmation email link */
@@ -2049,81 +1150,6 @@ export interface components {
             /** @example true */
             confirmed: boolean;
         };
-        ConfirmEmailResponseDto: {
-            /** @example Email confirmed successfully */
-            message: string;
-        };
-        EnableTwoFactorResponseDto: {
-            /** @example JBSWY3DPEHPK3PXP */
-            secret: string;
-            /** @example otpauth://totp/MyApp:user@example.com?secret=JBSWY3DPEHPK3PXP&issuer=MyApp */
-            otpauthUrl: string;
-        };
-        VerifyTwoFactorDto: {
-            /** @example 123456 */
-            otpCode: string;
-        };
-        VerifyTwoFactorResponseDto: {
-            /** @example Two-factor authentication enabled successfully */
-            message: string;
-        };
-        RequestDisableTwoFactorEmailResponseDto: {
-            /** @example Disable 2FA confirmation email sent successfully */
-            message: string;
-        };
-        DisableTwoFactorDto: {
-            /**
-             * @description OTP code for verification
-             * @example 123456
-             */
-            otpCode?: string;
-            /**
-             * @description Email confirmation token for verification
-             * @example eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyQGV4YW1wbGUuY29tIn0
-             */
-            emailConfirmationToken?: string;
-        };
-        DisableTwoFactorResponseDto: {
-            /** @example Two-factor authentication disabled successfully */
-            message: string;
-        };
-        RequestPasswordResetDto: {
-            /**
-             * @description User email address
-             * @example user@example.com
-             */
-            email: string;
-        };
-        RequestPasswordResetResponseDto: {
-            /** @example Password reset email sent successfully */
-            message: string;
-        };
-        ResetPasswordDto: {
-            /**
-             * @description User email address
-             * @example user@example.com
-             */
-            email: string;
-            /**
-             * @description New password
-             * @example NewP@ssw0rd123!
-             */
-            newPassword: string;
-            /**
-             * @description OTP code for verification
-             * @example 123456
-             */
-            otpCode?: string;
-            /**
-             * @description Email confirmation token for verification
-             * @example eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyQGV4YW1wbGUuY29tIn0
-             */
-            emailConfirmationToken?: string;
-        };
-        ResetPasswordResponseDto: {
-            /** @example Password reset successfully */
-            message: string;
-        };
         NotFoundResponse: {
             /** @example PAYOUT.0004 */
             errorCode: string;
@@ -2148,98 +1174,6 @@ export interface components {
              * @example 404
              */
             statusCode: string;
-        };
-        ChangePasswordDto: {
-            /**
-             * @description Current password
-             * @example CurrentP@ssw0rd!
-             */
-            currentPassword: string;
-            /**
-             * @description New password
-             * @example NewP@ssw0rd123!
-             */
-            newPassword: string;
-            /**
-             * @description OTP code for verification (required if 2FA is enabled)
-             * @example 123456
-             */
-            otpCode?: string;
-        };
-        ChangePasswordResponseDto: {
-            /** @example Password changed successfully */
-            message: string;
-        };
-        InviteUserDto: {
-            /**
-             * @description Email address of the user to invite
-             * @example invite@example.com
-             */
-            email: string;
-            /**
-             * @description Roles to assign to the invited user
-             * @example [
-             *       "CUSTOMER"
-             *     ]
-             */
-            roles: "CUSTOMER"[];
-        };
-        InviteUserResponseDto: {
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
-            id: string;
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
-            customerId: string;
-            /** @example user@example.com */
-            email: string;
-            /** @example true */
-            active: boolean;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            deletedAt: string;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            createdAt: string;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            updatedAt: string;
-            /** @example Invitation sent successfully */
-            message: string;
-        };
-        InvitedUserDto: {
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
-            id: string;
-            /** @example invite@example.com */
-            email: string;
-            /**
-             * @example PENDING
-             * @enum {string}
-             */
-            status: "PENDING" | "ACCEPTED";
-            /**
-             * @example [
-             *       "CUSTOMER"
-             *     ]
-             */
-            roles: string[];
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            createdAt: string;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            updatedAt: string;
-        };
-        ListInvitedUsersResponseDto: {
-            users: components["schemas"]["InvitedUserDto"][];
         };
         LogoutResponseDto: {
             /** @example true */
@@ -2268,6 +1202,113 @@ export interface components {
             /** @example 503 */
             statusCode: string;
         };
+        CreateApiKeyDto: {
+            /** @example Payouts integration */
+            name: string;
+            /**
+             * @example [
+             *       "payout:create",
+             *       "payout:read"
+             *     ]
+             */
+            scopes: string[];
+            /**
+             * @example [
+             *       "203.0.113.10"
+             *     ]
+             */
+            allowedIps: string[];
+            /**
+             * @description Defaults to 90 days, at most 365.
+             * @example 2027-02-11T00:00:00.000Z
+             */
+            expiresAt?: string;
+        };
+        CreatedApiKeyResponseDto: {
+            /** @example 4d23aa52-1b40-4584-a8ea-58aba6099c5c */
+            id: string;
+            /** @example Payouts integration */
+            name: string;
+            /** @example kb_live_8fQ2xA */
+            prefix: string;
+            scopes: string[];
+            allowedIps: string[];
+            /** Format: date-time */
+            expiresAt: string;
+            /** @enum {string} */
+            status: "active" | "expired" | "revoked";
+            /** @example 8ffce092-b97a-48bd-9efa-24c66ac7fe13 */
+            createdBy: string;
+            /** Format: date-time */
+            createdAt: string;
+            /** Format: date-time */
+            lastUsedAt?: string | null;
+            /** Format: date-time */
+            revokedAt?: string | null;
+            revokedBy?: string | null;
+            /**
+             * @description Returned once, in the first 201 response only. Never returned again.
+             * @example kb_live_8fQ2xA…
+             */
+            secret?: string;
+        };
+        ConflictResponse: {
+            /**
+             * @description GENERAL.0001 when a request with the same Idempotency-Key is still being processed; a domain code such as RAMP.0024 otherwise.
+             * @example GENERAL.0001
+             */
+            errorCode: string;
+            /**
+             * @example [
+             *       {
+             *         "key": "id",
+             *         "value": "7b5e0c2e-9f1a-4c3d-8e2b-1a2b3c4d5e6f"
+             *       }
+             *     ]
+             */
+            arguments?: components["schemas"]["BadRequestArgument"][];
+            /**
+             * @description Translated message. A list on domain errors; a single string on guard and framework errors (errorCode GENERAL.0001).
+             * @example Request with this Idempotency-Key is already being processed
+             */
+            message: string;
+            /**
+             * @description HTTP status. A string on domain errors; a number on guard and framework errors (errorCode GENERAL.0001).
+             * @example 409
+             */
+            statusCode: number;
+        };
+        ApiKeyResponseDto: {
+            /** @example 4d23aa52-1b40-4584-a8ea-58aba6099c5c */
+            id: string;
+            /** @example Payouts integration */
+            name: string;
+            /** @example kb_live_8fQ2xA */
+            prefix: string;
+            scopes: string[];
+            allowedIps: string[];
+            /** Format: date-time */
+            expiresAt: string;
+            /** @enum {string} */
+            status: "active" | "expired" | "revoked";
+            /** @example 8ffce092-b97a-48bd-9efa-24c66ac7fe13 */
+            createdBy: string;
+            /** Format: date-time */
+            createdAt: string;
+            /** Format: date-time */
+            lastUsedAt?: string | null;
+            /** Format: date-time */
+            revokedAt?: string | null;
+            revokedBy?: string | null;
+        };
+        RevokedApiKeyResponseDto: {
+            id: string;
+            /** @enum {string} */
+            status: "revoked";
+            /** Format: date-time */
+            revokedAt: string;
+            revokedBy: string;
+        };
         AddressDto: {
             /** @example 68528 Dwight Court */
             street1: string;
@@ -2281,58 +1322,6 @@ export interface components {
             zipCode: string;
             /** @example CO */
             countryCode: string;
-        };
-        CompanyDocumentDto: {
-            /**
-             * @example NIT
-             * @enum {string}
-             */
-            type: "NIT" | "EIN" | "CNPJ" | "RFC" | "CUIT" | "USCC" | "RUT" | "CRN";
-            /** @example 123456 */
-            number: string;
-            /** @example CO */
-            issuedCountryCode: string;
-        };
-        CreateCustomerDto: {
-            /** @example Acme Corp S.A.S. */
-            companyName: string;
-            /** @example Acme */
-            tradeName: string;
-            /** @example contact@acmecorp.com */
-            email: string;
-            /** @example +573001234567 */
-            phone: string;
-            address: components["schemas"]["AddressDto"];
-            document: components["schemas"]["CompanyDocumentDto"];
-        };
-        CreateCustomerResponseDto: {
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
-            id: string;
-            /** @example Acme Corp S.A.S. */
-            name: string;
-            /** @example 900123456 */
-            documentNumber: string;
-            /** @example NIT */
-            documentType: string;
-            strategiesByPair: Record<string, never>;
-            availableProducts: Record<string, never>;
-            /** @example true */
-            active: boolean;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            deletedAt: string;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            createdAt: string;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            updatedAt: string;
         };
         GetCustomerProfileResponseDto: {
             /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
@@ -2676,70 +1665,6 @@ export interface components {
             pair: string;
             /** @example PSE */
             method: string;
-        };
-        FindOneDocumentResponseDto: {
-            /** @example 4d23aa52-1b40-4584-a8ea-58aba6099c5c */
-            id: string;
-            /** @example Document Report */
-            title: string;
-            /** @example TRANSACTION_REPORT */
-            type: string;
-            /** @example PENDING */
-            status: string;
-            /**
-             * Format: date-time
-             * @example 2021-01-01T00:00:00.000Z
-             */
-            createdAt: string;
-            /**
-             * Format: date-time
-             * @example 2021-01-01T00:00:00.000Z
-             */
-            updatedAt: string;
-            /** @example https://example.com/document.pdf */
-            documentUrl: string;
-        };
-        FindingAllDocumentsResponseDto: {
-            documents: components["schemas"]["FindOneDocumentResponseDto"][];
-        };
-        SignMultipleDocumentsResponseDto: {
-            /** @example Documents signed successfully */
-            message: string;
-            /**
-             * @example [
-             *       "4d23aa52-1b40-4584-a8ea-58aba6099c5c"
-             *     ]
-             */
-            documentsSigned: string[];
-            /**
-             * @example [
-             *       {
-             *         "id": "4d23aa52-1b40-4584-a8ea-58aba6099c5c",
-             *         "reason": "Document not found"
-             *       }
-             *     ]
-             */
-            documentAlreadySignedOrNotFound: string[];
-        };
-        SignDocumentResponseDto: {
-            /** @example Document signed successfully */
-            message: string;
-            /** @example 4d23aa52-1b40-4584-a8ea-58aba6099c5c */
-            documentId: string;
-            /** @example https://example.com/document.pdf */
-            documentUrl: string;
-            /** @example PENDING */
-            status: string;
-        };
-        GenerateDocumentResponseDto: {
-            /** @example Documents generated successfully */
-            message: string;
-            /**
-             * @example [
-             *       "4d23aa52-1b40-4584-a8ea-58aba6099c5c"
-             *     ]
-             */
-            documents: string[];
         };
         PersonUserDocumentDto: {
             /**
@@ -3140,24 +2065,6 @@ export interface components {
              */
             updatedAt: string;
         };
-        SetFavoriteUserDto: {
-            /**
-             * @description User ID to set as favorite. Omit this field or set to null to remove favorite user.
-             * @example e8d74b2f-86df-43b0-a9d9-72055a6b0432
-             */
-            userId?: string | null;
-        };
-        SetFavoriteUserResponseDto: {
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
-            id: string;
-            /** @example a1b2c3d4-e5f6-7890-abcd-ef1234567890 */
-            favoriteUserId: string | null;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            updatedAt: string;
-        };
         GetUserQueryResponse: {
             users: components["schemas"]["CreateUserResponseDto"][];
             /** @example 1 */
@@ -3209,11 +2116,6 @@ export interface components {
              */
             updatedAt: string;
         };
-        GetFavoriteUserResponseDto: {
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
-            favoriteUserId: string | null;
-            favoriteUser: components["schemas"]["GetUserByIdResponse"] | null;
-        };
         UploadPersonDocumentDto: {
             /**
              * Format: uuid
@@ -3258,8 +2160,6 @@ export interface components {
              */
             backDocument?: string;
         };
-        ILevelUpdateInput: Record<string, never>;
-        ILevelDowngradeInput: Record<string, never>;
         CreateWebhookDto: {
             /** @example https://mywebhook.com */
             url: string;
@@ -3339,7 +2239,6 @@ export interface components {
              */
             updatedAt: string;
         };
-        WebhookEvent: Record<string, never>;
         AccountKycProfileDto: {
             /**
              * @description Whether the account owner is a politically exposed person (PEP)
@@ -4401,15 +3300,6 @@ export interface components {
             /** @example 0xAbCd1234567890abcdef1234567890abcdef1234 */
             address?: string;
         };
-        ACHUpdateAccountDto: {
-            /** @example 021000021 */
-            routingNumber: string;
-            /** @example 1234567890 */
-            accountNumber: string;
-            document?: components["schemas"]["CompanyUserDocumentDto"] | components["schemas"]["PersonUserDocumentDto"];
-            /** @example checking */
-            type: string;
-        };
         ACHHnUpdateAccountDto: {
             /** @example 1234567890 */
             accountNumber?: string;
@@ -4671,7 +3561,7 @@ export interface components {
         };
         PayloadTooLargeResponse: {
             /**
-             * @description GENERAL.0001 when an upload exceeds its size limit; BACKOFFICE.0007 when a documents download has too many or too large files.
+             * @description GENERAL.0001 when an upload exceeds its size limit.
              * @example GENERAL.0001
              */
             errorCode: string;
@@ -4858,133 +3748,6 @@ export interface components {
              * @example 2026-04-23T00:38:08.439Z
              */
             updatedAt: string;
-        };
-        CreateRoleDto: {
-            /** @example ADMIN */
-            name: string;
-            /** @example Administrator role with full access */
-            description?: string;
-            /** @example [] */
-            permissionIds?: string[];
-        };
-        PermissionResponseDto: {
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
-            id: string;
-            /** @example user:create */
-            name: string;
-            /** @example user */
-            resource: string;
-            /** @example create */
-            action: string;
-            /** @example Permission to create users */
-            description: string;
-            /** @example true */
-            active: boolean;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            createdAt: string;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            updatedAt: string;
-        };
-        RoleResponseDto: {
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
-            id: string;
-            /** @example ADMIN */
-            name: string;
-            /** @example Administrator role with full access */
-            description: string;
-            permissions: components["schemas"]["PermissionResponseDto"][];
-            /** @example true */
-            active: boolean;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            createdAt: string;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            updatedAt: string;
-        };
-        UpdateRoleDto: {
-            /** @example ADMIN */
-            name?: string;
-            /** @example Administrator role with full access */
-            description?: string;
-            /** @example [] */
-            permissionIds?: string[];
-            /** @example true */
-            active?: boolean;
-        };
-        CreatePermissionDto: {
-            /** @example user:create */
-            name: string;
-            /** @example user */
-            resource: string;
-            /** @example create */
-            action: string;
-            /** @example Permission to create users */
-            description?: string;
-        };
-        UpdatePermissionDto: {
-            /** @example user:create */
-            name?: string;
-            /** @example user */
-            resource?: string;
-            /** @example create */
-            action?: string;
-            /** @example Permission to create users */
-            description?: string;
-            /** @example true */
-            active?: boolean;
-        };
-        SnapshotResponseDto: {
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
-            id: string;
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
-            roleId: string;
-            /** @example ADMIN */
-            roleName: string;
-            /**
-             * @example {
-             *       "name": "ADMIN",
-             *       "permissions": [
-             *         "user:create"
-             *       ]
-             *     }
-             */
-            snapshotData: Record<string, never>;
-            /**
-             * @example create
-             * @enum {string}
-             */
-            changeType: "create" | "update" | "delete";
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
-            changedBy: string;
-            /** @example Initial role creation */
-            reason: string;
-            /**
-             * Format: date-time
-             * @example 2026-04-23T00:38:08.439Z
-             */
-            createdAt: string;
-        };
-        CreateSnapshotDto: {
-            /** @example e8d74b2f-86df-43b0-a9d9-72055a6b0432 */
-            roleId: string;
-            /**
-             * @example create
-             * @enum {string}
-             */
-            changeType: "create" | "update" | "delete";
-            /** @example Initial role creation */
-            reason?: string;
         };
         CreateQuotationDto: {
             /**
@@ -5447,7 +4210,6 @@ export interface components {
             updatedAt: string;
         };
         GetRampStatusResponseDto: Record<string, never>;
-        BackOfficeBatchFileCreate: Record<string, never>;
         CreatePayinInputDto: {
             /**
              * @description The destination custodial account the payin will be credited to.
@@ -5522,32 +4284,6 @@ export interface components {
              * @example 2026-04-23T00:38:08.439Z
              */
             updatedAt: string;
-        };
-        ConflictResponse: {
-            /**
-             * @description GENERAL.0001 when a request with the same Idempotency-Key is still being processed; a domain code such as RAMP.0024 otherwise.
-             * @example GENERAL.0001
-             */
-            errorCode: string;
-            /**
-             * @example [
-             *       {
-             *         "key": "id",
-             *         "value": "7b5e0c2e-9f1a-4c3d-8e2b-1a2b3c4d5e6f"
-             *       }
-             *     ]
-             */
-            arguments?: components["schemas"]["BadRequestArgument"][];
-            /**
-             * @description Translated message. A list on domain errors; a single string on guard and framework errors (errorCode GENERAL.0001).
-             * @example Request with this Idempotency-Key is already being processed
-             */
-            message: string;
-            /**
-             * @description HTTP status. A string on domain errors; a number on guard and framework errors (errorCode GENERAL.0001).
-             * @example 409
-             */
-            statusCode: number;
         };
         GetPayinQueryResponseDto: {
             payins: components["schemas"]["CreatePayinResponseDto"][];
@@ -5717,37 +4453,6 @@ export interface components {
              * @example 2021-09-01T00:00:00.000Z
              */
             updatedAt: string;
-        };
-        GenerateAccessTokenRequestDto: {
-            /**
-             * @description User, account or customer ID of the caller's own customer
-             * @example 550e8400-e29b-41d4-a716-446655440000
-             */
-            id: string;
-            /**
-             * @description Type of ID provided (userId, accountId or customerId). It must belong to the caller.
-             * @default userId
-             * @example userId
-             * @enum {string}
-             */
-            idType: "userId" | "accountId" | "customerId";
-            /**
-             * @description Sumsub level name
-             * @example basic-kyc-level
-             */
-            levelName?: string;
-            /**
-             * @description Time to live in seconds
-             * @example 600
-             */
-            ttlInSecs?: number;
-        };
-        GenerateAccessTokenResponseDto: {
-            /**
-             * @description Access token for Sumsub SDK
-             * @example _act-b8ebfb63-5f24-4b89-9c08-000000000000
-             */
-            token: string;
         };
         BeneficiaryDto: {
             /**
@@ -6091,81 +4796,6 @@ export interface components {
 }
 export type $defs = Record<string, never>;
 export interface operations {
-    AuthController_publicSignup: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["PublicSignupDto"];
-            };
-        };
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["LoginResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options0: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     AuthController_login: {
         parameters: {
             query?: never;
@@ -6232,24 +4862,6 @@ export interface operations {
             };
         };
     };
-    options1: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     AuthController_refresh: {
         parameters: {
             query?: never;
@@ -6304,366 +4916,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options2: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    AuthController_me: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["MeResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options3: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    AuthController_getTermsAcceptance: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TermsAcceptanceStatusDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    AuthController_acceptTerms: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TermsAcceptanceStatusDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options4: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    AuthController_loginWithOtp: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["LoginWithOtpDto"];
-            };
-        };
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["LoginWithOtpCookieResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Temporary access token cookie missing */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Login from an IP that is not allowed */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options5: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -6724,24 +4976,6 @@ export interface operations {
             };
         };
     };
-    options6: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     AuthController_confirmLoginIp: {
         parameters: {
             query?: never;
@@ -6796,888 +5030,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options7: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    AuthController_confirmEmail: {
-        parameters: {
-            query: {
-                token: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ConfirmEmailResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options8: {
-        parameters: {
-            query: {
-                token: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    AuthController_enableTwoFactor: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["EnableTwoFactorResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options9: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    AuthController_verifyTwoFactor: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["VerifyTwoFactorDto"];
-            };
-        };
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["VerifyTwoFactorResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options10: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    AuthController_requestDisableTwoFactorEmail: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RequestDisableTwoFactorEmailResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options11: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    AuthController_disableTwoFactor: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["DisableTwoFactorDto"];
-            };
-        };
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["DisableTwoFactorResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options12: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    AuthController_requestPasswordReset: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["RequestPasswordResetDto"];
-            };
-        };
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RequestPasswordResetResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options13: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    AuthController_resetPassword: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["ResetPasswordDto"];
-            };
-        };
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ResetPasswordResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description User not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["NotFoundResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options14: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    AuthController_changePassword: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["ChangePasswordDto"];
-            };
-        };
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ChangePasswordResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description User not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["NotFoundResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options15: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    AuthController_listInvitedUsers: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ListInvitedUsersResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    AuthController_inviteUser: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["InviteUserDto"];
-            };
-        };
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InviteUserResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options16: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -7761,7 +5113,7 @@ export interface operations {
             };
         };
     };
-    options17: {
+    ApiKeyController_list: {
         parameters: {
             query?: never;
             header?: never;
@@ -7770,35 +5122,13 @@ export interface operations {
         };
         requestBody?: never;
         responses: {
-            /** @description Successful response */
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
-            };
-        };
-    };
-    CustomerController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateCustomerDto"];
-            };
-        };
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
                 content: {
-                    "application/json": components["schemas"]["CreateCustomerResponseDto"];
+                    "application/json": components["schemas"]["ApiKeyResponseDto"][];
                 };
             };
             /** @description Invalid input or business rule violated */
@@ -7828,6 +5158,15 @@ export interface operations {
                     "application/json": components["schemas"]["ForbiddenResponse"];
                 };
             };
+            /** @description API keys are not enabled */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
+            };
             /** @description Rate limit exceeded */
             429: {
                 headers: {
@@ -7854,21 +5193,181 @@ export interface operations {
             };
         };
     };
-    options18: {
+    ApiKeyController_create: {
+        parameters: {
+            query?: never;
+            header: {
+                "otp-code": string;
+                "idempotency-key": string;
+            };
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["CreateApiKeyDto"];
+            };
+        };
+        responses: {
+            /** @description Created */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["CreatedApiKeyResponseDto"];
+                };
+            };
+            /** @description Invalid scopes, IP list or expiry, or a malformed body */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Missing permission, 2FA not enabled, invalid otp-code, or the user has the ADMIN role */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description API keys are not enabled */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
+            };
+            /** @description The customer already has 10 active keys, or the same idempotency-key is still being processed */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ConflictResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
+            };
+        };
+    };
+    ApiKeyController_revoke: {
         parameters: {
             query?: never;
             header?: never;
-            path?: never;
+            path: {
+                id: string;
+            };
             cookie?: never;
         };
         requestBody?: never;
         responses: {
-            /** @description Successful response */
+            /** @description OK */
             200: {
                 headers: {
                     [name: string]: unknown;
                 };
-                content?: never;
+                content: {
+                    "application/json": components["schemas"]["RevokedApiKeyResponseDto"];
+                };
+            };
+            /** @description Invalid input or business rule violated */
+            400: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["BadRequestResponse"];
+                };
+            };
+            /** @description Missing or invalid credentials */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["UnauthorizedResponse"];
+                };
+            };
+            /** @description Not allowed to perform this operation */
+            403: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description API key not found for this customer, or API keys are not enabled */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
+            };
+            /** @description Rate limit exceeded */
+            429: {
+                headers: {
+                    /** @description Requests allowed per window. */
+                    "X-RateLimit-Limit"?: number;
+                    /** @description Requests left in the current window. */
+                    "X-RateLimit-Remaining"?: number;
+                    /** @description Unix time, in seconds, when the current window resets. */
+                    "X-RateLimit-Reset"?: number;
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["TooManyRequestsResponse"];
+                };
+            };
+            /** @description Unexpected error */
+            500: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["InternalServerErrorResponse"];
+                };
             };
         };
     };
@@ -7940,24 +5439,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options19: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -8081,7 +5562,7 @@ export interface operations {
                     "application/json": components["schemas"]["ForbiddenResponse"];
                 };
             };
-            /** @description Balance needs onboarding first (fiat other than COP) */
+            /** @description Balance needs onboarding first (fiat other than COP), or wallet provisioning failed on every network (CUSTOMER.0007) */
             422: {
                 headers: {
                     [name: string]: unknown;
@@ -8113,24 +5594,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options20: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -8209,24 +5672,6 @@ export interface operations {
             };
         };
     };
-    options21: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     CustomerController_getLiquidity: {
         parameters: {
             query?: never;
@@ -8298,24 +5743,6 @@ export interface operations {
             };
         };
     };
-    options22: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     CustomerController_getPairs: {
         parameters: {
             query?: never;
@@ -8384,24 +5811,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options23: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -8477,490 +5886,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options24: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    ClickAndSignController_findAll: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["FindingAllDocumentsResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options25: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    ClickAndSignController_findOne: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["FindOneDocumentResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options26: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    ClickAndSignController_signMultiple: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["SignMultipleDocumentsResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options27: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    ClickAndSignController_sign: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Document signed successfully */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["SignDocumentResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options28: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    ClickAndSignController_generateTransactionDocument: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                customerId: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Document generated successfully */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["GenerateDocumentResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Customer not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["NotFoundResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options29: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                customerId: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -9078,188 +6003,6 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["CreateUserResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options30: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    UserController_getFavoriteUser: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["GetFavoriteUserResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options31: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    UserController_setFavoriteUser: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["SetFavoriteUserDto"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["SetFavoriteUserResponseDto"];
                 };
             };
             /** @description Invalid input or business rule violated */
@@ -9459,26 +6202,6 @@ export interface operations {
             };
         };
     };
-    options32: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     UserController_update: {
         parameters: {
             query?: never;
@@ -9629,24 +6352,6 @@ export interface operations {
             };
         };
     };
-    options33: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     UserController_uploadDocumentBusiness: {
         parameters: {
             query?: never;
@@ -9717,24 +6422,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options34: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -9950,24 +6637,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options35: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -10215,24 +6884,6 @@ export interface operations {
             };
         };
     };
-    options36: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     AccountController_getOne: {
         parameters: {
             query?: never;
@@ -10374,26 +7025,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options37: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -10547,26 +7178,6 @@ export interface operations {
             };
         };
     };
-    options38: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                userId: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     AccountController_exportAccounts: {
         parameters: {
             query?: {
@@ -10641,27 +7252,6 @@ export interface operations {
             };
         };
     };
-    options39: {
-        parameters: {
-            query?: {
-                /** @description Comma-separated list of account types to export (PSE, SPEI, PIX, CCI, SINPE, WALLET, ACH, ACH_HN, ACH_SV, ACH_NI, ACH_GT, ACH_PA, ACH_BO, WIRE, SWIFT, COELSA, BREB, TRANSFIYA, SPI, SPI_PY, SPI_DO) */
-                type?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     AccountController_downloadTemplate: {
         parameters: {
             query?: never;
@@ -10730,24 +7320,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options40: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -10847,24 +7419,6 @@ export interface operations {
             };
         };
     };
-    options41: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     AccountController_getBulkUploadStatus: {
         parameters: {
             query?: never;
@@ -10935,1535 +7489,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options42: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                jobId: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    RoleController_findAll: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RoleResponseDto"][];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    RoleController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateRoleDto"];
-            };
-        };
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RoleResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options43: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    RoleController_findOne: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RoleResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Role not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["NotFoundResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    RoleController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdateRoleDto"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RoleResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Role not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["NotFoundResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    RoleController_delete: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Role not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["NotFoundResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options44: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    RoleController_getRolePermissions: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PermissionResponseDto"][];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Role not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["NotFoundResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    RoleController_assignPermissions: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RoleResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Role not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["NotFoundResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    RoleController_removePermissions: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RoleResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Role not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["NotFoundResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options45: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    PermissionController_findAll: {
-        parameters: {
-            query: {
-                resource: string;
-                active: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PermissionResponseDto"][];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    PermissionController_create: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreatePermissionDto"];
-            };
-        };
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PermissionResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options46: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    PermissionController_findOne: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PermissionResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Permission not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["NotFoundResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    PermissionController_update: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["UpdatePermissionDto"];
-            };
-        };
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PermissionResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Permission not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["NotFoundResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    PermissionController_delete: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Permission not found */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["NotFoundResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options47: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    PermissionController_findByResource: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                resource: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["PermissionResponseDto"][];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options48: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                resource: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    RoleSnapshotController_getSnapshotsByRole: {
-        parameters: {
-            query: {
-                limit: number;
-            };
-            header?: never;
-            path: {
-                roleId: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["SnapshotResponseDto"][];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options49: {
-        parameters: {
-            query: {
-                limit: number;
-            };
-            header?: never;
-            path: {
-                roleId: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    RoleSnapshotController_getSnapshot: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description OK */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["SnapshotResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options50: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    RoleSnapshotController_createSnapshot: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["CreateSnapshotDto"];
-            };
-        };
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["SnapshotResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options51: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -12551,24 +7576,6 @@ export interface operations {
             };
         };
     };
-    options59: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     QuotationController_getById: {
         parameters: {
             query?: never;
@@ -12639,26 +7646,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options60: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -12823,24 +7810,6 @@ export interface operations {
             };
         };
     };
-    options61: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     ChannelingOperationTypesController_getActiveCatalog: {
         parameters: {
             query?: never;
@@ -12909,24 +7878,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options62: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -13050,7 +8001,7 @@ export interface operations {
                     "application/json": components["schemas"]["UnauthorizedResponse"];
                 };
             };
-            /** @description Not allowed to perform this operation */
+            /** @description Not allowed to perform this operation, wrong OTP code, or OTP verification locked after too many failed codes (API_USER.0017, portal sessions) */
             403: {
                 headers: {
                     [name: string]: unknown;
@@ -13082,24 +8033,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options63: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -13173,26 +8106,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options64: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -13301,7 +8214,7 @@ export interface operations {
                     "application/json": components["schemas"]["RampDocumentResponseDto"];
                 };
             };
-            /** @description Invalid input or business rule violated */
+            /** @description Invalid input, a file without content (RAMP.0025) or an invalid documentType (GENERAL.0040) */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -13360,26 +8273,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options65: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -13456,26 +8349,6 @@ export interface operations {
             };
         };
     };
-    options66: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     RampsController_getJsonReceipt: {
         parameters: {
             query?: never;
@@ -13544,26 +8417,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options67: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -13687,7 +8540,7 @@ export interface operations {
                     "application/json": components["schemas"]["UnauthorizedResponse"];
                 };
             };
-            /** @description Not allowed to perform this operation */
+            /** @description Not allowed to perform this operation, wrong OTP code, or OTP verification locked after too many failed codes (API_USER.0017, portal sessions) */
             403: {
                 headers: {
                     [name: string]: unknown;
@@ -13728,27 +8581,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options68: {
-        parameters: {
-            query?: never;
-            header?: {
-                /** @description Unique key to ensure idempotent request handling. If a request with the same key was already processed, the cached response is returned. */
-                "Idempotency-Key"?: string;
-            };
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -13834,26 +8666,6 @@ export interface operations {
             };
         };
     };
-    options69: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     BankController_get: {
         parameters: {
             query: {
@@ -13924,26 +8736,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options70: {
-        parameters: {
-            query: {
-                countryCode: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -14020,24 +8812,6 @@ export interface operations {
             };
         };
     };
-    options71: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     FakerController_fakeCashOut: {
         parameters: {
             query?: never;
@@ -14108,24 +8882,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options72: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -14292,143 +9048,6 @@ export interface operations {
             };
         };
     };
-    options73: {
-        parameters: {
-            query?: {
-                /** @description Page number */
-                page?: number;
-                /** @description Items per page */
-                limit?: number;
-                /** @description Filter by account status */
-                status?: "ACTIVE" | "PENDING" | "REJECTED" | "PROCESSING";
-                /** @description Filter by network */
-                network?: "POLYGON" | "ERC20" | "SOLANA" | "TRON" | "ARBITRUM" | "BSC";
-                /** @description Filter by currency */
-                currency?: "COP" | "USD" | "USDC" | "USDT";
-                /** @description Filter by user ID */
-                userId?: string;
-                /** @description Filter by start date */
-                startDate?: string;
-                /** @description Filter by end date */
-                endDate?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
-    ComplianceController_generateAccessToken: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody: {
-            content: {
-                "application/json": components["schemas"]["GenerateAccessTokenRequestDto"];
-            };
-        };
-        responses: {
-            /** @description Created */
-            201: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["GenerateAccessTokenResponseDto"];
-                };
-            };
-            /** @description Invalid input or business rule violated */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["BadRequestResponse"];
-                };
-            };
-            /** @description Missing or invalid credentials */
-            401: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UnauthorizedResponse"];
-                };
-            };
-            /** @description Not allowed to perform this operation */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ForbiddenResponse"];
-                };
-            };
-            /** @description Verification not ready for this account */
-            409: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ConflictResponse"];
-                };
-            };
-            /** @description Rate limit exceeded */
-            429: {
-                headers: {
-                    /** @description Requests allowed per window. */
-                    "X-RateLimit-Limit"?: number;
-                    /** @description Requests left in the current window. */
-                    "X-RateLimit-Remaining"?: number;
-                    /** @description Unix time, in seconds, when the current window resets. */
-                    "X-RateLimit-Reset"?: number;
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TooManyRequestsResponse"];
-                };
-            };
-            /** @description Unexpected error */
-            500: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["InternalServerErrorResponse"];
-                };
-            };
-        };
-    };
-    options74: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     PayoutController_getQuery: {
         parameters: {
             query?: {
@@ -14549,7 +9168,7 @@ export interface operations {
                     "application/json": components["schemas"]["UnauthorizedResponse"];
                 };
             };
-            /** @description Not allowed to perform this operation */
+            /** @description Not allowed to perform this operation, wrong OTP code, or OTP verification locked after too many failed codes (API_USER.0017, portal sessions) */
             403: {
                 headers: {
                     [name: string]: unknown;
@@ -14590,27 +9209,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options75: {
-        parameters: {
-            query?: never;
-            header?: {
-                /** @description Unique key to ensure idempotent request handling. If a request with the same key was already processed, the cached response is returned. */
-                "Idempotency-Key"?: string;
-            };
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -14655,7 +9253,7 @@ export interface operations {
                     "application/json": components["schemas"]["UnauthorizedResponse"];
                 };
             };
-            /** @description Not allowed to perform this operation */
+            /** @description Not allowed to perform this operation, wrong OTP code, or OTP verification locked after too many failed codes (API_USER.0017, portal sessions) */
             403: {
                 headers: {
                     [name: string]: unknown;
@@ -14696,27 +9294,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options76: {
-        parameters: {
-            query?: never;
-            header?: {
-                /** @description Unique key to ensure idempotent request handling. If a request with the same key was already processed, the cached response is returned. */
-                "Idempotency-Key"?: string;
-            };
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -14802,26 +9379,6 @@ export interface operations {
             };
         };
     };
-    options77: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     BeneficiaryController_list: {
         parameters: {
             query?: {
@@ -14901,32 +9458,6 @@ export interface operations {
             };
         };
     };
-    options78: {
-        parameters: {
-            query?: {
-                status?: "ACTIVE" | "PENDING" | "REJECTED" | "INACTIVE";
-                /** @description Search by name, document or email */
-                search?: string;
-                limit?: number;
-                page?: number;
-                /** @description Filter to beneficiaries having an instruction of these account types (comma-separated) */
-                accountType?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     BeneficiaryController_lookup: {
         parameters: {
             query: {
@@ -14999,27 +9530,6 @@ export interface operations {
             };
         };
     };
-    options79: {
-        parameters: {
-            query: {
-                documentNumber: string;
-                email: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     BeneficiaryController_getById: {
         parameters: {
             query?: never;
@@ -15065,6 +9575,15 @@ export interface operations {
                 };
                 content: {
                     "application/json": components["schemas"]["ForbiddenResponse"];
+                };
+            };
+            /** @description Beneficiary not found (BENEFICIARY.0001) */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
                 };
             };
             /** @description Rate limit exceeded */
@@ -15138,6 +9657,15 @@ export interface operations {
                     "application/json": components["schemas"]["ForbiddenResponse"];
                 };
             };
+            /** @description Beneficiary not found (BENEFICIARY.0001) */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["NotFoundResponse"];
+                };
+            };
             /** @description Rate limit exceeded */
             429: {
                 headers: {
@@ -15161,26 +9689,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options80: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -15371,27 +9879,6 @@ export interface operations {
             };
         };
     };
-    options81: {
-        parameters: {
-            query?: never;
-            header?: {
-                /** @description Unique key to ensure idempotent request handling. If a request with the same key was already processed, the cached response is returned. */
-                "Idempotency-Key"?: string;
-            };
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     ConversionController_uploadDocument: {
         parameters: {
             query?: never;
@@ -15420,7 +9907,7 @@ export interface operations {
                     "application/json": components["schemas"]["ConversionDocumentResponseDto"];
                 };
             };
-            /** @description Invalid input or business rule violated */
+            /** @description Invalid input, a file without content (CONVERSION.0006) or an invalid documentType (GENERAL.0040) */
             400: {
                 headers: {
                     [name: string]: unknown;
@@ -15488,26 +9975,6 @@ export interface operations {
                 content: {
                     "application/json": components["schemas"]["InternalServerErrorResponse"];
                 };
-            };
-        };
-    };
-    options82: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
@@ -15593,26 +10060,6 @@ export interface operations {
             };
         };
     };
-    options83: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                id: string;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
-            };
-        };
-    };
     getApiJson: {
         parameters: {
             query?: never;
@@ -15630,24 +10077,6 @@ export interface operations {
                 content: {
                     "application/json": Record<string, never>;
                 };
-            };
-        };
-    };
-    options84: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Successful response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content?: never;
             };
         };
     };
