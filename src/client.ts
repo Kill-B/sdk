@@ -8,7 +8,6 @@ import { Payins } from './payins';
 import { Payout } from './payout';
 import { Quotation } from './quotation';
 import { Ramps } from './ramps';
-import { Savings } from './savings';
 import { components, Config } from './types';
 import { Users } from './users';
 import { Webhook } from './webhook';
@@ -16,7 +15,8 @@ import { Webhook } from './webhook';
 /**
  * The Client class is the main entry point for interacting with the various services.
  *
- * It provides access to the Users, Accounts, Quotation, Ramps, Webhook, and Savings services.
+ * It provides access to the Users, Accounts, Quotation, Ramps, Webhook, Customer, Payout, Payins and Conversions
+ * services, among others.
  * Each service is instantiated with the same configuration object, which is passed to the Client constructor.
  *
  * @example
@@ -30,7 +30,6 @@ import { Webhook } from './webhook';
  * @property {Quotation} quotation - Provides access to quotation-related operations.
  * @property {Ramps} ramps - Provides access to ramp-related operations.
  * @property {Webhook} webhook - Provides access to webhook-related operations.
- * @property {Savings} savings - Provides access to savings-related operations.
  * @property {Customer} customer - Provides access to customer-related operations.
  * @property {Payout} payout - Provides access to payout-related operations.
  * @property {Payins} payins - Provides access to payin-related operations.
@@ -45,7 +44,6 @@ export class Client {
   public quotation: Quotation;
   public ramps: Ramps;
   public webhook: Webhook;
-  public savings: Savings;
   public customer: Customer;
   public payout: Payout;
   public payins: Payins;
@@ -66,7 +64,6 @@ export class Client {
     this.quotation = new Quotation(this.config);
     this.ramps = new Ramps(this.config);
     this.webhook = new Webhook(this.config);
-    this.savings = new Savings(this.config);
     this.customer = new Customer(this.config);
     this.payout = new Payout(this.config);
     this.payins = new Payins(this.config);
