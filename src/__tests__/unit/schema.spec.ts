@@ -18,7 +18,6 @@ describe('generated API types', () => {
   it('should declare exactly the operations of the public API', () => {
     expect(operations.sort()).toEqual([
       'DELETE /api/v2/accounts/{id}',
-      'DELETE /api/v2/api-keys/{id}',
       'DELETE /api/v2/beneficiaries/{id}',
       'DELETE /api/v2/users/{id}',
       'DELETE /api/v2/webhooks',
@@ -28,7 +27,6 @@ describe('generated API types', () => {
       'GET /api/v2/accounts/export',
       'GET /api/v2/accounts/userId/{userId}',
       'GET /api/v2/accounts/{id}',
-      'GET /api/v2/api-keys',
       'GET /api/v2/banks',
       'GET /api/v2/beneficiaries',
       'GET /api/v2/beneficiaries/lookup',
@@ -61,7 +59,6 @@ describe('generated API types', () => {
       'PATCH /api/v2/webhooks',
       'POST /api/v2/accounts',
       'POST /api/v2/accounts/bulk/upload',
-      'POST /api/v2/api-keys',
       'POST /api/v2/auth/login',
       'POST /api/v2/auth/login-ip/confirm',
       'POST /api/v2/auth/login-ip/details',
